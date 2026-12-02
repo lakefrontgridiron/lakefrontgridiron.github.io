@@ -1,10 +1,10 @@
 {
- "date": "2026-11-30",
- "date_label": "Monday, November 30, 2026",
- "issue": 3,
+ "date": "2026-12-02",
+ "date_label": "Wednesday, December 2, 2026",
+ "issue": 4,
  "week_label": "Week 13: Jaguars week",
- "headline": "Back to work, and Jacksonville is hurting.",
- "dek": "The Bears are back at Halas Hall today after the long Thanksgiving weekend, and the Jaguars come to Soldier Field banged up. NFL Network's Ian Rapoport says two Jacksonville starters, running back Bhayshul Tuten and receiver Parker Washington, could miss multiple weeks. In Springfield, lawmakers are back Tuesday through Thursday, the stretch when a Bears stadium vote was expected.",
+ "headline": "The first injury reports are in, and Jacksonville's is longer.",
+ "dek": "Colston Loveland and Kyler Gordon were the only Bears listed as sitting out on Wednesday, and Luther Burden III was not on the report at all. Six Jaguars did not practice, including running back Bhayshul Tuten and receiver Parker Washington. The Bears also signed running back Salvon Ahmed to the active roster, and Springfield has until Thursday to vote on a stadium bill.",
  "scoreboard": {
   "label": "Final at Ford Field, Thanksgiving",
   "us": "Bears 39",
@@ -14,19 +14,19 @@
   "seed": "No. 2 (a game behind the 49ers)",
   "streak": "6 straight wins",
   "next": {
-   "text": "Jaguars (8-3) at Soldier Field, Sunday Dec. 6, 1:00 PM ET. Sportradar gives the Bears a 64% chance to win."
+   "text": "Jaguars (8-3) at Soldier Field, Sunday Dec. 6, 1:00 PM ET. The Bears are favored by 3.5 points."
   }
  },
  "overview": {
   "consensus": [
-   "The Bears are 9-2 and the No. 2 seed in the NFC, a game behind the 49ers and a game ahead of the Lions and Vikings.",
-   "Jacksonville (8-3) is the next test, and a hurting one. Ian Rapoport says starters Bhayshul Tuten and Parker Washington could miss multiple weeks, and backup left tackle Walker Little's knee injury looks season-ending.",
-   "The opening line has the Bears favored by 3.5 at Soldier Field.",
-   "Off the field: Illinois lawmakers return to Springfield Tuesday for the last three days of the veto session, when a vote on a Bears stadium bill was expected."
+   "The Bears are 9-2 and the NFC's No. 2 seed. ESPN, Yahoo and ProFootballTalk now rank them third in the NFL, and NFL.com has them fourth.",
+   "Wednesday's first injury reports favored Chicago. Only Colston Loveland and Kyler Gordon were listed as sitting out for the Bears. Six Jaguars did not practice, including Bhayshul Tuten, Parker Washington and Brenton Strange.",
+   "The line has not moved: Bears by 3.5. Jacksonville's defense is a real test, though. It allows 17.0 points a game, third-fewest in the NFL.",
+   "Off the field: the stadium bill has until Thursday, when the veto session ends. Gov. JB Pritzker and House leaders say they are close, but no bill text was public as of Wednesday."
   ],
   "week": [
-   "Monday was the first day back after Thursday's 39-35 win in Detroit and three days off. Ben Johnson looked back at the Lions game in his Monday press conference. There was no injury report yet. The news was about the other side: Jacksonville's injury list kept growing after its 37-20 win over the Titans.",
-   "Where it leaves the Bears: 9-2, first in the NFC North, six games to play, and a home game Sunday against an 8-3 team missing pieces on offense. Colston Loveland is still week to week with a sprained MCL."
+   "Since Monday: the Bears practiced Tuesday and took Wednesday off, so Wednesday's injury report is an estimate. Luther Burden III missed Tuesday's practice, according to ESPN's Courtney Cronin, but he was not on the report. On Wednesday the team signed running back Salvon Ahmed to the active roster and added offensive lineman C.J. Hanson to the practice squad. On Monday it signed running back Dameon Pierce to the practice squad and released safety Keidron Smith. Carolina beat Tampa Bay on Monday night, which did not change the Bears' seed.",
+   "Where it leaves the Bears: 9-2, a game up in the NFC North, with a 96% chance to make the playoffs in NFL.com's model. Sunday's home game is against an 8-3 team with a top-three scoring defense and a banged-up offense."
   ],
   "needs": [
    {
@@ -48,40 +48,52 @@
   ],
   "sources": [
    {
-    "label": "AP on 49ers-Seahawks",
-    "url": "https://www.clickondetroit.com/sports/2026/11/30/mac-jones-rallies-the-49ers-from-14-points-down-to-beat-the-seahawks-20-17/"
+    "label": "Bears.com roster moves",
+    "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-december-2-2026"
    },
    {
-    "label": "PFT on the comeback",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/49ers-smother-seahawks-in-second-half-come-back-for-20-17-win"
+    "label": "Sun-Times on the Bears' injury report",
+    "url": "https://chicago.suntimes.com/bears/2026/12/02/bears-injury-report-kyler-gordon-colston-loveland-jaguars-nfl"
    },
    {
-    "label": "Yahoo on Vikings-Falcons",
-    "url": "https://sports.yahoo.com/nfl/articles/vikings-start-finish-strong-beat-205801113.html"
+    "label": "Florida Times-Union on the Jaguars' injury report",
+    "url": "https://sports.yahoo.com/nfl/articles/jaguars-injury-report-parker-washington-213038345.html"
    },
    {
-    "label": "ESPN Jaguars-Titans recap",
-    "url": "https://www.espn.com/nfl/recap/_/gameId/401873090"
+    "label": "Bears Wire on Burden",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-week-13-injury-report-211315918.html"
    },
    {
-    "label": "Big Cat Country on Jaguars injuries",
-    "url": "https://www.bigcatcountry.com/jacksonville-jaguars-news/92084/jags-titans-injuries-walker-little-jarrian-jones-brenton-strange"
+    "label": "Heavy on Pierce and Smith",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/keidron-smith-dameon-pierce-roster-news/"
    },
    {
-    "label": "Opening line",
-    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-13-odds-opening-spread-moneyline-total-for-all-16-games/"
+    "label": "Power rankings roundup",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-power-rankings-round-week-190000164.html"
    },
    {
-    "label": "Schefter on Loveland",
-    "url": "https://www.espn.com/contributor/adam-schefter/2ee7e7b998248"
+    "label": "ESPN power rankings",
+    "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks"
    },
    {
-    "label": "A to Z Sports on the Jaguars' injuries",
-    "url": "https://atozsports.com/nfl/chicago-bears-news/bears-week-13-jaguars-injuries-parker-washington-bhayshul-tuten/"
+    "label": "SI Betting on the line",
+    "url": "https://www.si.com/betting/jaguars-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
    },
    {
-    "label": "Front Office Sports on the veto session",
-    "url": "https://frontofficesports.com/?p=256213"
+    "label": "TeamRankings: Jaguars",
+    "url": "https://www.teamrankings.com/nfl/team/jacksonville-jaguars/stats"
+   },
+   {
+    "label": "NFL.com playoff chances",
+    "url": "https://nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season?remove_header="
+   },
+   {
+    "label": "Bleacher Report standings",
+    "url": "https://bleacherreport.com/articles/25539888-nfl-playoff-bracket-scenarios-2026-27-week-13-after-panthers-beat-buccaneers"
+   },
+   {
+    "label": "Capitol Fax on the stadium bill",
+    "url": "https://capitolfax.com/2026/12/02/news-coverage-roundup-pritzker-lawmakers-optimistic-about-bears-stadium-bill/"
    }
   ]
  },
@@ -94,87 +106,91 @@
    },
    {
     "label": "Jaguars",
-    "value": "8-3, beat the Titans 37-20 on Sunday"
+    "value": "8-3, first in the AFC South, 3-2 on the road"
    },
    {
-    "label": "Win chance",
-    "value": "Bears 64% (Sportradar)"
+    "label": "Line",
+    "value": "Bears by 3.5 (BetMGM, Dec. 2)"
    }
   ],
   "keys": [
    {
-    "title": "Keep Lawrence uncomfortable.",
-    "text": "He has been a different quarterback on the road this year. Pressure up the middle from Jeffery Simmons is the best way to keep him off balance."
+    "title": "Rush the backup tackles.",
+    "text": "Jacksonville is on its third left tackle. The Bears have 33 sacks, with five each from Jeffery Simmons and Austin Booker, and Lawrence has been sacked only 18 times. Pressure is how to make him the quarterback he has been on the road."
    },
    {
-    "title": "Tackle in space.",
-    "text": "After Gibbs, every back will test the Bears' open-field tackling. Wrap up and rally."
+    "title": "Throw to win.",
+    "text": "The Jaguars are first in the league against the run by expected points but 20th in passing yards allowed (223.3), and cornerback Jarrian Jones is out for the season. This is a Caleb Williams, Rome Odunze and Luther Burden game."
    },
    {
-    "title": "Protect the quarterback.",
-    "text": "Quick throws, help on the edges, and backs who stay in to block until the line settles down."
+    "title": "Protect the ball.",
+    "text": "Jacksonville is plus 0.7 in turnovers a game (3rd). The Bears give it away 1.8 times a game (28th). A clean game from the offense takes away Jacksonville's best edge."
    },
    {
-    "title": "Lead early.",
-    "text": "Playing from ahead lets Ben Johnson call the whole playbook instead of chasing the scoreboard."
+    "title": "Win third down.",
+    "text": "The Bears' defense is first on third down (27.3% allowed). The Jaguars' offense is sixth (43.7%). Whoever wins that matchup controls the clock."
+   },
+   {
+    "title": "Finish the first half.",
+    "text": "The Bears have allowed points in the last 30 seconds of the first half in five straight games, 27 points in all. Jacksonville scores 29.5 a game and does not need the help."
+   },
+   {
+    "title": "Keep Caleb clean without Loveland.",
+    "text": "The Jaguars' rush is 28th in sacks, but the Bears are missing their best tight end. Sam Roush and the backs have to hold up so Williams has time to throw."
    }
   ],
   "sources": [
    {
+    "label": "Bears.com: how to watch",
+    "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-jacksonville-jaguars-football-2026-week-13-listen-stream-tv-radio-football-online-nfl"
+   },
+   {
+    "label": "SI Betting line",
+    "url": "https://www.si.com/betting/jaguars-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+   },
+   {
+    "label": "Covers",
+    "url": "https://www.covers.com/nfl/jaguars-vs-bears-prediction-picks-odds-early-leans-week-13-2026"
+   },
+   {
+    "label": "ClutchPoints bold predictions",
+    "url": "https://clutchpoints.com/nfl/nfl-stories/jaguars-vs-bears-bold-predictions-nfl-week-13"
+   },
+   {
+    "label": "Athlon: matchup numbers",
+    "url": "https://athlonsports.com/nfl/how-caleb-williams-and-bears-offense-have-an-edge-against-jaguars-in-week-13"
+   },
+   {
+    "label": "Athlon: truths and lies",
+    "url": "https://athlonsports.com/nfl/jaguars-truths-lies-week-13-bears"
+   },
+   {
+    "label": "Sun-Times on the end of first halves",
+    "url": "https://chicago.suntimes.com/bears/2026/12/01/bears-ben-johnson-defense-end-first-half-struggles-nfl-lions-austin-booker-daniel-hardy"
+   },
+   {
+    "label": "WRUF",
+    "url": "https://www.wruf.com/headlines/2026/12/02/jaguars-battle-injuries-eye-windy-city-showdown/"
+   },
+   {
+    "label": "NFL.com playoff chances",
+    "url": "https://nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season?remove_header="
+   },
+   {
     "label": "ESPN Jaguars-Titans recap",
     "url": "https://www.espn.com/nfl/recap/_/gameId/401873090"
-   },
-   {
-    "label": "Jaguars.com game report",
-    "url": "https://www.jaguars.com/news/game-report-2026-week-12-jaguars-37-titans-20"
-   },
-   {
-    "label": "Big Cat Country injuries",
-    "url": "https://www.bigcatcountry.com/jacksonville-jaguars-news/92084/jags-titans-injuries-walker-little-jarrian-jones-brenton-strange"
-   },
-   {
-    "label": "Heavy on Jaguars injuries",
-    "url": "https://heavy.com/sports/nfl/chicago-bears/jaguars-washington-tuten-strange-little-loveland-injuries/"
-   },
-   {
-    "label": "Opening line",
-    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-13-odds-opening-spread-moneyline-total-for-all-16-games/"
-   },
-   {
-    "label": "Lookahead line",
-    "url": "https://www.4for4.com/2026/w12/week-13-nfl-odds-lookahead-lines-report"
-   },
-   {
-    "label": "NFL.com Lawrence stats",
-    "url": "https://www.nfl.com/players/trevor-lawrence/stats/"
    },
    {
     "label": "Jaguars.com splits",
     "url": "https://www.jaguars.com/team/players-roster/trevor-lawrence/situational/"
    },
    {
-    "label": "Pro Football Reference game log",
-    "url": "https://www.pro-football-reference.com/players/L/LawrTr00.htm"
+    "label": "TeamRankings: Jaguars",
+    "url": "https://www.teamrankings.com/nfl/team/jacksonville-jaguars/stats"
    },
    {
-    "label": "Line and TV",
-    "url": "https://www.edthestatman.com/desk/nfl/g/2026-wk13-jax-at-chi"
-   },
-   {
-    "label": "Jaguars defense",
-    "url": "https://www.bettoredge.com/nfl/jaguars-vs-bears"
-   },
-   {
-    "label": "Jaguars stats",
-    "url": "https://www.espn.com/nfl/team/stats/_/name/jax/jacksonville-jaguars"
-   },
-   {
-    "label": "Streaming",
-    "url": "https://nflschedules.com/teams/chicago-bears/2026-tv-schedule/"
-   },
-   {
-    "label": "A to Z Sports on the Jaguars' injuries",
-    "url": "https://atozsports.com/nfl/chicago-bears-news/bears-week-13-jaguars-injuries-parker-washington-bhayshul-tuten/"
+    "label": "TeamRankings: Bears",
+    "url": "https://www.teamrankings.com/nfl/team/chicago-bears/stats"
    }
   ],
   "watch": [
@@ -188,11 +204,11 @@
    },
    {
     "label": "Announcers",
-    "value": "FOX has not named its crew for this game yet. Networks usually post assignments midweek."
+    "value": "Joe Davis (play-by-play), Greg Olsen (analyst) and Pam Oliver (sideline), per Bears.com."
    },
    {
     "label": "Streaming",
-    "value": "FOX One or a TV provider login"
+    "value": "FOX One or a TV provider login. NFL+ in the Chicago area."
    },
    {
     "label": "Where",
@@ -206,72 +222,492 @@
    },
    {
     "label": "Moneyline",
-    "value": "Bears -190, Jaguars +160"
+    "value": "Bears -190, Jaguars +155 (BetMGM, Dec. 2)"
    },
    {
     "label": "Over/under",
-    "value": "49.5 points"
+    "value": "49 points (BetMGM, Dec. 2)"
    },
    {
     "label": "Win chance",
-    "value": "Bears 64% (Sportradar), about 66% (from the -190 moneyline)"
+    "value": "Bears about 66% (from the -190 moneyline). Kalshi's prediction market had 64% on Dec. 2."
    }
   ],
   "picks": [
    {
-    "who": "Sportradar",
-    "text": "Bears 64.3% to win, up from 59% before Sunday.",
-    "url": ""
+    "who": "Neil Parker, Covers",
+    "text": "Takes the Bears minus 3.5 and the over. He notes Jacksonville has played the second-easiest schedule by DVOA.",
+    "url": "https://www.covers.com/nfl/jaguars-vs-bears-prediction-picks-odds-early-leans-week-13-2026"
+   },
+   {
+    "who": "SI Betting",
+    "text": "Takes the Jaguars plus 3.5. Expects a close game and does not think either team should be more than a field-goal underdog.",
+    "url": "https://www.si.com/betting/jaguars-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+   },
+   {
+    "who": "Steve Silverman, ClutchPoints",
+    "text": "Bears 31, Jaguars 24.",
+    "url": "https://clutchpoints.com/nfl/nfl-stories/jaguars-vs-bears-bold-predictions-nfl-week-13"
    },
    {
     "who": "Prediction Markets Picks model",
     "text": "Bears by 1.5 with Caleb Williams playing; Jaguars by 3 if he were out. Picks the Bears at 60%.",
     "url": "https://predictionmarketspicks.com/nfl/jaguars-vs-bears-week-13-2026"
-   },
-   {
-    "who": "Betting market",
-    "text": "The lookahead line was Bears by 2.5. After Sunday's games it opened at Bears by 3.5.",
-    "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-13-odds-opening-spread-moneyline-total-for-all-16-games/"
    }
   ],
-  "bold": [],
+  "bold": [
+   "Steve Silverman of ClutchPoints: Jeffery Simmons gets two sacks.",
+   "Silverman again: Caleb Williams throws for 250 yards and two touchdowns, and Trevor Lawrence answers with 200-plus and two of his own."
+  ],
   "scouting": [
-   "Record: 8-3 and first in the AFC South after beating the Titans 37-20 on Sunday. All four of their touchdowns came in the first half.",
-   "Sunday: Trevor Lawrence went 25 of 31 for 258 yards and ran for a touchdown. Chris Rodriguez Jr. ran for three touchdowns, filling in for injured starter Bhayshul Tuten.",
-   "Hurt Sunday: tight end Brenton Strange (concussion), offensive linemen Walker Little (knee) and Wyatt Milum (concussion), cornerback Jarrian Jones (knee) and safety Kaevon Merriweather (foot). Receiver Parker Washington was hurt in practice before the game.",
-   "Monday: Ian Rapoport said running back Bhayshul Tuten (ankle) and receiver Parker Washington (shoulder) could miss multiple weeks, and backup left tackle Walker Little's knee injury looks season-ending. Starting left tackle Anton Harrison tore his ACL in October.",
-   "Lawrence through Week 11: 2,585 yards, 22 TD, 7 INT and a 105.1 rating.",
-   "Home and road are two different Lawrences: a 120.6 rating in Jacksonville, 90.9 on the road.",
-   "Last road game: a 23-18 loss at the Giants, with Lawrence 25 of 47 and two interceptions.",
-   "Defense: allowed 16.7 points a game through Week 11, then 20 to the Titans. Cornerback Jourdan Lewis leads the team with 3 interceptions.",
-   "Head coach: Liam Coen."
+   "Record: 8-3 and first in the AFC South. They have won four of their last five.",
+   "Last game: beat the Titans 37-20 on Nov. 29. Trevor Lawrence went 25 of 31 for 258 yards and ran for a touchdown. Chris Rodriguez Jr. ran for three touchdowns in place of Bhayshul Tuten.",
+   "Home and road: at least 34 points in all four home games, 37.0 a game. On the road it is 25.2 a game and a 3-2 record, with losses at Denver and at the Giants by a combined 12 points.",
+   "Lawrence's passer rating through Week 11 was 120.6 at home and 90.9 on the road.",
+   "Head coach: Liam Coen, who faces the Bears for the first time. Jacksonville has not beaten the Bears since 2016.",
+   "Playoff picture: the AFC's No. 2 seed, with a 92% chance to win its division in NFL.com's model."
   ],
   "analysis": [
-   "The worry is pass protection. Williams went 4 of 10 for 39 yards when pressured in Detroit, and Jacksonville allows just 16.7 points a game. Without Loveland, the line and backs carry more of the blocking.",
-   "The Bears' best edge is where Lawrence plays. His passer rating drops from 120.6 at home to 90.9 on the road. A December crowd at Soldier Field and steady pressure give the Bears their best chance."
+   "This is the best defense the Bears have seen in weeks. Jacksonville is third in points allowed, fourth in expected points per play and first against the run. What it does not do is rush the passer: 1.9 sacks a game, 28th in the league. After four sacks in Detroit, that gives Caleb Williams time, and the Jaguars' secondary just lost Jarrian Jones for the season.",
+   "On the other side, the Bears' pass rush meets a line on its third left tackle, and Lawrence may be without his top back, top receiver and tight end. The Bears' weak spot is still the run defense, 31st in yards allowed per carry at 5.0. If Tuten sits, that test gets easier.",
+   "Add it up and the Bears are a fair 3.5-point favorite. The danger is turnovers. Jacksonville takes care of the ball and the Bears have not."
   ],
-  "opponent": "Jaguars"
+  "opponent": "Jaguars",
+  "strengths": [
+   {
+    "title": "Scoring defense.",
+    "text": "Jacksonville allows 17.0 points a game, third-fewest in the NFL. The Bears score 27.4, seventh-most. Sunday shows which number is real."
+   },
+   {
+    "title": "Run defense.",
+    "text": "92.6 rushing yards allowed a game (6th), 3.8 a carry (7th), and first in the league in expected points against the run. The Bears run for 142.7 a game (4th), so this is strength against strength."
+   },
+   {
+    "title": "Trevor Lawrence.",
+    "text": "221 of 337 for 2,843 yards, 22 touchdowns, 7 interceptions and a 105.0 rating. The Bears allow 7.8 yards per pass, 25th in the league."
+   },
+   {
+    "title": "The turnover battle.",
+    "text": "Plus 0.7 turnovers a game, third-best. The Jaguars give it away 0.8 times a game (5th-fewest) and have 12 interceptions. The Bears give it away 1.8 times a game, 28th."
+   },
+   {
+    "title": "Third down, both ways.",
+    "text": "The offense converts 43.7% (6th) and the defense allows 32.6% (3rd). The Bears are fourth on offense at 45.5% and first on defense at 27.3%."
+   }
+  ],
+  "weaknesses": [
+   {
+    "title": "Pass rush.",
+    "text": "1.9 sacks a game, 28th in the NFL, and 21 all season. Josh Hines-Allen leads with 4.5. Caleb Williams took four sacks in Detroit, so a quiet rush helps."
+   },
+   {
+    "title": "Offensive tackle.",
+    "text": "Left tackle Walker Little is out with a knee injury, weeks after starter Anton Harrison tore his ACL. Cole Van Lanen is the third man at the spot. The Bears have 33 sacks, 3.0 a game."
+   },
+   {
+    "title": "Health at the skill spots.",
+    "text": "Leading rusher Bhayshul Tuten (642 yards), leading receiver Parker Washington (748 yards) and tight end Brenton Strange (40 catches) all sat out Wednesday."
+   },
+   {
+    "title": "Life on the road.",
+    "text": "37.0 points a game at home, 25.2 on the road. Soldier Field in December is about as far from Jacksonville as the schedule gets."
+   },
+   {
+    "title": "An easy schedule so far.",
+    "text": "Second-easiest in the league by DVOA and third-easiest by ESPN's FPI, per Covers. The Bears are one of the best teams they have seen."
+   }
+  ],
+  "sw_sources": [
+   {
+    "label": "TeamRankings: Jaguars",
+    "url": "https://www.teamrankings.com/nfl/team/jacksonville-jaguars/stats"
+   },
+   {
+    "label": "TeamRankings: Bears",
+    "url": "https://www.teamrankings.com/nfl/team/chicago-bears/stats"
+   },
+   {
+    "label": "Athlon: matchup numbers",
+    "url": "https://athlonsports.com/nfl/how-caleb-williams-and-bears-offense-have-an-edge-against-jaguars-in-week-13"
+   },
+   {
+    "label": "Athlon: truths and lies",
+    "url": "https://athlonsports.com/nfl/jaguars-truths-lies-week-13-bears"
+   },
+   {
+    "label": "Athlon: offensive line",
+    "url": "https://athlonsports.com/nfl/jaguars-endless-offensive-line-injuries-gives-bears-pass-rush-an-opening-to-dominate"
+   },
+   {
+    "label": "Covers",
+    "url": "https://www.covers.com/nfl/jaguars-vs-bears-prediction-picks-odds-early-leans-week-13-2026"
+   },
+   {
+    "label": "ESPN Jaguars stats",
+    "url": "https://www.espn.com/nfl/team/stats/_/name/jax/jacksonville-jaguars"
+   },
+   {
+    "label": "Florida Times-Union injury report",
+    "url": "https://sports.yahoo.com/nfl/articles/jaguars-injury-report-parker-washington-213038345.html"
+   },
+   {
+    "label": "WRUF",
+    "url": "https://www.wruf.com/headlines/2026/12/02/jaguars-battle-injuries-eye-windy-city-showdown/"
+   }
+  ],
+  "opp_stats": {
+   "note": "Per-game numbers and NFL ranks from TeamRankings, read Wednesday, Dec. 2. Both teams have played 11 games.",
+   "ranks": {
+    "off": {
+     "pf": {
+      "rank": 4,
+      "pg": "29.5",
+      "tie": false
+     },
+     "tot": {
+      "rank": 10,
+      "pg": "357.1",
+      "tie": false
+     },
+     "pass": {
+      "rank": 9,
+      "pg": "245.4",
+      "tie": false
+     },
+     "rush": {
+      "rank": 17,
+      "pg": "111.7",
+      "tie": false
+     },
+     "sacked": {
+      "rank": 6,
+      "pg": "1.6",
+      "tie": false
+     },
+     "giveaways": {
+      "rank": 5,
+      "pg": "0.8",
+      "tie": false
+     }
+    },
+    "def": {
+     "pa": {
+      "rank": 3,
+      "pg": "17.0",
+      "tie": false
+     },
+     "yds": {
+      "rank": 8,
+      "pg": "315.9",
+      "tie": false
+     },
+     "pass": {
+      "rank": 20,
+      "pg": "223.3",
+      "tie": false
+     },
+     "rush": {
+      "rank": 6,
+      "pg": "92.6",
+      "tie": false
+     },
+     "sacks": {
+      "rank": 28,
+      "pg": "1.9",
+      "tie": true
+     },
+     "ints": {
+      "rank": 4,
+      "pg": "1.1",
+      "tie": false
+     },
+     "takeaways": {
+      "rank": 7,
+      "pg": "1.5",
+      "tie": false
+     }
+    }
+   },
+   "sources": [
+    {
+     "label": "TeamRankings: Jaguars stats",
+     "url": "https://www.teamrankings.com/nfl/team/jacksonville-jaguars/stats"
+    },
+    {
+     "label": "Sacks per game",
+     "url": "https://www.teamrankings.com/nfl/stat/sacks-per-game"
+    },
+    {
+     "label": "Sacks allowed per game",
+     "url": "https://www.teamrankings.com/nfl/stat/qb-sacked-per-game"
+    },
+    {
+     "label": "Interceptions per game",
+     "url": "https://www.teamrankings.com/nfl/stat/interceptions-per-game"
+    }
+   ]
+  },
+  "opp_leaders": {
+   "rows": [
+    {
+     "name": "Trevor Lawrence",
+     "pos": "QB",
+     "line": "221 of 337 (65.6%), 2,843 yards, 22 TD, 7 INT, 105.0 passer rating"
+    },
+    {
+     "name": "Bhayshul Tuten",
+     "pos": "RB",
+     "line": "158 carries, 642 yards, 5 TD in 10 games"
+    },
+    {
+     "name": "Parker Washington",
+     "pos": "WR",
+     "line": "44 catches, 748 yards, 6 TD in 10 games"
+    },
+    {
+     "name": "Jakobi Meyers",
+     "pos": "WR",
+     "line": "39 catches, 553 yards, 2 TD"
+    },
+    {
+     "name": "Foyesade Oluokun",
+     "pos": "LB",
+     "line": "84 tackles, 2 interceptions"
+    },
+    {
+     "name": "Jourdan Lewis and Travis Hunter",
+     "pos": "DB",
+     "line": "3 interceptions each"
+    },
+    {
+     "name": "Josh Hines-Allen",
+     "pos": "DE",
+     "line": "Team sack leader: 4.5 sacks"
+    }
+   ],
+   "note": "From ESPN's Jaguars stats page, read Dec. 2. Athlon reports the same sack and interception totals.",
+   "sources": [
+    {
+     "label": "ESPN Jaguars stats",
+     "url": "https://www.espn.com/nfl/team/stats/_/name/jax/jacksonville-jaguars"
+    },
+    {
+     "label": "Athlon",
+     "url": "https://athlonsports.com/nfl/jaguars-truths-lies-week-13-bears"
+    }
+   ]
+  },
+  "opp_injuries": {
+   "note": "Wednesday, Dec. 2, the Jaguars' first report of the week. Thursday's report comes after practice. Game status comes Friday.",
+   "rows": [
+    {
+     "player": "Bhayshul Tuten",
+     "pos": "RB",
+     "injury": "Ankle, foot",
+     "status": "Missed the Titans game. Coach Liam Coen expects a clearer picture by Friday.",
+     "wed": "DNP",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Parker Washington",
+     "pos": "WR",
+     "injury": "Shoulder",
+     "status": "Missed the Titans game. Coen said he ran this week and feels better.",
+     "wed": "DNP",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Brenton Strange",
+     "pos": "TE",
+     "injury": "Concussion",
+     "status": "In the concussion protocol.",
+     "wed": "DNP",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Wyatt Milum",
+     "pos": "OL",
+     "injury": "Concussion",
+     "status": "In the concussion protocol.",
+     "wed": "DNP",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Walker Little",
+     "pos": "OL",
+     "injury": "Knee",
+     "status": "Reported as a season-ending injury.",
+     "wed": "DNP",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Jarrian Jones",
+     "pos": "CB",
+     "injury": "Knee",
+     "status": "Coen said he will miss the rest of the season.",
+     "wed": "DNP",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Jakobi Meyers",
+     "pos": "WR",
+     "injury": "Ankle",
+     "status": "-",
+     "wed": "Limited",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Dennis Gardeck",
+     "pos": "LB",
+     "injury": "Neck",
+     "status": "-",
+     "wed": "Limited",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Quintin Morris",
+     "pos": "TE",
+     "injury": "Ankle",
+     "status": "-",
+     "wed": "Limited",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Kaevon Merriweather",
+     "pos": "S",
+     "injury": "Foot",
+     "status": "Left the Titans game.",
+     "wed": "Limited",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Caleb Ransaw",
+     "pos": "S",
+     "injury": "Hamstring",
+     "status": "ESPN lists him on injured reserve since Oct. 6.",
+     "wed": "Limited",
+     "thu": "-",
+     "fri": "-"
+    },
+    {
+     "player": "Patrick Mekari",
+     "pos": "OL",
+     "injury": "Back",
+     "status": "On injured reserve, designated to return.",
+     "wed": "Full",
+     "thu": "-",
+     "fri": "-"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Florida Times-Union, via Yahoo",
+     "url": "https://sports.yahoo.com/nfl/articles/jaguars-injury-report-parker-washington-213038345.html"
+    },
+    {
+     "label": "ESPN Jaguars injuries",
+     "url": "https://www.espn.com/nfl/team/injuries/_/name/jax/jacksonville-jaguars"
+    },
+    {
+     "label": "Wire Report on Coen",
+     "url": "https://wire.report/article/jaguars-tuten-washington-and-strange-miss-wednesday-practice-2026-12-02"
+    },
+    {
+     "label": "WRUF",
+     "url": "https://www.wruf.com/headlines/2026/12/02/jaguars-battle-injuries-eye-windy-city-showdown/"
+    }
+   ]
+  },
+  "opp_ir": {
+   "note": "The Jaguars' injured reserve list, from ESPN's team injuries page, read Dec. 2. ESPN gives no return dates beyond what is shown.",
+   "rows": [
+    {
+     "player": "Anton Harrison",
+     "pos": "OT",
+     "injury": "Knee (torn ACL)",
+     "back": "Out for the season"
+    },
+    {
+     "player": "Patrick Mekari",
+     "pos": "OL",
+     "injury": "Back",
+     "back": "Designated to return. Practiced in full Wednesday."
+    },
+    {
+     "player": "B.J. Green II",
+     "pos": "DE",
+     "injury": "Forearm",
+     "back": "Designated to return"
+    },
+    {
+     "player": "Zach Durfee",
+     "pos": "DE",
+     "injury": "Upper body",
+     "back": "Went on IR Aug. 30 with a designation to return"
+    },
+    {
+     "player": "Caleb Ransaw",
+     "pos": "S",
+     "injury": "Knee",
+     "back": "On IR since Oct. 6. Limited in practice Wednesday."
+    },
+    {
+     "player": "Eric Murray",
+     "pos": "S",
+     "injury": "Elbow",
+     "back": "On IR since Nov. 3. No return date reported."
+    },
+    {
+     "player": "DaVon Hamilton",
+     "pos": "DT",
+     "injury": "Knee",
+     "back": "On IR since Nov. 3. No return date reported."
+    },
+    {
+     "player": "Others",
+     "pos": "",
+     "injury": "On IR since August",
+     "back": "Sam Mustipher (C), Parker Hughes (LB), Jared Bartlett (LB), Garrett DiGiorgio (OT)"
+    }
+   ],
+   "sources": [
+    {
+     "label": "ESPN Jaguars injuries",
+     "url": "https://www.espn.com/nfl/team/injuries/_/name/jax/jacksonville-jaguars"
+    }
+   ]
+  }
  },
  "coach": [
+  {
+   "text": "His Tuesday press conference, on how Caleb Williams and Rome Odunze have grown.",
+   "url": "https://www.youtube.com/watch?v=DTxpnSmPygw",
+   "link_text": "Watch (YouTube)"
+  },
+  {
+   "text": "On the team's Bears, etc. podcast he said different units can carry the Bears on different days: \"I think that's what makes us a dangerous football team.\"",
+   "url": "https://sports.yahoo.com/nfl/articles/ben-johnson-reveals-why-bears-191151619.html",
+   "link_text": "Read"
+  },
+  {
+   "text": "He wants the end of first halves fixed. Opponents have scored in the last 30 seconds of the half in five straight games.",
+   "url": "https://chicago.suntimes.com/bears/2026/12/01/bears-ben-johnson-defense-end-first-half-struggles-nfl-lions-austin-booker-daniel-hardy",
+   "link_text": "Read"
+  },
   {
    "text": "His Monday press conference, looking back at the Lions game.",
    "url": "https://www.youtube.com/watch?v=RIfWtHRNF6Q",
    "link_text": "Watch (YouTube)"
-  },
-  {
-   "text": "Ben Johnson said the Lions sat on top of the division and had what the Bears wanted, so they went to take it. He expected a slugfest and got one, and said he has a ton of respect for Detroit.",
-   "url": "https://sports.yahoo.com/nfl/articles/ben-johnson-sends-message-lions-221414726.html",
-   "link_text": "Read"
-  },
-  {
-   "text": "His full postgame press conference, and his thank-you to a team he called a special bunch.",
-   "url": "https://www.chicagobears.com/video/ben-johnson-on-bears-thanksgiving-victory-vs-lions-we-needed-that-press-conference",
-   "link_text": "Watch on Bears.com"
-  },
-  {
-   "text": "His locker room speech.",
-   "url": "https://www.chicagobears.com/video/ben-johnson-locker-room-speech-after-thanksgiving-win-over-lions",
-   "link_text": "Watch on Bears.com"
   }
  ],
  "players": [
@@ -348,180 +784,273 @@
  ],
  "numbers_note": "Sources: Bears.com recap; Sportradar box score.",
  "injuries": {
-  "note": "First official practice report for the Jaguars game comes out Wednesday, Dec. 2. Columns fill in as the reports come out.",
+  "note": "Wednesday, Dec. 2, the Bears' first report of the week. They did not practice, so it is an estimate. Thursday's report comes after practice. Game status comes Friday.",
   "rows": [
    {
     "player": "Colston Loveland",
     "pos": "TE",
     "injury": "Knee (MCL sprain)",
-    "status": "Week to week. Second opinion says he should avoid IR.",
-    "wed": "-",
+    "status": "Week to week. Ben Johnson expects him back this season.",
+    "wed": "DNP (est.)",
+    "thu": "-",
+    "fri": "-"
+   },
+   {
+    "player": "Kyler Gordon",
+    "pos": "CB",
+    "injury": "Shoulder",
+    "status": "Has missed the last two games.",
+    "wed": "DNP (est.)",
     "thu": "-",
     "fri": "-"
    },
    {
     "player": "Caleb Williams",
     "pos": "QB",
-    "injury": "Ribs (bruise)",
-    "status": "X-rays clean. He called it a bruise.",
-    "wed": "-",
+    "injury": "Right finger",
+    "status": "-",
+    "wed": "Full (est.)",
     "thu": "-",
     "fri": "-"
    },
    {
-    "player": "Cole Kmet",
+    "player": "Garrett Bradbury",
+    "pos": "C",
+    "injury": "Elbow",
+    "status": "-",
+    "wed": "Full (est.)",
+    "thu": "-",
+    "fri": "-"
+   },
+   {
+    "player": "Elijah Hicks",
+    "pos": "S",
+    "injury": "Concussion",
+    "status": "Missed the Lions game.",
+    "wed": "Full (est.)",
+    "thu": "-",
+    "fri": "-"
+   },
+   {
+    "player": "Roschon Johnson",
+    "pos": "RB",
+    "injury": "Ankle",
+    "status": "Missed the Lions game.",
+    "wed": "Full (est.)",
+    "thu": "-",
+    "fri": "-"
+   },
+   {
+    "player": "Hayden Large",
     "pos": "TE",
-    "injury": "Season-ending",
-    "status": "On injured reserve since Oct. 23",
-    "wed": "-",
+    "injury": "Abdomen",
+    "status": "On injured reserve, designated to return.",
+    "wed": "Full (est.)",
     "thu": "-",
     "fri": "-"
    }
   ],
   "sources": [
    {
-    "label": "Schefter on Loveland",
-    "url": "https://www.espn.com/contributor/adam-schefter/2ee7e7b998248"
+    "label": "Sun-Times injury report",
+    "url": "https://chicago.suntimes.com/bears/2026/12/02/bears-injury-report-kyler-gordon-colston-loveland-jaguars-nfl"
    },
    {
-    "label": "Williams update",
-    "url": "https://beargoggleson.com/caleb-williams-provides-an-update-after-postgame-injury-scare"
+    "label": "Bears Wire, via Yahoo",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-jaguars-wednesday-injury-report-210716842.html"
    },
    {
-    "label": "ESPN on Kmet",
-    "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game"
+    "label": "Heavy on Loveland",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/bears-colston-loveland-injury-update-jaguars/"
+   },
+   {
+    "label": "Bears.com: who was out in Detroit",
+    "url": "https://www.chicagobears.com/news/three-bears-players-ruled-out-of-thanksgiving-game-in-detroit-injury-update"
    }
   ]
  },
  "roster": {
+  "title": "Roster moves and team news",
   "items": [
    {
-    "text": "Dayo Odeyingbo had surgery on his quad and is not expected to return from injured reserve this season, per Brad Biggs.",
-    "url": "https://www.bleachernation.com/bears/2026/11/27/dayo-odeyingbo-update/"
+    "text": "Wednesday: the Bears signed running back Salvon Ahmed to the active roster and offensive lineman C.J. Hanson to the practice squad.",
+    "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-december-2-2026"
+   },
+   {
+    "text": "Why Ahmed: he had used all three of his practice squad call-ups, so signing him was the only way to keep playing him. He has 108 yards on 14 carries in three games, including a 46-yard run in Detroit.",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-sign-rb-salvon-ahmed-213722682.html"
+   },
+   {
+    "text": "Monday: the Bears signed running back Dameon Pierce to the practice squad and released safety Keidron Smith, per Heavy. Bears.com has not posted that move.",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/keidron-smith-dameon-pierce-roster-news/"
+   },
+   {
+    "text": "Wednesday, Bears.com: FOX has Joe Davis, Greg Olsen and Pam Oliver on Sunday's game. Jeff Joniak and Tom Thayer have the radio call on ESPN 1000.",
+    "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-jacksonville-jaguars-football-2026-week-13-listen-stream-tv-radio-football-online-nfl"
+   },
+   {
+    "text": "Tuesday, Bears.com: Caleb Williams says his second year in Ben Johnson's system has him playing with more confidence.",
+    "url": "https://www.chicagobears.com/news/caleb-williams-familiarity-with-system-paying-dividends"
+   },
+   {
+    "text": "Tuesday, Bears.com: Ben Johnson praised D'Andre Swift's pass catching after his 97 receiving yards in Detroit.",
+    "url": "https://www.chicagobears.com/news/ben-johnson-lauds-d-andre-swift-for-pass-catching-ability"
+   },
+   {
+    "text": "Monday, Bears.com: T.J. Edwards on the two late tackles that set up the comeback in Detroit.",
+    "url": "https://www.chicagobears.com/news/i-wanted-to-take-my-shot-t-j-edwards-redeems-himself-with-crucial-late-game-tackles-to-help-fuel-bears-thanksgiving-comeback"
+   },
+   {
+    "text": "Monday, Bears.com: five things that stood out to Ben Johnson from the Thanksgiving win, including Loveland's injury.",
+    "url": "https://www.chicagobears.com/news/5-things-that-stood-out-to-bears-coach-ben-johnson-in-thanksgiving-win"
+   },
+   {
+    "text": "Bears.com: the NFL is hosting a watch party in Barcelona for Sunday's Bears-Jaguars game.",
+    "url": "https://www.chicagobears.com/news/nfl-to-host-watch-party-in-barcelona-for-bears-jaguars-dec-6-game"
    },
    {
     "text": "With Loveland out, Sam Roush is expected to start at tight end. Stephen Carlson filled in Thursday too.",
     "url": "https://sports.yahoo.com/nfl/articles/colston-loveland-unlikely-placed-ir-194139303.html"
+   }
+  ],
+  "sources": [
+   {
+    "label": "ChicagoBears.com",
+    "url": "https://www.chicagobears.com/"
    },
    {
-    "text": "Trade talk is done for the season. The deadline passed Nov. 10, and the Bears' only in-season trade was the Oct. 29 deal for All-Pro defensive tackle Jeffery Simmons, which cost two first-round picks.",
-    "url": "https://sports.yahoo.com/articles/bears-stay-quiet-trade-deadline-210057970.html"
+    "label": "Bears.com news",
+    "url": "https://www.chicagobears.com/news/"
    },
    {
-    "text": "Before the deadline, cornerback and defensive end were the rumored needs, and Khalil Mack's name came up. The Chargers kept him.",
-    "url": "https://sports.yahoo.com/articles/bears-stay-quiet-trade-deadline-210057970.html"
+    "label": "Bears.com roster moves",
+    "url": "https://www.chicagobears.com/news/roster-moves"
    },
    {
-    "text": "From here to March, this section tracks signings, practice squad moves, waivers and contract news."
+    "label": "Heavy",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/keidron-smith-dameon-pierce-roster-news/"
+   },
+   {
+    "label": "Bears Wire, via Yahoo",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-sign-rb-salvon-ahmed-213722682.html"
    }
   ]
  },
  "opinions": {
   "summary": {
-   "agree": "Williams is clutch, and the Bears are a real threat in the NFC.",
-   "worry": "The run defense and the pass protection. Gibbs had 205 yards; Williams took four sacks.",
-   "argument": "Did the Bears win it or did the Lions lose it? Detroit drew costly penalties and went for it on fourth-and-4 late instead of kicking. Expect that debate all week."
+   "agree": "The Bears are a top-four team. ESPN, Yahoo and ProFootballTalk rank them third, and NFL.com has them fourth.",
+   "worry": "Sunday's matchup. Jacksonville has the No. 3 scoring defense, and the Bears' run defense is 31st in yards allowed per carry.",
+   "argument": "Can the Bears beat the 49ers? Colin Cowherd says they are the only team that can. Most rankings still have the 49ers first."
   },
+  "spotlight": {
+   "who": "Patrick Smith, Chicago Sun-Times",
+   "text": "The Bears have let opponents score in the last 30 seconds of the first half in five straight games. That adds up to 27 points, 13 of them on the final play of a half. Ben Johnson said the defense has to hold, and the offense has to stop handing the ball back with time left.",
+   "why": "Everyone is talking about the fourth-quarter comebacks. Smith found one habit that keeps making them necessary.",
+   "url": "https://chicago.suntimes.com/bears/2026/12/01/bears-ben-johnson-defense-end-first-half-struggles-nfl-lions-austin-booker-daniel-hardy"
+  },
+  "interesting": [
+   {
+    "text": "Colin Cowherd named the Bears the only team that can beat the 49ers, pointing to their defense and run game.",
+    "url": "https://sports.yahoo.com/nfl/articles/colin-cowherd-names-bears-only-191012261.html"
+   },
+   {
+    "text": "Athlon's Jobe Morrison says the matchup is close on paper, but the Jaguars' top-ranked run defense and thin secondary make this a game for Caleb Williams to win through the air.",
+    "url": "https://athlonsports.com/nfl/how-caleb-williams-and-bears-offense-have-an-edge-against-jaguars-in-week-13"
+   },
+   {
+    "text": "Covers' Neil Parker notes the Jaguars have played the second-easiest schedule in the league by DVOA.",
+    "url": "https://www.covers.com/nfl/jaguars-vs-bears-prediction-picks-odds-early-leans-week-13-2026"
+   },
+   {
+    "text": "SI Betting went the other way and took Jacksonville with the points, calling it a game neither team should be favored in by more than a field goal.",
+    "url": "https://www.si.com/betting/jaguars-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
+   }
+  ],
   "national": [
    {
-    "who": "Stephen A. Smith, ESPN",
-    "text": "Posted right after the game that Williams \"is just that dude.\" He gave Detroit credit, then wondered if either team can beat the 49ers.",
-    "url": "https://ballexclusives.com/stephen-a-smith-says-caleb-williams-is-just-that-dude-after-bears-beat-lions/"
+    "who": "Colin Cowherd",
+    "text": "Says the Bears are the only team that can beat the 49ers.",
+    "url": "https://sports.yahoo.com/nfl/articles/colin-cowherd-names-bears-only-191012261.html"
    },
    {
-    "who": "Rich Eisen",
-    "text": "His instant reaction: game of the year.",
-    "url": "https://www.youtube.com/watch?v=gw_apW3OwRg",
+    "who": "Mike Florio, ProFootballTalk",
+    "text": "Moved the Bears to No. 3 and wrote that they \"absolutely could do it\" and reach the Super Bowl.",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-power-rankings"
+   },
+   {
+    "who": "Nick Shook, NFL.com",
+    "text": "Moved the Bears from seventh to fourth. He wrote that the Detroit comeback shows a team that is \"not easily shaken.\"",
+    "url": "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season"
+   },
+   {
+    "who": "Frank Schwab, Yahoo Sports",
+    "text": "Kept the Bears third and singled out T.J. Edwards' fourth-down stop on Jahmyr Gibbs.",
+    "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-13-seattles-super-bowl-encore-hinges-on-them-figuring-out-what-do-to-at-qb-044045074.html"
+   },
+   {
+    "who": "Nick Wright, FS1's First Things First",
+    "text": "His weekly quarterback tiers. The video's title says Trevor Lawrence and Caleb Williams both climbed. They are Sunday's two quarterbacks.",
+    "url": "https://www.youtube.com/watch?v=3AtrWqlDTuM",
     "link_text": "Watch (YouTube)"
    },
    {
-    "who": "Mike Tirico and Cris Collinsworth, NBC",
-    "text": "Explained why Williams and the Bears were so impressive.",
-    "url": "https://www.youtube.com/watch?v=JlSfCZdvguE",
+    "who": "Dan Orlovsky, ESPN",
+    "text": "Says trust is the key to Caleb Williams' emergence, going by the video's title.",
+    "url": "https://www.youtube.com/watch?v=ecS77ZF5gkI",
     "link_text": "Watch (YouTube)"
-   },
-   {
-    "who": "Danny Parkins, Greg Jennings and Eric Mangini, FS1's First Things First",
-    "text": "Debated what Caleb's fourth quarter means for the Bears. Parkins built a Thanksgiving title pie of Super Bowl chances with the Bears in the mix.",
-    "url": "https://www.youtube.com/watch?v=M7C6XPC_DlQ",
-    "link_text": "Watch (YouTube)"
-   },
-   {
-    "who": "ESPN's Bears coverage",
-    "text": "The concern: Williams went 4 of 10 for 39 yards under pressure and took a season-high four sacks.",
-    "url": "https://www.espn.com/nfl/story/_/id/50605750/jahmyr-gibbs-lions-caleb-williams-bears-thanksgiving-game"
    }
   ],
   "chicago": [
    {
-    "who": "Brad Biggs, Chicago Tribune",
-    "text": "Called it the biggest game in this rivalry since 1991 and the Bears' best regular-season road win in a long time.",
-    "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-1st-place-just-120000319.html"
+    "who": "Courtney Cronin, ESPN",
+    "text": "Reported that Luther Burden III was not at Tuesday's practice. He was not on Wednesday's injury report, so the worry has cooled.",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-week-13-injury-report-211315918.html"
+   },
+   {
+    "who": "Brendan Sugrue, Bears Wire",
+    "text": "Salvon Ahmed earned his roster spot: at least five yards a carry in each of his three games.",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-sign-rb-salvon-ahmed-213722682.html"
    },
    {
     "who": "Chicago Sun-Times",
-    "text": "Headline: the win shouldn't have happened, and it did. Calls the NFC North the best division in football.",
-    "url": "https://chicago.suntimes.com/bears/2026/11/26/bears-lions-thanksgiving-chicago-detroit-caleb-williams-rome-odunze-ben-johnson-nfl"
+    "text": "Kyler Gordon and Colston Loveland were the only Bears listed as not practicing on Wednesday's estimated report.",
+    "url": "https://chicago.suntimes.com/bears/2026/12/02/bears-injury-report-kyler-gordon-colston-loveland-jaguars-nfl"
    },
    {
-    "who": "Marc Silverman, ESPN 1000",
-    "text": "Noted before the game that 8-2 was the best start since 2006, the last Super Bowl year, and warned of a gauntlet ahead.",
-    "url": "https://www.shawlocal.com/bears/2026/11/25/silvy-buckle-up-for-the-gauntlet-ahead-and-give-thanks-for-where-the-bears-are-today/"
+    "who": "Bears.com",
+    "text": "Caleb Williams says knowing the system in year two is why he is playing faster.",
+    "url": "https://www.chicagobears.com/news/caleb-williams-familiarity-with-system-paying-dividends"
    }
   ],
   "shows": [
    {
     "who": "CHGO Bears",
-    "text": "Postgame show on Williams and Odunze finishing the comeback.",
-    "url": "https://www.youtube.com/watch?v=rHvgFCcUaFw",
+    "text": "Wednesday's show on how rookie safety Dillon Thieneman became a steal of the draft.",
+    "url": "https://www.youtube.com/watch?v=KxXTWkvgsd4",
     "link_text": "Watch (YouTube)"
    },
    {
-    "who": "Hoge & Jahns",
-    "text": "Live breakdown of how the Bears went from 0-2 in the division to first place.",
-    "url": "https://www.youtube.com/watch?v=gUyOfh_7HLw",
+    "who": "CHGO Bears",
+    "text": "Tuesday's show on Ben Johnson's message during the six-game win streak: entitled to nothing.",
+    "url": "https://www.youtube.com/watch?v=N8yfGvvdPxs",
     "link_text": "Watch (YouTube)"
    },
    {
-    "who": "Take The North (Mark Grote, Adam Studzinski)",
-    "text": "Reaction episode on the win and first place.",
-    "url": "https://www.youtube.com/watch?v=yWBi-hRm8ow",
+    "who": "ESPN 1000 Chicago",
+    "text": "Tuesday's show on Williams and Odunze, with a Loveland injury update.",
+    "url": "https://www.youtube.com/watch?v=mD7Ju4obwt8",
     "link_text": "Watch (YouTube)"
    },
    {
-    "who": "Olin Kreutz, Patrick Mannelly and Gabe Ramirez",
-    "text": "Two former Bears and a host react to the win.",
-    "url": "https://www.youtube.com/watch?v=oLjpfcYSKT4",
+    "who": "Bears Now with Harrison Graham",
+    "text": "Bears-Jaguars preview, injury news and an early score prediction.",
+    "url": "https://www.youtube.com/watch?v=0caM2gR61e8",
     "link_text": "Watch (YouTube)"
-   }
-  ],
-  "spotlight": {
-   "who": "Chris Kwiecinski, FOX 32 Chicago",
-   "text": "Two Thanksgivings ago the Bears let the clock run out in Detroit, and the coach was fired the next day. This year they won in the same building. His point: the Bears used to be known for losses nobody could explain. Now they win the games they need.",
-   "why": "Everyone replayed the finish. Kwiecinski measured how far the franchise has come since the low point of 2024, which explains why this win felt bigger than one game.",
-   "url": "https://fox32chicago.com/sports/column-thrilling-thanksgiving-2-years-chicago-bears-nfc-north"
-  },
-  "interesting": [
-   {
-    "text": "Heavy argued the Jaguars' pile of injuries from Sunday hands the Bears an edge next week.",
-    "url": "https://heavy.com/sports/nfl/chicago-bears/jaguars-washington-tuten-strange-little-loveland-injuries/"
-   },
-   {
-    "text": "Marc Silverman of ESPN 1000 pointed out that 8-2 was the Bears' best start since 2006, the last time they reached the Super Bowl. Now they are 9-2.",
-    "url": "https://www.shawlocal.com/bears/2026/11/25/silvy-buckle-up-for-the-gauntlet-ahead-and-give-thanks-for-where-the-bears-are-today/"
-   },
-   {
-    "text": "Stephen A. Smith praised Williams, then asked whether the Bears or the Lions can beat the 49ers.",
-    "url": "https://ballexclusives.com/stephen-a-smith-says-caleb-williams-is-just-that-dude-after-bears-beat-lions/"
-   },
-   {
-    "text": "The Sun-Times called the NFC North the best division in football. Three of the Bears' last six games are in it.",
-    "url": "https://chicago.suntimes.com/bears/2026/11/26/bears-lions-thanksgiving-chicago-detroit-caleb-williams-rome-odunze-ben-johnson-nfl"
    }
   ]
  },
  "standings": {
-  "note": "As of Sunday night, Nov. 29. Carolina plays at Tampa Bay on Monday night.",
+  "note": "As of Wednesday, Dec. 2. Carolina beat Tampa Bay on Monday night to finish Week 12.",
   "division": [
    {
     "team": "Bears",
@@ -559,7 +1088,7 @@
    {
     "seed": "4",
     "team": "Panthers",
-    "rec": "5-5"
+    "rec": "6-5"
    },
    {
     "seed": "5",
@@ -577,73 +1106,67 @@
     "rec": "7-4"
    }
   ],
-  "if_today": "If the playoffs started today, the No. 2 Bears would host the No. 7 Rams at Soldier Field. The Seahawks and Packers (both 6-5) are just outside."
+  "if_today": "If the playoffs started today, the No. 2 Bears would host the No. 7 Rams at Soldier Field. The Packers and Seahawks (both 6-5) are just outside."
  },
  "rankings": {
-  "note": "Where national outlets rank the Bears, week by week. The next lists come out Tuesday.",
+  "note": "Where national outlets rank the Bears, week by week. The Week 13 lists came out Tuesday, Dec. 1.",
   "headers": [
    "Outlet",
-   "This week (Wk 12)",
-   "Last week (Wk 11)",
+   "This week (Wk 13)",
+   "Last week (Wk 12)",
    "Change"
   ],
   "rows": [
    [
     "Yahoo Sports",
     "3",
-    "5",
-    "Up 2"
-   ],
-   [
-    "CBS Sports (Pete Prisco)",
     "3",
-    "-",
-    "-"
-   ],
-   [
-    "ESPN",
-    "4",
-    "4",
     "Same"
    ],
    [
-    "ProFootballTalk",
+    "ESPN",
+    "3",
     "4",
-    "5",
+    "Up 1"
+   ],
+   [
+    "ProFootballTalk",
+    "3",
+    "4",
     "Up 1"
    ],
    [
     "NFL.com",
+    "4",
     "7",
-    "8",
-    "Up 1"
+    "Up 3"
    ]
   ],
-  "after": "Since the win, FanSided's NFL Spin Zone moved the Bears to No. 2 in the NFC, with a +69 point differential, third-best in the conference.",
+  "after": "ESPN's top seven: 49ers, Bills, Bears, then the Lions fifth, Jaguars sixth and Vikings seventh. The Packers are 12th.",
   "sources": [
+   {
+    "label": "Week 13 roundup",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-power-rankings-round-week-190000164.html"
+   },
+   {
+    "label": "ESPN",
+    "url": "https://www.espn.com/nfl/story/_/id/50645384/nfl-power-rankings-week-13-draft-position-needs-quarterbacks"
+   },
+   {
+    "label": "NFL.com",
+    "url": "https://www.nfl.com/news/nfl-power-rankings-week-13-2026-nfl-season"
+   },
+   {
+    "label": "Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-13-seattles-super-bowl-encore-hinges-on-them-figuring-out-what-do-to-at-qb-044045074.html"
+   },
+   {
+    "label": "ProFootballTalk",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-power-rankings"
+   },
    {
     "label": "Week 12 roundup",
     "url": "https://sports.yahoo.com/nfl/articles/bears-power-rankings-round-week-200000353.html"
-   },
-   {
-    "label": "Week 10 roundup",
-    "url": "https://sports.yahoo.com/articles/bears-week-10-power-rankings-200000081.html"
-   },
-   {
-    "label": "Week 8 roundup",
-    "url": "https://sports.yahoo.com/articles/bears-power-rankings-roundup-week-180000799.html"
-   },
-   {
-    "label": "Week 7 roundup",
-    "url": "https://sports.yahoo.com/articles/bears-power-rankings-roundup-week-165439050.html"
-   },
-   {
-    "label": "Prisco",
-    "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-12-power-rankings-thanksgiving-games/"
-   },
-   {
-    "label": "NFL Spin Zone",
-    "url": "https://nflspinzone.com/nfl-power-rankings-week-12-updated-nfc-rankings-following-thanksgiving/4"
    }
   ]
  },
@@ -651,21 +1174,25 @@
   "items": [
    {
     "label": "Offense",
-    "text": "10th in DVOA and 11th in EPA per play going into the Lions game. Good, not yet the juggernaut people expected. Thursday's 39 points should bump it."
+    "text": "9th in DVOA and 10th in EPA per play after the Lions game, per Covers and Athlon. The success rate is 8th at 47.3%. Still good, still not a juggernaut."
    },
    {
     "label": "Defense",
-    "text": "Top 10 in EPA heading into Week 11, and called elite apart from big plays. The run defense was the soft spot before Gibbs ran through it."
+    "text": "A split personality. TeamRankings has it first on third down and second in sack rate (8.9%), but 31st in yards allowed per carry (5.0) and 29th in yards allowed per play (6.0)."
    }
   ],
   "sources": [
    {
-    "label": "Yahoo / Windy City Gridiron",
-    "url": "https://sports.yahoo.com/nfl/articles/confident-chicago-bears-offense-010000410.html"
+    "label": "Covers",
+    "url": "https://www.covers.com/nfl/jaguars-vs-bears-prediction-picks-odds-early-leans-week-13-2026"
    },
    {
     "label": "Athlon",
-    "url": "https://athlonsports.com/nfl/bears-analytics-week-11-are-the-bears-for-real-what-the-analytics-say-about-their-performance-so-far"
+    "url": "https://athlonsports.com/nfl/how-caleb-williams-and-bears-offense-have-an-edge-against-jaguars-in-week-13"
+   },
+   {
+    "label": "TeamRankings",
+    "url": "https://www.teamrankings.com/nfl/team/chicago-bears/stats"
    }
   ]
  },
@@ -706,64 +1233,40 @@
  },
  "videos": [
   {
+   "title": "Jaguars vs. Bears: Week 13 game preview",
+   "channel": "NFL, YouTube",
+   "url": "https://www.youtube.com/watch?v=FtdQhdyy6jI",
+   "note": "10 minutes, posted Wednesday."
+  },
+  {
+   "title": "Ben Johnson reflects on Week 12 and looks ahead to the Jaguars",
+   "channel": "Chicago Bears on YouTube",
+   "url": "https://www.youtube.com/watch?v=urQ7zUVR3MY",
+   "note": "The Bears, etc. podcast. 32 minutes, posted Tuesday."
+  },
+  {
+   "title": "Bears vs. Jaguars preview, injury news and an early score prediction",
+   "channel": "Bears Now, YouTube",
+   "url": "https://www.youtube.com/watch?v=0caM2gR61e8",
+   "note": "16 minutes, posted Tuesday."
+  },
+  {
+   "title": "Entitled to nothing: Ben Johnson on staying locked in",
+   "channel": "CHGO, YouTube",
+   "url": "https://www.youtube.com/watch?v=N8yfGvvdPxs",
+   "note": "One hour, posted Tuesday."
+  },
+  {
+   "title": "Caleb Williams and Rome Odunze look unstoppable",
+   "channel": "ESPN 1000 Chicago, YouTube",
+   "url": "https://www.youtube.com/watch?v=mD7Ju4obwt8",
+   "note": "47 minutes, posted Tuesday."
+  },
+  {
    "title": "Titans vs. Jaguars highlights",
    "channel": "NFL, YouTube",
    "url": "https://www.youtube.com/watch?v=Avdf5AnKaFc",
    "note": "A look at Sunday's opponent. 14 minutes, posted Sunday."
-  },
-  {
-   "title": "Seahawks vs. 49ers: the crazy ending",
-   "channel": "NFL, YouTube",
-   "url": "https://www.youtube.com/watch?v=5jXIMUx5te0",
-   "note": "The comeback that kept the 49ers a game ahead. 12 minutes, posted Sunday."
-  },
-  {
-   "title": "Caleb Williams, Ben Johnson and more react",
-   "channel": "NFL on FOX, YouTube",
-   "url": "https://www.youtube.com/watch?v=Bv4cTzd1JFU",
-   "note": "Postgame interviews."
-  },
-  {
-   "title": "The Four Families: Thanksgiving Special (full episode)",
-   "channel": "Slobby The Bear, YouTube",
-   "url": "https://youtu.be/2d2H1yahmUc",
-   "note": "11 minutes, posted Saturday. About 21,000 views."
-  },
-  {
-   "title": "Bears locker room goes crazy",
-   "channel": "YouTube",
-   "url": "https://www.youtube.com/watch?v=Haqqcc_49Mg",
-   "note": "Simmons, Edwards, Monangai."
-  },
-  {
-   "title": "Hoge & Jahns live breakdown",
-   "channel": "Hoge & Jahns, YouTube",
-   "url": "https://www.youtube.com/watch?v=gUyOfh_7HLw",
-   "note": "From 0-2 in the division to first place."
-  },
-  {
-   "title": "Tirico and Collinsworth on the win",
-   "channel": "NBC, YouTube",
-   "url": "https://www.youtube.com/watch?v=JlSfCZdvguE",
-   "note": "Why the Bears impressed."
-  },
-  {
-   "title": "Take The North, Ep. 563",
-   "channel": "YouTube",
-   "url": "https://www.youtube.com/watch?v=yWBi-hRm8ow",
-   "note": "Mark Grote and Adam Studzinski react."
-  },
-  {
-   "title": "Bears vs. Lions highlights, team cut",
-   "channel": "Chicago Bears on YouTube",
-   "url": "https://www.youtube.com/watch?v=wzcOumJMY2g",
-   "note": "The official team version."
-  },
-  {
-   "title": "CHGO Bears postgame",
-   "channel": "CHGO, YouTube",
-   "url": "https://www.youtube.com/watch?v=rHvgFCcUaFw",
-   "note": "Full reaction show."
   }
  ],
  "channels": [
@@ -810,24 +1313,30 @@
  ],
  "fun": [
   {
-   "title": "Full circle.",
-   "text": "Two Thanksgivings ago the Bears lost in Detroit when the clock ran out with a timeout in their pocket, and the coach was fired the next day. The Lions' offensive coordinator that afternoon was Ben Johnson. On Thursday he won there as the Bears' head coach, with zero timeouts left."
+   "title": "Three and done, the good kind.",
+   "text": "A practice squad player can be called up for only three games. Salvon Ahmed used all three and ran for 108 yards on 14 carries. So the Bears had to sign him for real to keep handing him the ball.",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-sign-rb-salvon-ahmed-213722682.html",
+   "link_text": "Read"
   },
   {
-   "title": "Bears history.",
-   "text": "The first Bears-Lions Thanksgiving game, in 1934, was the first NFL game broadcast coast to coast, on 94 NBC radio stations. The Bears won 19-16.",
-   "url": "https://sports.yahoo.com/nfl/articles/vintage-chicago-tribune-chicago-bears-150000424.html",
-   "link_text": "Tribune vintage photos"
+   "title": "Barcelona is watching.",
+   "text": "The NFL is hosting a watch party in Barcelona for Sunday's Bears-Jaguars game. Kickoff there is 7:00 PM.",
+   "url": "https://www.chicagobears.com/news/nfl-to-host-watch-party-in-barcelona-for-bears-jaguars-dec-6-game",
+   "link_text": "Bears.com"
   },
   {
-   "title": "Where Iceman comes from.",
-   "text": "Williams earned the nickname last season for his late-game comebacks. He has said he likes it.",
-   "url": "https://bleacherreport.com/articles/25538112-caleb-williams-drops-epic-quote-video-after-clutch-td-bears-thanksgiving-win-vs-lions",
+   "title": "A first for the other coach.",
+   "text": "Jaguars coach Liam Coen has never coached a game against the Bears. Jacksonville's last win over Chicago was in 2016.",
+   "url": "https://www.wruf.com/headlines/2026/12/02/jaguars-battle-injuries-eye-windy-city-showdown/",
    "link_text": "Read"
   }
  ],
- "question": "Eleven games in, who is the Bears' MVP so far? Reply to this email.",
+ "question": "What is your final score for Bears-Jaguars, and who scores the first Bears touchdown? Reply to this email.",
  "archive": [
+  [
+   "2026-12-02",
+   "Wed Dec 2: The first injury reports are in, and Jacksonville's is longer."
+  ],
   [
    "2026-11-30",
    "Mon Nov 30: Back to work, and Jacksonville is hurting."
@@ -842,69 +1351,64 @@
   ]
  ],
  "hq_url": "https://lakefrontgridiron.com",
- "countdown": "Jaguars in 6 days",
- "countdown_days": "6 days",
+ "countdown": "Jaguars in 4 days",
+ "countdown_days": "4 days",
  "countdown_label": "to Jaguars at Soldier Field",
  "quick_hits": [
   {
-   "who": "A to Z Sports",
-   "text": "Ian Rapoport would not be surprised if Jaguars running back Bhayshul Tuten and receiver Parker Washington miss multiple weeks. Tuten leads Jacksonville with 868 scrimmage yards.",
-   "url": "https://atozsports.com/nfl/chicago-bears-news/bears-week-13-jaguars-injuries-parker-washington-bhayshul-tuten/"
+   "who": "Bears.com",
+   "text": "The Bears signed running back Salvon Ahmed to the active roster and offensive lineman C.J. Hanson to the practice squad on Wednesday.",
+   "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-december-2-2026"
   },
   {
-   "who": "Windy City Gridiron",
-   "text": "Bears players said they wanted Thursday's win for Ben Johnson against his old team, and Caleb Williams talked about the work and sacrifices Johnson puts in.",
-   "url": "https://www.windycitygridiron.com/chicago-bears-news/128625/bears-players-rally-around-ben-johnson-in-win-over-the-lions"
+   "who": "Chicago Sun-Times",
+   "text": "The Bears did not practice Wednesday. On the estimated report, only Kyler Gordon (shoulder) and Colston Loveland (knee) were listed as out.",
+   "url": "https://chicago.suntimes.com/bears/2026/12/02/bears-injury-report-kyler-gordon-colston-loveland-jaguars-nfl"
   },
   {
-   "who": "Front Office Sports",
-   "text": "Illinois' fall veto session runs Dec. 1-3, and votes on a stadium bill to keep the Bears in the state were expected in this second half.",
-   "url": "https://frontofficesports.com/?p=256213"
+   "who": "Florida Times-Union",
+   "text": "Six Jaguars did not practice Wednesday: Tuten, Washington, Strange, Milum, Little and Jarrian Jones. Five more were limited.",
+   "url": "https://sports.yahoo.com/nfl/articles/jaguars-injury-report-parker-washington-213038345.html"
   },
   {
-   "who": "The Associated Press",
-   "text": "Called it the 49ers' biggest comeback since the 2023 NFC title game, and said the loss puts Seattle's playoff hopes in danger nine months after it won the Super Bowl on the same field.",
-   "url": "https://www.clickondetroit.com/sports/2026/11/30/mac-jones-rallies-the-49ers-from-14-points-down-to-beat-the-seahawks-20-17/"
+   "who": "Bears Wire",
+   "text": "Luther Burden III missed Tuesday's practice but is not on the injury report, which points to him playing Sunday.",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-week-13-injury-report-211315918.html"
   },
   {
-   "who": "Big Cat Country",
-   "text": "The Jaguars lost left tackle Walker Little and cornerback Jarrian Jones to knee injuries and tight end Brenton Strange to a concussion in the second half Sunday.",
-   "url": "https://www.bigcatcountry.com/jacksonville-jaguars-news/92084/jags-titans-injuries-walker-little-jarrian-jones-brenton-strange"
+   "who": "WRUF",
+   "text": "Jaguars coach Liam Coen sounded confident Bhayshul Tuten could play Sunday even with little practice time.",
+   "url": "https://www.wruf.com/headlines/2026/12/02/jaguars-battle-injuries-eye-windy-city-showdown/"
   },
   {
-   "who": "Yahoo Sports",
-   "text": "The Vikings started fast, went flat for two quarters, then pulled away on two late Michael Penix Jr. turnovers.",
-   "url": "https://sports.yahoo.com/nfl/articles/vikings-start-finish-strong-beat-205801113.html"
+   "who": "Heavy",
+   "text": "On Monday the Bears added running back Dameon Pierce to the practice squad and released safety Keidron Smith.",
+   "url": "https://heavy.com/sports/nfl/chicago-bears/keidron-smith-dameon-pierce-roster-news/"
   },
   {
-   "who": "Sports Betting Dime",
-   "text": "Opening line for Jaguars at Bears: Bears by 3.5, over/under 49.5.",
-   "url": "https://www.sportsbettingdime.com/news/nfl/nfl-week-13-odds-opening-spread-moneyline-total-for-all-16-games/"
+   "who": "Capitol Fax",
+   "text": "The stadium bill needs a two-thirds vote in the House before the veto session ends Thursday. If it waits until January, a simple majority is enough.",
+   "url": "https://capitolfax.com/2026/12/02/news-coverage-roundup-pritzker-lawmakers-optimistic-about-bears-stadium-bill/"
   },
   {
-   "who": "Brad Biggs, Chicago Tribune",
-   "text": "Reported Friday that defensive end Dayo Odeyingbo had quad surgery and is not expected back this season.",
-   "url": "https://atozsports.com/nfl/chicago-bears-news/bears-dayo-odeyingbo-injury-surgery-out-for-season-dennis-allen/"
+   "who": "Chicago Sun-Times",
+   "text": "House Speaker Chris Welch on the stadium talks Tuesday: \"I think we're almost there.\"",
+   "url": "https://chicago.suntimes.com/bears-stadium/2026/12/01/illinois-lawmakers-bears-stadium-bill-veto-session"
   },
   {
-   "who": "Kurt Benkert, former Packers QB",
-   "text": "Posted that Caleb Williams is the iceman whether you want to accept it or not.",
-   "url": "https://www.profootballnetwork.com/caleb-williams-iceman-rome-odunze/"
+   "who": "NFL.com",
+   "text": "Next Gen Stats gives the Bears a 96% chance to make the playoffs, 44% to win the division and 16% to get the NFC's top seed.",
+   "url": "https://nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season?remove_header="
   },
   {
-   "who": "Big Cat, Barstool",
-   "text": "Called Odunze's winner an unreal catch and toe tap.",
-   "url": "https://www.profootballnetwork.com/caleb-williams-iceman-rome-odunze/"
+   "who": "Bears.com",
+   "text": "FOX is sending Joe Davis, Greg Olsen and Pam Oliver to Soldier Field on Sunday.",
+   "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-jacksonville-jaguars-football-2026-week-13-listen-stream-tv-radio-football-online-nfl"
   },
   {
-   "who": "Adam Schefter, ESPN",
-   "text": "Second opinion on Loveland's sprained MCL: he should avoid injured reserve and is week to week.",
-   "url": "https://www.espn.com/contributor/adam-schefter/2ee7e7b998248"
-  },
-  {
-   "who": "Windy City Gridiron",
-   "text": "Stock up on Odunze: the 41-yard score saved the game and the toe-tap won it. With Kmet and Loveland out, he and Burden carry more of the passing game.",
-   "url": "https://www.windycitygridiron.com/chicago-bears-news/128565/stock-up-stock-down-bears-shock-lions-on-thanksgiving"
+   "who": "SI Betting",
+   "text": "BetMGM's line on Wednesday: Bears by 3.5, with an over/under of 49.",
+   "url": "https://www.si.com/betting/jaguars-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
   }
  ],
  "ir": {
@@ -913,8 +1417,8 @@
    {
     "player": "Hayden Large",
     "pos": "TE",
-    "injury": "Undisclosed",
-    "back": "Eligible Week 13"
+    "injury": "Abdomen",
+    "back": "Designated to return. Listed as full on Wednesday's estimated report."
    },
    {
     "player": "Zavier Scott",
@@ -962,7 +1466,7 @@
     "player": "Others",
     "pos": "",
     "injury": "Season-ending IR",
-    "back": "Brittain Brown (RB), Dallis Flowers (CB), Nikola Kalinic (TE), Nephi Sewell (LB)"
+    "back": "Brittain Brown (RB), Dallis Flowers (CB), Nikola Kalinic (TE), Nephi Sewell (LB), Ruben Hyppolite II (LB)"
    }
   ],
   "sources": [
@@ -985,6 +1489,10 @@
    {
     "label": "A to Z Sports on Odeyingbo",
     "url": "https://atozsports.com/nfl/chicago-bears-news/bears-dayo-odeyingbo-injury-surgery-out-for-season-dennis-allen/"
+   },
+   {
+    "label": "Heavy on Large",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/bears-colston-loveland-injury-update-jaguars/"
    }
   ]
  },
@@ -996,7 +1504,8 @@
    9,
    10,
    11,
-   12
+   12,
+   13
   ],
   "series": {
    "Yahoo": [
@@ -1006,6 +1515,7 @@
     4,
     4,
     5,
+    3,
     3
    ],
    "ESPN": [
@@ -1015,7 +1525,8 @@
     5,
     4,
     4,
-    4
+    4,
+    3
    ],
    "PFT": [
     15,
@@ -1024,7 +1535,8 @@
     5,
     5,
     5,
-    4
+    4,
+    3
    ],
    "NFL.com": [
     13,
@@ -1033,7 +1545,8 @@
     3,
     4,
     8,
-    7
+    7,
+    4
    ]
   }
  },
@@ -1296,7 +1809,7 @@
      "tie": false
     },
     "pass": {
-     "rank": 12,
+     "rank": 11,
      "pg": "240.5",
      "tie": false
     },
@@ -1306,12 +1819,12 @@
      "tie": false
     },
     "sacked": {
-     "rank": 15,
+     "rank": 16,
      "pg": "2.4",
-     "tie": false
+     "tie": true
     },
     "giveaways": {
-     "rank": 27,
+     "rank": 28,
      "pg": "1.8",
      "tie": false
     }
@@ -1323,12 +1836,12 @@
      "tie": false
     },
     "yds": {
-     "rank": 17,
+     "rank": 16,
      "pg": "332.2",
      "tie": false
     },
     "pass": {
-     "rank": 19,
+     "rank": 21,
      "pg": "224.4",
      "tie": false
     },
@@ -1348,12 +1861,12 @@
      "tie": true
     },
     "takeaways": {
-     "rank": 9,
+     "rank": 10,
      "pg": "1.5",
      "tie": false
     }
    },
-   "note": "NFL ranks from TeamRankings through the Thanksgiving game, read Nov. 28. Most teams play Sunday, so ranks can move.",
+   "note": "NFL ranks from TeamRankings through Week 12, read Wednesday, Dec. 2. The Bears' numbers have not changed since Thanksgiving. Some ranks moved because other teams played.",
    "sources": [
     {
      "label": "TeamRankings: Bears stats",
@@ -1374,7 +1887,7 @@
    ]
   },
   "extras": {
-   "note": "The Bears' best and worst NFL ranks outside the main chart numbers.",
+   "note": "The Bears' best and worst NFL ranks outside the main chart numbers, read Dec. 2.",
    "best": [
     {
      "rank": 1,
@@ -1387,7 +1900,7 @@
      "value": "56.2% of the game"
     },
     {
-     "rank": 3,
+     "rank": 2,
      "label": "sack rate",
      "value": "sacks on 8.9% of opponent pass plays"
     },
@@ -1404,7 +1917,7 @@
    ],
    "worst": [
     {
-     "rank": 30,
+     "rank": 31,
      "label": "yards allowed per rush",
      "value": "5.0"
     },
@@ -1414,17 +1927,17 @@
      "value": "6.0"
     },
     {
-     "rank": 27,
+     "rank": 28,
      "label": "giveaways",
      "value": "1.8 a game"
     },
     {
-     "rank": 26,
+     "rank": 25,
      "label": "yards allowed per pass",
      "value": "7.8"
     },
     {
-     "rank": 25,
+     "rank": 23,
      "label": "turnover margin",
      "value": "minus 0.4 a game"
     }
@@ -1462,6 +1975,12 @@
     "measure": "DVOA / EPA",
     "off": "10th / 11th",
     "def": "-"
+   },
+   {
+    "date": "Dec. 2",
+    "measure": "DVOA / EPA",
+    "off": "9th / 10th",
+    "def": "-"
    }
   ],
   "sources": [
@@ -1480,6 +1999,10 @@
    {
     "label": "Yahoo / WCG (Nov 25)",
     "url": "https://sports.yahoo.com/nfl/articles/confident-chicago-bears-offense-010000410.html"
+   },
+   {
+    "label": "Covers (Dec 2)",
+    "url": "https://www.covers.com/nfl/jaguars-vs-bears-prediction-picks-odds-early-leans-week-13-2026"
    }
   ]
  },
@@ -1487,15 +2010,15 @@
   "bears": [
    {
     "label": "Make the playoffs",
-    "pct": 95,
-    "odds": "-1900",
-    "src": "Next Gen Stats, Nov 27 (odds converted)"
+    "pct": 96,
+    "odds": "-2400",
+    "src": "Next Gen Stats, Dec 1 (odds converted)"
    },
    {
     "label": "Win the NFC North",
-    "pct": 49,
-    "odds": "+105",
-    "src": "Next Gen Stats, Nov 27 (odds converted)"
+    "pct": 44,
+    "odds": "+125",
+    "src": "Next Gen Stats, Dec 1 (odds converted)"
    },
    {
     "label": "Win the NFC",
@@ -1507,7 +2030,7 @@
     "label": "Win the Super Bowl",
     "pct": 10.5,
     "odds": "+850",
-    "src": "DraftKings, Nov 25"
+    "src": "DraftKings, Dec 1"
    }
   ],
   "trend": [
@@ -1530,16 +2053,21 @@
     "label": "Nov 27",
     "playoff": 95,
     "division": 49
+   },
+   {
+    "label": "Dec 1",
+    "playoff": 96,
+    "division": 44
    }
   ],
-  "trend_note": "Oct. 16 and Nov. 12 from ESPN's FPI; Nov. 24 and Nov. 27 from Next Gen Stats on NFL.com. Different models, so read the trend, not the exact step.",
+  "trend_note": "Oct. 16 and Nov. 12 from ESPN's FPI; Nov. 24, Nov. 27 and Dec. 1 from Next Gen Stats on NFL.com. Different models, so read the trend, not the exact step. The division chance dipped because the Lions and Vikings both won on Sunday.",
   "divisions": [
    {
     "name": "NFC North",
     "teams": [
      [
       "Bears",
-      49
+      44
      ],
      [
       "Lions",
@@ -1547,7 +2075,7 @@
      ],
      [
       "Vikings",
-      "Not reported"
+      27
      ],
      [
       "Packers",
@@ -1560,7 +2088,11 @@
     "teams": [
      [
       "49ers",
-      90
+      98
+     ],
+     [
+      "Rams",
+      2
      ]
     ]
    },
@@ -1569,7 +2101,11 @@
     "teams": [
      [
       "Giants",
-      65
+      69
+     ],
+     [
+      "Commanders",
+      25
      ]
     ]
    },
@@ -1578,11 +2114,7 @@
     "teams": [
      [
       "Panthers",
-      56
-     ],
-     [
-      "Buccaneers",
-      29
+      85
      ]
     ]
    },
@@ -1600,15 +2132,11 @@
     "teams": [
      [
       "Bengals",
-      80
-     ],
-     [
-      "Browns",
-      11
+      79
      ],
      [
       "Steelers",
-      9
+      16
      ]
     ]
    },
@@ -1617,7 +2145,7 @@
     "teams": [
      [
       "Jaguars",
-      91
+      92
      ]
     ]
    },
@@ -1626,16 +2154,16 @@
     "teams": [
      [
       "Broncos",
-      56
+      59
      ],
      [
       "Chiefs",
-      44
+      41
      ]
     ]
    }
   ],
-  "div_note": "Chances are from Next Gen Stats on NFL.com, Nov. 24 (NFC North updated Nov. 27 after Thanksgiving). The odds column is that percent converted to regular odds with no house cut. It is not a sportsbook price. Teams not listed were not reported; most are long shots. A to Z Sports' model after Thanksgiving: Bears 50%, Lions 26%, Vikings 24%.",
+  "div_note": "Chances are from Next Gen Stats on NFL.com, as of 3:00 PM ET on Dec. 1. The odds column is that percent converted to regular odds with no house cut. It is not a sportsbook price. Teams not listed were not reported; most are long shots. The same model gives the Bears a 16% chance at the NFC's No. 1 seed.",
   "nfc": [
    [
     "49ers",
@@ -1723,54 +2251,54 @@
   "sb": [
    [
     "49ers",
-    "+425"
+    "+400"
    ],
    [
     "Bills",
-    "+500"
+    "+460"
    ],
    [
     "Bears",
     "+850"
    ],
    [
-    "Jaguars",
-    "+900"
-   ],
-   [
-    "Chiefs",
-    "+900"
-   ],
-   [
     "Bengals",
     "+950"
    ],
    [
+    "Chiefs",
+    "+950"
+   ],
+   [
+    "Jaguars",
+    "+950"
+   ],
+   [
     "Rams",
-    "+1400"
+    "+1200"
    ],
    [
     "Broncos",
-    "+1500"
+    "+1600"
+   ],
+   [
+    "Vikings",
+    "+1800"
    ],
    [
     "Seahawks",
-    "+1600"
-   ],
-   [
-    "Lions",
-    "+1600"
+    "+1800"
    ]
   ],
-  "note": "DraftKings odds on Nov. 25, before the Thanksgiving games, with the percent chance each price implies. Sportsbook prices include a house cut, so each list adds up to more than 100%.",
+  "note": "Super Bowl list: DraftKings on Dec. 1, as shown by VegasInsider. NFC and AFC lists: DraftKings on Nov. 25, before the Thanksgiving games; no newer list was found this week. Each price shows the percent chance it implies. Sportsbook prices include a house cut, so each list adds up to more than 100%.",
   "sources": [
    {
-    "label": "NFL.com playoff probabilities",
-    "url": "https://www.nfl.com/news/nfl-playoff-picture-postseason-probabilities-week-12-2026-season"
+    "label": "NFL.com playoff probabilities (Dec 1)",
+    "url": "https://nfl.com/news/nfl-playoff-picture-postseason-probabilities-entering-week-13-of-the-2026-season?remove_header="
    },
    {
-    "label": "NFL.com Thanksgiving takeaways",
-    "url": "https://nfl.com/news/thanksgiving-tripleheader-what-we-learned-from-bears-lions-eagles-cowboys-chiefs-bills"
+    "label": "VegasInsider futures",
+    "url": "https://www.vegasinsider.com/nfl/odds/futures/"
    },
    {
     "label": "CBS Sports / DraftKings futures",
@@ -1787,63 +2315,51 @@
   ],
   "how_to": "+850 means a $100 bet wins $850. A minus number, like -185, means you bet $185 to win $100. The percent is the same thing written as a chance out of 100."
  },
- "trending_note": "The five most-viewed Bears videos since the Thanksgiving game. View counts read Monday at 5:15 PM ET.",
+ "trending_note": "The five most-viewed Bears videos posted since Sunday. View counts read Wednesday at 5:00 PM ET.",
  "trending": [
   {
-   "title": "Bears vs. Lions game highlights",
+   "title": "Game of the week: Bears vs. Lions, the full game",
    "channel": "NFL, YouTube",
-   "url": "https://www.youtube.com/watch?v=6mDrkExeNSY",
-   "note": "2.9 million views. 18 minutes."
+   "url": "https://www.youtube.com/watch?v=WRdZ9irLQNM",
+   "note": "287,000 views. Two hours and 10 minutes, posted Tuesday."
   },
   {
-   "title": "The crazy ending on Thanksgiving",
-   "channel": "NFL, YouTube",
-   "url": "https://www.youtube.com/watch?v=Etsgla0KIoE",
-   "note": "1.7 million views. 14 minutes."
-  },
-  {
-   "title": "Caleb Williams goes hero mode in the win over the Lions",
+   "title": "Trevor Lawrence and Caleb Williams climb Mahomes Mountain",
    "channel": "First Things First, YouTube",
-   "url": "https://www.youtube.com/watch?v=tNfnxv_lLuo",
-   "note": "437,000 views. Posted Friday."
+   "url": "https://www.youtube.com/watch?v=3AtrWqlDTuM",
+   "note": "267,000 views. 14 minutes, posted Tuesday."
   },
   {
-   "title": "Kings of the North? What the Bears proved",
+   "title": "Caleb Williams, undeniably clutch",
+   "channel": "First Things First, YouTube",
+   "url": "https://www.youtube.com/watch?v=0arhTOv_oOU",
+   "note": "253,000 views. 30 minutes, posted Monday."
+  },
+  {
+   "title": "Dan Orlovsky: trust is the key to Caleb Williams' emergence",
    "channel": "ESPN, YouTube",
-   "url": "https://www.youtube.com/watch?v=YalKuzaZdYw",
-   "note": "330,000 views. 14 minutes."
+   "url": "https://www.youtube.com/watch?v=ecS77ZF5gkI",
+   "note": "144,000 views. 9 minutes, posted Tuesday."
   },
   {
-   "title": "Rich Eisen: Game of the Year",
-   "channel": "The Rich Eisen Show, YouTube",
-   "url": "https://www.youtube.com/watch?v=gw_apW3OwRg",
-   "note": "237,000 views. 7 minutes."
+   "title": "Are the Bears catching a big break before the Jaguars game?",
+   "channel": "Bears Now, YouTube",
+   "url": "https://www.youtube.com/watch?v=1jQtdwWQres",
+   "note": "70,000 views. 13 minutes, posted Monday."
   }
  ],
  "shorts": [
   {
-   "title": "Thanksgiving in The North. What could possibly go wrong?",
-   "channel": "Slobby The Bear, YouTube Short",
-   "url": "https://www.youtube.com/shorts/7IOQvXYj1sg",
-   "note": "10,000 views. Posted Friday."
+   "title": "No complacency for Ben Johnson's Bears",
+   "channel": "CHGO, YouTube Short",
+   "url": "https://www.youtube.com/shorts/EUrgd0z3sqs",
+   "note": "26,000 views. Posted Tuesday."
   },
   {
-   "title": "Bears celebrate the comeback",
-   "channel": "YouTube Short",
-   "url": "https://www.youtube.com/shorts/TPP7poALI1A",
-   "note": "The sideline party."
-  },
-  {
-   "title": "Caleb Williams runs in the two-point try",
-   "channel": "Bears.com clip, free",
-   "url": "https://www.chicagobears.com/video/full-highlights-bears-thanksgiving-day-victory-over-lions",
-   "note": "From the full highlights page."
-  },
-  {
-   "title": "Danny Parkins' Super Bowl title pie",
-   "channel": "First Things First, YouTube",
-   "url": "https://www.youtube.com/watch?v=M7C6XPC_DlQ",
-   "note": "His pie of Super Bowl chances."
+   "title": "Ben Johnson is lifting the Bears to new heights",
+   "channel": "CHGO, YouTube Short",
+   "url": "https://www.youtube.com/shorts/YpiQO3tutC4",
+   "note": "9,000 views. Posted Tuesday."
   }
  ],
  "more_channels": [
@@ -1875,27 +2391,31 @@
  ],
  "teasers": [
   {
-   "text": "The Jaguars could be without two starters on offense. How long they may be out.",
+   "text": "New on the Injuries tab: the Jaguars' injury report, right under the Bears'. Six Jaguars sat out Wednesday.",
+   "tab": "injuries"
+  },
+  {
+   "text": "New on the Next game tab: the Jaguars' strengths, weaknesses and stats next to the Bears'. Their defense is third in points allowed.",
    "tab": "next-game"
   },
   {
-   "text": "New tab on Bears HQ: every coach and player press conference, starting with Ben Johnson on Monday.",
+   "text": "The Bears signed a running back who has 108 yards on 14 carries.",
+   "tab": "injuries"
+  },
+  {
+   "text": "Power rankings: three of the big four now have the Bears third.",
+   "tab": "stats"
+  },
+  {
+   "text": "Caleb Williams on Tuesday: \"I've got to keep striving.\" Two new press conferences are up.",
    "tab": "pressers"
   },
   {
-   "text": "Why Bears players wanted Thursday's win for Ben Johnson.",
-   "tab": "today"
-  },
-  {
-   "text": "A Bears stadium vote could come this week in Springfield.",
-   "tab": "today"
-  },
-  {
-   "text": "Question of the day: who is the Bears' MVP so far?",
-   "tab": "fun"
+   "text": "Got a score for Sunday? Send your guess, props or parlays for The Huddle.",
+   "tab": "huddle"
   }
  ],
- "updated_label": "Mon Nov 30, 5:25 PM ET",
+ "updated_label": "Wed Dec 2, 5:10 PM ET",
  "kickoff_iso": "2026-12-06T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -1923,9 +2443,14 @@
     "name": "Dillon Thieneman",
     "pos": "S",
     "line": "3 interceptions"
+   },
+   {
+    "name": "Austin Booker and Jeffery Simmons",
+    "pos": "DE, DT",
+    "line": "Team sack leader: 5 sacks each. Montez Sweat has 4."
    }
   ],
-  "note": "Williams from CBS Sports. Swift, Odunze and Thieneman are ESPN's totals through Week 11 plus the Detroit game. Burden from NFL Playoff Pass only. Tackle and sack leaders are left out because the stat sites disagree.",
+  "note": "Williams from CBS Sports. Swift, Odunze and Thieneman are ESPN's totals through the Detroit game. Burden from NFL Playoff Pass and ESPN. Sack leaders from ESPN's Bears stats page, read Dec. 2; Athlon reports the same totals. Tackle leaders are left out because the stat sites disagree.",
   "sources": [
    {
     "label": "CBS Sports",
@@ -1938,6 +2463,10 @@
    {
     "label": "NFL Playoff Pass",
     "url": "https://nflplayoffpass.com/team/chicago-bears/"
+   },
+   {
+    "label": "Athlon on the sack totals",
+    "url": "https://athlonsports.com/nfl/jaguars-truths-lies-week-13-bears"
    }
   ]
  },
@@ -2016,16 +2545,20 @@
  },
  "slobby": {
   "title": "Slobby's corner",
-  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Monday he posted the show's intro theme and its outro song, Welcome To The North. The free Thanksgiving Special full episode is still up.",
+  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Monday night he posted a new two-minute video, Every NFL Team Discusses Week 12. The free Thanksgiving Special full episode is still up.",
   "url": "https://youtu.be/2d2H1yahmUc",
   "link_text": "Watch the episode",
   "buttons": [
    {
-    "text": "New: The Four Families intro theme (3 min)",
+    "text": "New: Every NFL Team Discusses Week 12 (2 min)",
+    "url": "https://www.youtube.com/watch?v=b7SxdoHu97s"
+   },
+   {
+    "text": "The Four Families intro theme (3 min)",
     "url": "https://www.youtube.com/watch?v=zlmWqUiN27o"
    },
    {
-    "text": "New: Welcome To The North, the outro song (3 min)",
+    "text": "Welcome To The North, the outro song (3 min)",
     "url": "https://www.youtube.com/watch?v=8KYy94Mv_fU"
    },
    {
@@ -2146,55 +2679,49 @@
  "trending_title": "Most watched",
  "fresh": {
   "title": "Fresh from your channels",
-  "note": "The newest Bears upload from each channel you follow, read on YouTube Monday at 5:15 PM ET. Press conferences have their own tab.",
+  "note": "The newest Bears upload from each channel you follow, read on YouTube Wednesday at 5:00 PM ET. Press conferences have their own tab.",
   "items": [
    {
-    "title": "Bears, etc. podcast: recapping the 39-35 Thanksgiving win",
+    "title": "Kalif Raymond, mic'd up",
     "channel": "Chicago Bears",
-    "url": "https://www.youtube.com/watch?v=pCMx4Ca7eP0",
-    "note": "20,000 views. 42 minutes, posted Friday."
+    "url": "https://www.youtube.com/watch?v=lbzgYqPbPgA",
+    "note": "63,000 views. 5 minutes, posted Tuesday."
    },
    {
-    "title": "Lance Briggs calls out the Bears defense after allowing 35 points",
+    "title": "Steal of the draft: how Dillon Thieneman became an A+ pick",
     "channel": "CHGO",
-    "url": "https://www.youtube.com/watch?v=-DCwC1EvCS0",
-    "note": "42,000 views, posted Saturday morning."
+    "url": "https://www.youtube.com/watch?v=KxXTWkvgsd4",
+    "note": "5,300 views. 72 minutes, posted Wednesday."
    },
    {
-    "title": "Lions overshadowed by the Bears, and who can win it all",
+    "title": "Trevor Lawrence and Caleb Williams climb Mahomes Mountain",
     "channel": "First Things First",
-    "url": "https://www.youtube.com/watch?v=M7C6XPC_DlQ",
-    "note": "200,000 views, posted Friday."
+    "url": "https://www.youtube.com/watch?v=3AtrWqlDTuM",
+    "note": "267,000 views, posted Tuesday."
    },
    {
-    "title": "The Four Families: Thanksgiving Special (full episode)",
-    "channel": "Slobby The Bear",
-    "url": "https://youtu.be/2d2H1yahmUc",
-    "note": "29,000 views, posted Saturday."
-   },
-   {
-    "title": "Lions vs. Bears: who takes first place in the NFC North?",
+    "title": "NFC North Week 12 recap: Packers fall, Bears shock Lions",
     "channel": "NFC North Roundtable",
-    "url": "https://www.youtube.com/watch?v=TfCu6nPmKhc",
-    "note": "5,900 views. Their pregame show, posted Thursday."
+    "url": "https://www.youtube.com/watch?v=jBf_HNp9lqs",
+    "note": "Their weekly live show, scheduled for Wednesday evening."
    },
    {
-    "title": "Playoff seeding news, plus two key players hurt before the Jaguars game",
+    "title": "News from a Bears insider on the Salvon Ahmed signing",
     "channel": "Just Another Year Chicago",
-    "url": "https://www.youtube.com/watch?v=ieFg63BZtYE",
-    "note": "18,000 views, posted Monday morning."
+    "url": "https://www.youtube.com/watch?v=CUg0Xtlh02c",
+    "note": "12,000 views. 9 minutes, posted Wednesday morning."
    },
    {
-    "title": "Are the Bears catching a big break before the Jaguars game?",
+    "title": "Bears rumors: sign Jauan Jennings after the Vikings cut him?",
     "channel": "Bears Now",
-    "url": "https://www.youtube.com/watch?v=1jQtdwWQres",
-    "note": "30,000 views, posted Monday."
+    "url": "https://www.youtube.com/watch?v=OpnNWLP-3Xc",
+    "note": "20,000 views. 15 minutes, posted Wednesday morning. A rumor show, not a report."
    },
    {
-    "title": "The Bears made a statement against the Lions. Is it time for Super Bowl talk?",
+    "title": "Caleb Williams and Rome Odunze look unstoppable, plus a Loveland injury update",
     "channel": "ESPN 1000 Chicago",
-    "url": "https://www.youtube.com/watch?v=AL-faEJSPNI",
-    "note": "A one-hour show, posted Monday afternoon. 500 views in its first hour."
+    "url": "https://www.youtube.com/watch?v=mD7Ju4obwt8",
+    "note": "14,000 views. 47 minutes, posted Tuesday."
    }
   ]
  },
@@ -2202,6 +2729,12 @@
   "title": "Photo galleries",
   "note": "Photos stay on the sites that own them. Each card opens the gallery.",
   "items": [
+   {
+    "title": "Practice snaps: Week 13",
+    "source": "Bears.com",
+    "url": "https://www.chicagobears.com/photos/practice-snaps-2026-week-13",
+    "note": "Tuesday's practice for the Jaguars game."
+   },
    {
     "title": "Postgame celebration in Detroit",
     "source": "Bears.com",
@@ -2231,12 +2764,6 @@
     "source": "Yahoo Sports",
     "url": "https://sports.yahoo.com/nfl/articles/5-key-plays-led-bears-193230052.html",
     "note": "With the five key plays of the win."
-   },
-   {
-    "title": "Thanksgiving week in America",
-    "source": "CNN",
-    "url": "https://www.cnn.com/2026/11/26/us/gallery/thanksgiving",
-    "note": "Caleb Williams and the turkey legs made the national gallery."
    }
   ]
  },
@@ -2252,8 +2779,8 @@
  },
  "joniak": {
   "title": "Coach's Corner with Jeff Joniak",
-  "text": "Ben Johnson's weekly show with Jeff Joniak on ESPN Chicago, taped the week of the Thanksgiving game at Detroit.",
-  "url": "https://youtu.be/wu3LTRCIDdc",
+  "text": "This week's Ben Johnson Coaches Show with Jeff Joniak on ESPN Chicago, posted Tuesday. The topic in the title: why Caleb Williams is so clutch.",
+  "url": "https://youtu.be/kFHfZUd3HEU",
   "link_text": "Watch this week's episode",
   "channel": "ESPN Chicago"
  },
@@ -2354,31 +2881,45 @@
   "note": "Coaches and players at the podium this game week, from the Bears' official YouTube channel. Several go up each week after practice. Newest first.",
   "items": [
    {
+    "day": "Tuesday, Dec 1: after practice",
+    "title": "Caleb Williams: \"I've got to keep striving\"",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=G_k_tHO_P8Y",
+    "note": "Quarterback. 13 minutes, 47,000 views."
+   },
+   {
+    "day": "Tuesday, Dec 1: after practice",
+    "title": "Ben Johnson on the growth of Caleb Williams and Rome Odunze",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=DTxpnSmPygw",
+    "note": "Head coach. 12 minutes, 62,000 views."
+   },
+   {
     "day": "Monday, Nov 30: back at Halas Hall",
     "title": "Ben Johnson looks back at the Lions game",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=RIfWtHRNF6Q",
-    "note": "Head coach, on video from Halas Hall. 14 minutes, 30,000 views."
+    "note": "Head coach, on video from Halas Hall. 14 minutes, 121,000 views."
    },
    {
     "title": "Ben Johnson on the Thanksgiving win over the Lions",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=hzrBrah74LE",
-    "note": "Head coach. 12 minutes, 109,000 views.",
+    "note": "Head coach. 12 minutes, 110,000 views.",
     "day": "Thursday, Nov 26: after the Lions game"
    },
    {
     "title": "Caleb Williams on the comeback win over the Lions",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=PvgbuqN4rrU",
-    "note": "Quarterback. 13 minutes, 55,000 views.",
+    "note": "Quarterback. 13 minutes, 57,000 views.",
     "day": "Thursday, Nov 26: after the Lions game"
    },
    {
     "title": "Rome Odunze on his game-winning touchdown",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=Wy2bKV42ta8",
-    "note": "Receiver. 6 minutes, 42,000 views.",
+    "note": "Receiver. 6 minutes, 44,000 views.",
     "day": "Thursday, Nov 26: after the Lions game"
    }
   ],
@@ -2390,42 +2931,180 @@
   ]
  },
  "welcome": {
-  "title": "Welcome, Lori and Rick. And a new schedule.",
+  "title": "New on Bears HQ, thanks to Ethan.",
   "text": [
-   "Welcome to Lori and Rick, our first new readers. Craig passed the newsletter along, they asked to join, and now they're in.",
-   "Craig also asked a fair question: would people read this more if it came less often? Good call. Starting now, it comes Monday, Wednesday and Friday evenings. On game days you get two: a pregame issue in the morning and a postgame issue after the game. Bears HQ updates with each one. We're keeping the name. The Daily Bears sounds better than The Three Times a Week Bears.",
-   "How to read Bears HQ: an orange NEW tag marks anything added since the last issue, and the orange bubble on each tab counts what's new there. Check the bubbles and skip the rest."
+   "Ethan had some ideas for Bears HQ, and they made it in. The Injuries tab now shows the Jaguars' injury report and injured reserve right under the Bears'. The Next game tab has the Jaguars' strengths and weaknesses, and their stats side by side with the Bears'.",
+   "Also new: roster moves and team news straight from the Bears' own site, and the sack leader for both teams. The opponent sections change every week with who the Bears play.",
+   "One more change is coming. This newsletter is getting its own name and its own website, Lakefront Gridiron, so any Bears fan can sign up. Soon the email will come from Lakefront Gridiron (hello@lakefrontgridiron.com) instead of my Gmail. If you don't see it, check your spam folder. After the switch, reply all won't reach the group, so text me or email me your takes.",
+   "Got an idea of your own? Just reply to this email."
   ],
   "sign": "Chris"
  },
- "share_line": "Forward this to anyone in Bears Nation who would want it. If they'd like to keep getting it, they can reply to this email and I'll add them to the list, just like Lori and Rick.",
  "_new": {
-  "date": "2026-11-30",
+  "date": "2026-12-02",
   "on": true,
-  "since": "Sun, Nov 29",
+  "since": "Mon, Nov 30",
   "keys": [
-   "coach|6f88161e90",
-   "fresh.items|036d23a9f5",
-   "fresh.items|43d67d96cd",
-   "fresh.items|74cfaad5b4",
-   "fresh.items|9a8fc64904",
-   "huddle.items|51ad69c176",
-   "next_game.scouting|059ceb0630",
-   "overview.consensus|08a15ce8a3",
-   "overview.consensus|3610427e5b",
-   "overview.consensus|f15450ac89",
-   "overview.week|b59dc44e70",
-   "pressers.items|953d897972",
-   "quick_hits|3fd9765e8b",
-   "quick_hits|a20bd65df7",
-   "quick_hits|ff8193b120",
-   "rooting.rows|80d78aa17a",
-   "slobby|50d20384d9",
-   "trivia|031e896b44",
-   "trivia|148440ae2f",
-   "trivia|21ab2cbc3c",
-   "trivia|f204c6bf4d",
-   "trivia|f6539a10ae"
+   "coach|0e483fa9ea",
+   "coach|6c6a8e224a",
+   "coach|933b31cec2",
+   "fresh.items|008b8da9df",
+   "fresh.items|0759ad15aa",
+   "fresh.items|1888d0c010",
+   "fresh.items|47a3a72b5f",
+   "fresh.items|c7dabe2a7a",
+   "fresh.items|e37831c706",
+   "fresh.items|fb45b26e57",
+   "fun|6e68966216",
+   "fun|822916e07f",
+   "fun|d4f2fc328e",
+   "injuries.rows|5037c59a05",
+   "injuries.rows|547e08b098",
+   "injuries.rows|75e5894a93",
+   "injuries.rows|b117c084bf",
+   "injuries.rows|cf4c2588d2",
+   "injuries.rows|d1ff48f547",
+   "injuries.rows|f4c2f975cd",
+   "ir.rows|330c383b1f",
+   "ir.rows|e55901e9a1",
+   "joniak|2d2c46a6c9",
+   "leaders.rows|faf13f0fc9",
+   "next_game.analysis|1170d86258",
+   "next_game.bold|43eed480ed",
+   "next_game.bold|c8537a3460",
+   "next_game.keys|27c680948f",
+   "next_game.keys|42ad81aff0",
+   "next_game.keys|5ba6a91fa9",
+   "next_game.keys|89ad3d2c48",
+   "next_game.keys|d976fd9a73",
+   "next_game.keys|f852b4ace5",
+   "next_game.line|045c41ffd3",
+   "next_game.line|14326db05b",
+   "next_game.line|c5bc12a85b",
+   "next_game.opp_injuries.rows|43ae3c0c99",
+   "next_game.opp_injuries.rows|4ae8941be7",
+   "next_game.opp_injuries.rows|4c837e7287",
+   "next_game.opp_injuries.rows|500a111718",
+   "next_game.opp_injuries.rows|7b167ff3aa",
+   "next_game.opp_injuries.rows|7bc3c0a636",
+   "next_game.opp_injuries.rows|8c1eb53824",
+   "next_game.opp_injuries.rows|8c3c3cd31a",
+   "next_game.opp_injuries.rows|a5f2be4ab7",
+   "next_game.opp_injuries.rows|b21ee222d6",
+   "next_game.opp_injuries.rows|bdb627f8aa",
+   "next_game.opp_injuries.rows|f03514a7ec",
+   "next_game.opp_ir.rows|016b2822b1",
+   "next_game.opp_ir.rows|090c0f80f6",
+   "next_game.opp_ir.rows|28b6ee80a5",
+   "next_game.opp_ir.rows|3bd3c6ccc2",
+   "next_game.opp_ir.rows|4ebaf65a83",
+   "next_game.opp_ir.rows|870e0bf554",
+   "next_game.opp_ir.rows|b3652dbc19",
+   "next_game.opp_ir.rows|cadfed46da",
+   "next_game.opp_leaders.rows|03a2bad6a0",
+   "next_game.opp_leaders.rows|5da81de4f8",
+   "next_game.opp_leaders.rows|6e564d6cc7",
+   "next_game.opp_leaders.rows|7a286ea35b",
+   "next_game.opp_leaders.rows|88eae4bc73",
+   "next_game.opp_leaders.rows|a4976fca07",
+   "next_game.opp_leaders.rows|cc0cc44b70",
+   "next_game.opp_stats|9d655b2beb",
+   "next_game.picks|30cc762969",
+   "next_game.picks|8be03c3e22",
+   "next_game.picks|c1e69361db",
+   "next_game.scouting|394188e77a",
+   "next_game.scouting|57a00161ce",
+   "next_game.scouting|6609275508",
+   "next_game.scouting|af8d6c244d",
+   "next_game.scouting|dfd06e4505",
+   "next_game.scouting|ec3488e010",
+   "next_game.snapshot|6d34a83c2b",
+   "next_game.snapshot|fabbdf7d4f",
+   "next_game.strengths|111bf2f3c2",
+   "next_game.strengths|2bfc021fdc",
+   "next_game.strengths|3dca4a1be8",
+   "next_game.strengths|8fa708721b",
+   "next_game.strengths|f80dfd1e7b",
+   "next_game.watch|0e79928446",
+   "next_game.watch|f7e67ae15b",
+   "next_game.weaknesses|35c3100023",
+   "next_game.weaknesses|496e59782e",
+   "next_game.weaknesses|bd06b90c21",
+   "next_game.weaknesses|d83dfe21d8",
+   "next_game.weaknesses|e87d12ba6e",
+   "odds.bears|6bec1ea21d",
+   "odds.divisions|beacb457ee",
+   "odds.sb|5456e8f5a7",
+   "opinions.chicago|03d84871e7",
+   "opinions.chicago|37cd9498f3",
+   "opinions.chicago|81eb1212f0",
+   "opinions.chicago|8f83696e3f",
+   "opinions.interesting|03893e0d55",
+   "opinions.interesting|4794a71a3f",
+   "opinions.interesting|589d276e7e",
+   "opinions.interesting|c89f398e99",
+   "opinions.national|7a55bfcbc8",
+   "opinions.national|866b9cc73a",
+   "opinions.national|88d165791d",
+   "opinions.national|d1d9ee9101",
+   "opinions.national|e1ce798aee",
+   "opinions.national|ec4b757e36",
+   "opinions.shows|51dffdacd4",
+   "opinions.shows|b562cb45de",
+   "opinions.shows|ec834990eb",
+   "opinions.shows|f8cfda131d",
+   "opinions.spotlight|657d40ab0f",
+   "opinions.summary|efb4a1619f",
+   "overview.consensus|35c192b87b",
+   "overview.consensus|768cab553d",
+   "overview.consensus|8fa8f7f02a",
+   "overview.consensus|dcf8071a9d",
+   "overview.week|090b53192e",
+   "photos.items|fdedd064cf",
+   "pressers.items|0b0554514c",
+   "pressers.items|fbe5b79b04",
+   "quick_hits|348630377a",
+   "quick_hits|4a388d1bea",
+   "quick_hits|6e5b547741",
+   "quick_hits|7ffee8048e",
+   "quick_hits|879062d3b3",
+   "quick_hits|aa5fda96f1",
+   "quick_hits|b98ef64ee9",
+   "quick_hits|c36bb7529d",
+   "quick_hits|c630143065",
+   "quick_hits|e275a72a7f",
+   "quick_hits|ff28fe758d",
+   "rank_snapshots.rows|096a38c80d",
+   "rankings.rows|2b35dd7bf3",
+   "rankings.rows|56749ed49f",
+   "rankings.rows|76c28aed2f",
+   "rankings.rows|b1b92d7df4",
+   "roster.items|30520e9079",
+   "roster.items|476f1af349",
+   "roster.items|5420a306f4",
+   "roster.items|819482debe",
+   "roster.items|aa4fb0b46c",
+   "roster.items|bdeede35cf",
+   "roster.items|c512678bfb",
+   "roster.items|c747709e16",
+   "roster.items|e572561293",
+   "shorts|628a5530f0",
+   "shorts|dcfc678b54",
+   "slobby|8f7f904df9",
+   "standings.if_today|cff799d572",
+   "standings.nfc|f5482016cb",
+   "stats.extras|b4e25323ac",
+   "stats.ranks|5ca2419da2",
+   "trending|1cd45c830c",
+   "trending|25bf8e0a9d",
+   "trending|6f4c0b5164",
+   "trending|7be8f0f285",
+   "trending|d44cf7dbb4",
+   "videos|272c37adcc",
+   "videos|30323fa1a4",
+   "videos|9b6b7deea9",
+   "videos|c272204c42",
+   "videos|e7ffee64f3"
   ]
  }
 }
