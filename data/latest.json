@@ -2429,14 +2429,8 @@
   ],
   "how_to": "+850 means a $100 bet wins $850. A minus number, like -185, means you bet $185 to win $100. The percent is the same thing written as a chance out of 100."
  },
- "trending_note": "The five most-viewed Bears videos posted since Sunday. View counts read Wednesday at 5:00 PM ET.",
+ "trending_note": "The most-viewed Bears videos posted since Sunday. The full game replay is under Rewatch the game. View counts read Wednesday at 5:00 PM ET.",
  "trending": [
-  {
-   "title": "Game of the week: Bears vs. Lions, the full game",
-   "channel": "NFL, YouTube",
-   "url": "https://www.youtube.com/watch?v=WRdZ9irLQNM",
-   "note": "287,000 views. Two hours and 10 minutes, posted Tuesday."
-  },
   {
    "title": "Trevor Lawrence and Caleb Williams climb Mahomes Mountain",
    "channel": "First Things First, YouTube",
@@ -3244,6 +3238,43 @@
    "roster.items|37d17a5808",
    "roster.items|97493d2545",
    "roster.items|fe356f9add"
+  ]
+ },
+ "daily_video": {
+  "title": "Why Bears vs Jaguars Will be Fascinating for MANY Reasons in Week 13",
+  "channel": "The Rich Eisen Show, YouTube",
+  "url": "https://www.youtube.com/watch?v=OW2jf9eDrA0",
+  "note": "7 minutes. About 100,000 views, read Thursday at 5:40 PM ET. Posted Wednesday.",
+  "why": "It is the most watched new video since Wednesday's issue that is all about the Bears. Rich Eisen previews Sunday's game against the Jaguars in seven minutes.",
+  "picked": "2026-12-03"
+ },
+ "week_picks": [],
+ "replay": {
+  "title": "Rewatch the game",
+  "note": "Bears at Lions on Thanksgiving. It stays here until the Jaguars game is played.",
+  "items": [
+   {
+    "title": "Game of the week: Bears vs. Lions, the full game",
+    "channel": "NFL, YouTube",
+    "url": "https://www.youtube.com/watch?v=WRdZ9irLQNM",
+    "note": "Two hours and 10 minutes. 287,000 views, read Wednesday at 5:00 PM ET. Posted Tuesday."
+   },
+   {
+    "title": "Full highlights: the Bears' Thanksgiving Day win over the Lions",
+    "channel": "Bears.com",
+    "url": "https://www.chicagobears.com/video/full-highlights-bears-thanksgiving-day-victory-over-lions",
+    "note": "The short version, on the Bears' own site."
+   }
+  ],
+  "sources": [
+   {
+    "label": "NFL on YouTube",
+    "url": "https://www.youtube.com/@NFL"
+   },
+   {
+    "label": "Bears.com",
+    "url": "https://www.chicagobears.com/video/"
+   }
   ]
  }
 }

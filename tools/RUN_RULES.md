@@ -59,3 +59,39 @@ content.qb = {title "Caleb Williams on film", note, items, sources}. It shows in
 - Every other inline link is a small button. If link_text is a bare word (Read, Source, More, See it, Watch) the button shows the outlet's name from the address. A link_text that says more, like "Highlights (Bears.com)", shows as written. Nothing to do in content.
 - Sources lines did not change. Every fact still carries its source and link.
 - Never write a username or a real name from a post on the page. The tile shows the site's own post only after the reader presses it.
+
+## 8. Today's video (Chris, Dec 3, 2026). Builder v9.6.
+
+Chris: nobody will watch a two-hour game on the front page. Today leads with one video worth coming back for every day. The day after, it moves to the Watch tab.
+
+content.daily_video = {title, channel, url, note, why, picked}. Set a new one in every emailed issue and every site refresh. The builder shows it at the top of Today as "Today's video". On a game day the builder shows no pick, because the game-day block owns the top of Today.
+
+A video must pass all five rules:
+
+1. New. Posted since the last site update, which is about 24 hours. If nothing passes, go back 48 hours. Never the same video as the last pick.
+2. Length. 3 to 30 minutes is best. A full podcast or show episode can run up to 90 minutes. Nothing over 90. No full games, no replays of long live streams, no Shorts, nothing under a minute.
+3. Plays on the page. A YouTube video that is free, needs no login and can be embedded. Never the NFL's own channel, which blocks playback on other sites. Check by opening https://www.youtube.com/embed/<video id> in Chris's Chrome. If it says the video is unavailable, pick another.
+4. About the Bears. The Bears are the subject of the whole video. A league show segment that shares its time with another team does not pass. It can go in Most watched.
+5. A channel we trust. Chris's channels, the priority voices in the spec, Chicago TV news and the major outlets. No rumor titles that a web search cannot confirm, no reaction bait, no channel you cannot identify.
+
+How to pick among the videos that pass:
+
+- Read YouTube in Chris's Chrome. Search "chicago bears", "bears", "caleb williams" and "bears <next opponent>" with upload date Today, sorted by view count. Also read the newest uploads on Chris's channels.
+- Breaking football news goes first: a signing, a trade, an injury or suspension to a starter, a coaching change. Confirm it by web search before using the video. Stadium, business and league news do not jump the line.
+- Otherwise the most viewed video wins.
+- When two are within about 20 percent of each other, prefer in this order: a show or podcast segment, a film breakdown, a press conference moment. The day after a game, prefer the highlights if they run under 15 minutes.
+
+What to write:
+
+- title: the video's own title, without the show name tacked on the end. channel: like "The Rich Eisen Show, YouTube". url: the video itself.
+- note: the length, the views and when they were read, and the day it was posted.
+- why: one or two plain sentences on why it is the pick and what it is. Say only what the video's own description or a web search supports. A title is a lead, not a fact.
+- picked: the date, like 2026-12-03.
+
+Yesterday's pick: when a new pick is set, move the old one to the front of content.week_picks (the same keys; start its note with the day, like "Thursday's pick. 7 minutes."). The Watch tab shows the list as "This week's picks", newest first. Clear the list in the postgame issue. In a pregame issue, move the last pick into week_picks and leave daily_video out.
+
+Do not also list today's pick under More to watch or Fresh from your channels on the same day.
+
+If nothing passes even at 48 hours, leave daily_video out and say so in the run notes. The builder then shows the first Most watched video that plays on the page.
+
+Full games: content.replay = {title "Rewatch the game", note, items, sources} holds the full replay and the highlights of the last Bears game, on the Watch tab. Set it in the first issue after the replay is posted. Remove it in the postgame issue of the next game. A full game replay never goes in Most watched and is never Today's video.
