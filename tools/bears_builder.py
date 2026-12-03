@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lakefront Gridiron builder, v8.2 (v8.2, Dec 2: Chris changed "family and friends" to "Bears fans" in the email, the Huddle and the footers, and the build writes out/sitemap.xml for search engines (home page plus every archive page; copy it to the repo root with each issue). v8.1, Dec 2: "Pass it on" now points to a "Get the email" form in the first card of the Today tab. The form opens the reader's own email app with a request to be added, subject "Add me", addressed to HUDDLE_EMAIL; the page sends nothing itself, and nobody is added until Chris says so. In the email, the Pass it on box links to the site for it. content.share_line still rewords the email line for one issue. v8.0, Dec 2: the site and the email are both named Lakefront Gridiron. "Bears HQ" and "The Daily Bears" are retired. The site lives at https://lakefrontgridiron.com, so content.hq_url should be that address. The Huddle tab has a form for a score guess or a take: it opens the reader's own email app with the message filled in, subject "Huddle", addressed to HUDDLE_EMAIL (content.huddle.email can change it; content.huddle.form set to false hides it). Nothing is sent from the page itself. Content keys are otherwise unchanged. v7.1, Dec 2: the Bears team logos are gone. Every logo spot now shows the Lakefront Gridiron "Lake Effect" mark, Chris's own logo (the logo files keep their old names, so c-bears.png is now the Lake Effect mark). The header logo sits on the navy band with no white frame, the footer shows the mark small, alt text names Lakefront Gridiron, and the footer no longer says team logos are Bears trademarks. v7.0, Dec 1: v7.0, Dec 1: the opponent's injury report and injured reserve move from the Next game tab to the Injuries tab, right under the Bears' own tables (Bears report, opponent report, Bears injured reserve, opponent injured reserve), so readers see both teams in one place; the Next game tab keeps a one-line pointer. The content keys are unchanged: next_game.opp_injuries and next_game.opp_ir. v6.9, Dec 1: the Next game tab gains the opponent's strengths and weaknesses, a Bears-vs-opponent "Tale of the tape" with NFL ranks, the opponent's rank strip, leaders (with the sack leader), injury report and injured reserve, all from optional next_game keys; the Injuries tab roster block is titled "Roster moves and team news" and shows its sources. v6.8, Nov 30: "Pass it on" moves to the top of the email, right under the masthead, and to the top of the Today tab, so it does not get buried; content.share_line can reword the email line for one issue. v6.7, Nov 30: issues go out Mon, Wed and Fri plus pregame and postgame on game days, so "every evening" becomes "with each issue"; a standing "Pass it on" card on the Today tab; the welcome note (content.welcome) also shows at the top of Today. v6.6, Nov 30: Press conferences moves from Videos to its own tab after Opinions, grouped by the day posted (item key "day"). v6.5, Nov 30: the email NEW line and the page's NEW bar say what the orange NEW tag and the tab bubbles mean. v6.4, Nov 30: a Press conferences block in Videos (content.pressers, from the official @ChicagoBears channel), and Slobby the Bear videos shown only in the Fun tab, with one pointer in Videos. v6.3, Nov 29: a "Pass it on" line under the question box invites readers to forward the email or text it, and to ask Chris to add people to the list. v6.2, Nov 29: emails use background-color and bgcolor, which Gmail keeps (it drops the background shorthand), and the email button reads "Go to Bears HQ Newsletter" under the headline in every issue. Chris approved this as the template, Nov 29; v6.1 rewords the Huddle pointer. v6 is v5 plus a Fan reactions tab with clips and fan posts, the weekly Coach's Corner with Jeff Joniak in Videos, and The Huddle tab for family and friends, with videos and voice messages).
+"""Lakefront Gridiron builder, v8.3 (v8.3, Dec 3, Chris asked: YouTube videos show a thumbnail and play on the page, so readers stay on the site; each card has "Next video" and "Watch on YouTube". The thumbnail and the player load from YouTube itself (i.ytimg.com and youtube-nocookie.com); nothing is copied to the site. Other video links (X, TikTok, Facebook) still open in a new tab. A Huddle item can carry links: [{url, text}] for posts a reader shared, and the new kind "Shared" groups them. v8.2, Dec 2: Chris changed "family and friends" to "Bears fans" in the email, the Huddle and the footers, and the build writes out/sitemap.xml for search engines (home page plus every archive page; copy it to the repo root with each issue). v8.1, Dec 2: "Pass it on" now points to a "Get the email" form in the first card of the Today tab. The form opens the reader's own email app with a request to be added, subject "Add me", addressed to HUDDLE_EMAIL; the page sends nothing itself, and nobody is added until Chris says so. In the email, the Pass it on box links to the site for it. content.share_line still rewords the email line for one issue. v8.0, Dec 2: the site and the email are both named Lakefront Gridiron. "Bears HQ" and "The Daily Bears" are retired. The site lives at https://lakefrontgridiron.com, so content.hq_url should be that address. The Huddle tab has a form for a score guess or a take: it opens the reader's own email app with the message filled in, subject "Huddle", addressed to HUDDLE_EMAIL (content.huddle.email can change it; content.huddle.form set to false hides it). Nothing is sent from the page itself. Content keys are otherwise unchanged. v7.1, Dec 2: the Bears team logos are gone. Every logo spot now shows the Lakefront Gridiron "Lake Effect" mark, Chris's own logo (the logo files keep their old names, so c-bears.png is now the Lake Effect mark). The header logo sits on the navy band with no white frame, the footer shows the mark small, alt text names Lakefront Gridiron, and the footer no longer says team logos are Bears trademarks. v7.0, Dec 1: v7.0, Dec 1: the opponent's injury report and injured reserve move from the Next game tab to the Injuries tab, right under the Bears' own tables (Bears report, opponent report, Bears injured reserve, opponent injured reserve), so readers see both teams in one place; the Next game tab keeps a one-line pointer. The content keys are unchanged: next_game.opp_injuries and next_game.opp_ir. v6.9, Dec 1: the Next game tab gains the opponent's strengths and weaknesses, a Bears-vs-opponent "Tale of the tape" with NFL ranks, the opponent's rank strip, leaders (with the sack leader), injury report and injured reserve, all from optional next_game keys; the Injuries tab roster block is titled "Roster moves and team news" and shows its sources. v6.8, Nov 30: "Pass it on" moves to the top of the email, right under the masthead, and to the top of the Today tab, so it does not get buried; content.share_line can reword the email line for one issue. v6.7, Nov 30: issues go out Mon, Wed and Fri plus pregame and postgame on game days, so "every evening" becomes "with each issue"; a standing "Pass it on" card on the Today tab; the welcome note (content.welcome) also shows at the top of Today. v6.6, Nov 30: Press conferences moves from Videos to its own tab after Opinions, grouped by the day posted (item key "day"). v6.5, Nov 30: the email NEW line and the page's NEW bar say what the orange NEW tag and the tab bubbles mean. v6.4, Nov 30: a Press conferences block in Videos (content.pressers, from the official @ChicagoBears channel), and Slobby the Bear videos shown only in the Fun tab, with one pointer in Videos. v6.3, Nov 29: a "Pass it on" line under the question box invites readers to forward the email or text it, and to ask Chris to add people to the list. v6.2, Nov 29: emails use background-color and bgcolor, which Gmail keeps (it drops the background shorthand), and the email button reads "Go to Bears HQ Newsletter" under the headline in every issue. Chris approved this as the template, Nov 29; v6.1 rewords the Huddle pointer. v6 is v5 plus a Fan reactions tab with clips and fan posts, the weekly Coach's Corner with Jeff Joniak in Videos, and The Huddle tab for family and friends, with videos and voice messages).
 
 Usage: python3 bears_builder.py content.json logos_dir out_dir [last_issue.json]
   last_issue.json is the last issue's content (the artifact's data/latest.json, saved BEFORE today's edits).
@@ -512,7 +512,7 @@ HUDDLE_HOW = ("Use the form below for a score guess or a take. Or text Chris: wo
               "New ones go up here with each issue. During games, text your live reactions as they happen.")
 HUDDLE_EMPTY = "Nothing yet. Be the first: a score guess, a player prop or parlay you like, a video, or any take."
 HUDDLE_GROUPS = [("Live", "Live from the game"), ("Score guess", "Score guesses"), ("Prop", "Player props"), ("Parlay", "Parlays"),
-                 ("Game ball", "Game ball picks"), ("Bold call", "Bold calls"), ("Take", "Takes")]
+                 ("Game ball", "Game ball picks"), ("Bold call", "Bold calls"), ("Take", "Takes"), ("Shared", "Shared by fans")]
 
 
 def h_media(x, base):
@@ -674,6 +674,13 @@ td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}td.n,
 .vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px}
 .vid{display:block;background:var(--navy);color:#fff;text-decoration:none;border-radius:12px;padding:14px 16px;min-height:92px;position:relative}
 .vid strong{display:block;font:600 16px/1.35 Inter,Arial,sans-serif}.vid span{font:13px/1.4 Inter,Arial,sans-serif;color:#C9CED6}.vid:hover{outline:3px solid var(--orange)}
+.vid.yt{padding:0 0 12px;overflow:hidden}.vid.yt>strong,.vid.yt>span{display:block;padding:0 16px}.vid.yt>span.vact{display:flex}.vid.yt>strong{margin-top:12px}.vid.yt>i{top:auto;bottom:10px}
+.thumb{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;padding:0;margin:0;background:#000;cursor:pointer}
+.thumb img,.thumb iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
+.play[hidden],.thumb img[hidden]{display:none}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:12px;background:var(--orange);color:#fff;font:700 20px/1 Inter,Arial,sans-serif;display:flex;align-items:center;justify-content:center}
+.thumb:hover .play,.thumb:focus-visible .play{background:#fff;color:var(--orange)}.thumb:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
+.vact{display:flex;gap:16px;align-items:center;margin-top:8px}.vact a,.vact button{font:600 13px/1.4 Inter,Arial,sans-serif;color:#fff;text-decoration:underline;background:none;border:0;padding:0;cursor:pointer}
+.vid.yt.jk{border-radius:12px;max-width:560px;margin-top:8px}.vid.yt.jk .vact{padding:0 16px}
 .vid i+strong{padding-right:28px}.vid i{position:absolute;top:10px;right:12px;font:700 22px/1 Oswald,Impact,sans-serif;color:var(--orange);font-style:normal}
 .chips{display:flex;flex-wrap:wrap;gap:8px}.chips a{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:9px 14px;text-decoration:none;font:600 14px/1 Inter,Arial,sans-serif}
 .ng{display:flex;gap:16px;align-items:center;flex-wrap:wrap}.ng img{width:120px;height:auto}
@@ -770,6 +777,15 @@ const tr=D.odds.trend;line(document.getElementById('f-chance'),tr.map(p=>p.label
 // live countdown to kickoff
 const cd=document.querySelector('.cd b');if(cd&&D.kickoff){const k=new Date(D.kickoff),t=()=>{const ms=k-Date.now();if(isNaN(ms))return;if(ms<=0){cd.textContent='Game day';return}
  const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),mi=Math.floor(ms%36e5/6e4);cd.textContent=d>0?d+(d==1?' day ':' days ')+h+' hr':h+' hr '+mi+' min'};t();setInterval(t,60000)}
+// YouTube videos play on the page. Pressing a thumbnail swaps it for YouTube's own player; starting one stops any other.
+const ytStop=()=>document.querySelectorAll('.thumb.on').forEach(t=>{t.classList.remove('on');const f=t.querySelector('iframe');if(f)f.remove();t.querySelector('img').hidden=false;t.querySelector('.play').hidden=false});
+const ytPlay=t=>{ytStop();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+t.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=t.getAttribute('aria-label').replace('Play here: ','');
+ f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+ t.querySelector('img').hidden=true;t.querySelector('.play').hidden=true;t.appendChild(f);t.classList.add('on')};
+document.addEventListener('click',ev=>{const t=ev.target.closest('.thumb');if(t){if(!t.classList.contains('on'))ytPlay(t);return}
+ const n=ev.target.closest('.vnext');if(n){const all=[...n.closest('.vids').querySelectorAll('.vid.yt')],i=all.indexOf(n.closest('.vid.yt')),nx=all[(i+1)%all.length];
+  if(nx){ytPlay(nx.querySelector('.thumb'));nx.scrollIntoView({behavior:'smooth',block:'center'})}}});
+addEventListener('hashchange',ytStop);
 // Get the email form: builds a request in the reader's own email app. The page sends nothing itself.
 const jf=document.getElementById('jf');if(jf){const g=i=>document.getElementById(i),m=g('jf-m');jf.addEventListener('submit',ev=>{ev.preventDefault();
  const n=g('jf-n').value.trim(),em=g('jf-e').value.trim();
@@ -821,12 +837,34 @@ def h_bars(lst, me="Bears"):
     return out
 
 
+def yt_id(url):
+    """The 11-character video id from a YouTube link (watch, youtu.be, shorts, live or embed), or "" for anything else."""
+    import re
+    m = re.search(r"(?:youtube\.com/(?:watch\?(?:[^#]*&)?v=|shorts/|live/|embed/)|youtu\.be/)([A-Za-z0-9_-]{11})", str(url))
+    return m.group(1) if m else ""
+
+
+def h_thumb(url, title):
+    """A YouTube thumbnail that turns into the player when pressed. Both load from YouTube; nothing is copied."""
+    vid = yt_id(url)
+    if not vid:
+        return ""
+    return (f'<button type="button" class="thumb" data-yt="{e(vid)}" aria-label="Play here: {e(title)}">'
+            f'<img loading="lazy" src="https://i.ytimg.com/vi/{e(vid)}/hqdefault.jpg" alt=""><span class="play">&#9654;</span></button>')
+
+
 def h_vids(lst, numbered=False, tag=None):
     out = ""
     for i, v in enumerate(lst):
         num = f"<i>{i + 1}</i>" if numbered else ""
-        out += (f'<a class="vid" href="{e(v["url"])}" target="_blank" rel="noopener">{num}<strong>{tag(v) if tag else ""}&#9654; {e(v["title"])}</strong>'
-                f'<span>{e(v["channel"])}. {e(v.get("note", ""))}</span></a>')
+        head = f'{num}<strong>{tag(v) if tag else ""}&#9654; {e(v["title"])}</strong><span>{e(v["channel"])}. {e(v.get("note", ""))}</span>'
+        th = h_thumb(v["url"], v["title"])
+        nxt = '<button type="button" class="vnext">Next video &#9654;</button>' if sum(1 for x in lst if yt_id(x["url"])) > 1 else ""
+        if th:
+            out += (f'<div class="vid yt">{th}{head}<span class="vact">{nxt}'
+                    f'<a href="{e(v["url"])}" target="_blank" rel="noopener">Watch on YouTube</a></span></div>')
+        else:
+            out += f'<a class="vid" href="{e(v["url"])}" target="_blank" rel="noopener">{head}</a>'
     return f'<div class="vids">{out}</div>'
 
 
@@ -881,11 +919,13 @@ def build_hq(c, L="logos/", N=None):
         hbtn = f'<a class="btn" href="{e(form)}" target="_blank" rel="noopener">{e(hu.get("button", HUDDLE_BTN))}</a>' if form.startswith("https://") else ""
         groups = ""
         kinds = [k for k, _ in HUDDLE_GROUPS]
-        for kind, label in HUDDLE_GROUPS + [("", "More from the family")]:
+        for kind, label in HUDDLE_GROUPS + [("", "More from Bears fans")]:
             rows = [x for x in items if (x.get("kind") == kind) or (kind == "" and x.get("kind") not in kinds)]
             if rows:
                 groups += f'<h3>{e(label)}</h3><div class="card">' + "".join(
-                    f'<div class="op">{T("huddle.items", x, "row")}<b>{e(x["name"])}:</b> {e(x.get("text", ""))}{h_media(x, "" if L == "logos/" else "../")}</div>' for x in rows) + "</div>"
+                    f'<div class="op">{T("huddle.items", x, "row")}<b>{e(x["name"])}:</b> {e(x.get("text", ""))}'
+                    + "".join(f' <a href="{e(k["url"])}" target="_blank" rel="noopener">{e(k["text"])}</a>' + ("." if n == len(x.get("links", [])) - 1 else ",") for n, k in enumerate(x.get("links", [])))
+                    + f'{h_media(x, "" if L == "logos/" else "../")}</div>' for x in rows) + "</div>"
         hform = huddle_form(c, hu) if L == "logos/" else ""
         huddle = (f'<h2>{e(hu.get("title", "The Huddle"))}</h2><p class="dek">{e(hu.get("note", HUDDLE_NOTE))}</p>'
                   f'<div class="card spot"><p style="margin-top:0"><b>How to send yours:</b> {e(hu.get("how", HUDDLE_HOW))}</p>{hbtn}</div>{hform}'
@@ -1106,7 +1146,8 @@ def build_hq(c, L="logos/", N=None):
     if jk:
         joniak = (f'<div class="card spot"><h3 style="margin-top:0">{e(jk.get("title", JK_TITLE))}{S("joniak")}</h3>'
                   f'<p style="margin:0 0 6px">{e(jk.get("text", ""))}</p>'
-                  f'<a class="btn" href="{e(jk["url"])}" target="_blank" rel="noopener">&#9654; {e(jk.get("link_text", JK_LINK))}</a>'
+                  + (f'<div class="vid yt jk">{h_thumb(jk["url"], jk.get("title", JK_TITLE))}<span class="vact"><a href="{e(jk["url"])}" target="_blank" rel="noopener">Watch on YouTube</a></span></div>' if yt_id(jk["url"]) else
+                     f'<a class="btn" href="{e(jk["url"])}" target="_blank" rel="noopener">&#9654; {e(jk.get("link_text", JK_LINK))}</a>') +
                   f'{h_src(jk.get("sources"))}</div>')
     videos = f'''<h2>Watch</h2><p class="dek">Every link is free. No cable login or subscription.</p>
 {joniak}

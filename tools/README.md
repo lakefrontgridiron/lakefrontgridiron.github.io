@@ -1,6 +1,6 @@
 # Builder
 
-`bears_builder.py` (v8.2) builds the Lakefront Gridiron site and the email from one content file.
+`bears_builder.py` (v8.3) builds the Lakefront Gridiron site and the email from one content file.
 
     python3 tools/bears_builder.py content.json logos out [last_issue.json]
 

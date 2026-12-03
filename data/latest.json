@@ -2415,7 +2415,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Thu Dec 3, 7:50 AM ET",
+ "updated_label": "Thu Dec 3, 8:30 AM ET",
  "kickoff_iso": "2026-12-06T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -2794,6 +2794,21 @@
     "name": "Derek",
     "kind": "Take",
     "text": "Bears play up and down to their competition usually. I doubt they'll score 31."
+   },
+   {
+    "name": "Craig",
+    "kind": "Shared",
+    "text": "Two Facebook posts on the Thanksgiving win. CBS Sports says Bears-Lions broke records:",
+    "links": [
+     {
+      "url": "https://www.facebook.com/share/p/19yayYJPuq/",
+      "text": "the CBS Sports graphic"
+     },
+     {
+      "url": "https://www.facebook.com/reel/1670248034416216",
+      "text": "the \"Box Office Bears\" reel (1 minute)"
+     }
+    ]
    }
   ]
  },
@@ -2982,6 +2997,7 @@
    "huddle.items|661514fc3f",
    "huddle.items|70bb89fc11",
    "huddle.items|7d2d7e4898",
+   "huddle.items|b2c458eb64",
    "injuries.rows|5037c59a05",
    "injuries.rows|547e08b098",
    "injuries.rows|75e5894a93",
