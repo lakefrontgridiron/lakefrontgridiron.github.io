@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lakefront Gridiron builder, v8.0 (v8.0, Dec 2: the site and the email are both named Lakefront Gridiron. "Bears HQ" and "The Daily Bears" are retired. The site lives at https://lakefrontgridiron.com, so content.hq_url should be that address. The Huddle tab has a form for a score guess or a take: it opens the reader's own email app with the message filled in, subject "Huddle", addressed to HUDDLE_EMAIL (content.huddle.email can change it; content.huddle.form set to false hides it). Nothing is sent from the page itself. Content keys are otherwise unchanged. v7.1, Dec 2: the Bears team logos are gone. Every logo spot now shows the Lakefront Gridiron "Lake Effect" mark, Chris's own logo (the logo files keep their old names, so c-bears.png is now the Lake Effect mark). The header logo sits on the navy band with no white frame, the footer shows the mark small, alt text names Lakefront Gridiron, and the footer no longer says team logos are Bears trademarks. v7.0, Dec 1: v7.0, Dec 1: the opponent's injury report and injured reserve move from the Next game tab to the Injuries tab, right under the Bears' own tables (Bears report, opponent report, Bears injured reserve, opponent injured reserve), so readers see both teams in one place; the Next game tab keeps a one-line pointer. The content keys are unchanged: next_game.opp_injuries and next_game.opp_ir. v6.9, Dec 1: the Next game tab gains the opponent's strengths and weaknesses, a Bears-vs-opponent "Tale of the tape" with NFL ranks, the opponent's rank strip, leaders (with the sack leader), injury report and injured reserve, all from optional next_game keys; the Injuries tab roster block is titled "Roster moves and team news" and shows its sources. v6.8, Nov 30: "Pass it on" moves to the top of the email, right under the masthead, and to the top of the Today tab, so it does not get buried; content.share_line can reword the email line for one issue. v6.7, Nov 30: issues go out Mon, Wed and Fri plus pregame and postgame on game days, so "every evening" becomes "with each issue"; a standing "Pass it on" card on the Today tab; the welcome note (content.welcome) also shows at the top of Today. v6.6, Nov 30: Press conferences moves from Videos to its own tab after Opinions, grouped by the day posted (item key "day"). v6.5, Nov 30: the email NEW line and the page's NEW bar say what the orange NEW tag and the tab bubbles mean. v6.4, Nov 30: a Press conferences block in Videos (content.pressers, from the official @ChicagoBears channel), and Slobby the Bear videos shown only in the Fun tab, with one pointer in Videos. v6.3, Nov 29: a "Pass it on" line under the question box invites readers to forward the email or text it, and to ask Chris to add people to the list. v6.2, Nov 29: emails use background-color and bgcolor, which Gmail keeps (it drops the background shorthand), and the email button reads "Go to Bears HQ Newsletter" under the headline in every issue. Chris approved this as the template, Nov 29; v6.1 rewords the Huddle pointer. v6 is v5 plus a Fan reactions tab with clips and fan posts, the weekly Coach's Corner with Jeff Joniak in Videos, and The Huddle tab for family and friends, with videos and voice messages).
+"""Lakefront Gridiron builder, v8.1 (v8.1, Dec 2: "Pass it on" now points to a "Get the email" form in the first card of the Today tab. The form opens the reader's own email app with a request to be added, subject "Add me", addressed to HUDDLE_EMAIL; the page sends nothing itself, and nobody is added until Chris says so. In the email, the Pass it on box links to the site for it. content.share_line still rewords the email line for one issue. v8.0, Dec 2: the site and the email are both named Lakefront Gridiron. "Bears HQ" and "The Daily Bears" are retired. The site lives at https://lakefrontgridiron.com, so content.hq_url should be that address. The Huddle tab has a form for a score guess or a take: it opens the reader's own email app with the message filled in, subject "Huddle", addressed to HUDDLE_EMAIL (content.huddle.email can change it; content.huddle.form set to false hides it). Nothing is sent from the page itself. Content keys are otherwise unchanged. v7.1, Dec 2: the Bears team logos are gone. Every logo spot now shows the Lakefront Gridiron "Lake Effect" mark, Chris's own logo (the logo files keep their old names, so c-bears.png is now the Lake Effect mark). The header logo sits on the navy band with no white frame, the footer shows the mark small, alt text names Lakefront Gridiron, and the footer no longer says team logos are Bears trademarks. v7.0, Dec 1: v7.0, Dec 1: the opponent's injury report and injured reserve move from the Next game tab to the Injuries tab, right under the Bears' own tables (Bears report, opponent report, Bears injured reserve, opponent injured reserve), so readers see both teams in one place; the Next game tab keeps a one-line pointer. The content keys are unchanged: next_game.opp_injuries and next_game.opp_ir. v6.9, Dec 1: the Next game tab gains the opponent's strengths and weaknesses, a Bears-vs-opponent "Tale of the tape" with NFL ranks, the opponent's rank strip, leaders (with the sack leader), injury report and injured reserve, all from optional next_game keys; the Injuries tab roster block is titled "Roster moves and team news" and shows its sources. v6.8, Nov 30: "Pass it on" moves to the top of the email, right under the masthead, and to the top of the Today tab, so it does not get buried; content.share_line can reword the email line for one issue. v6.7, Nov 30: issues go out Mon, Wed and Fri plus pregame and postgame on game days, so "every evening" becomes "with each issue"; a standing "Pass it on" card on the Today tab; the welcome note (content.welcome) also shows at the top of Today. v6.6, Nov 30: Press conferences moves from Videos to its own tab after Opinions, grouped by the day posted (item key "day"). v6.5, Nov 30: the email NEW line and the page's NEW bar say what the orange NEW tag and the tab bubbles mean. v6.4, Nov 30: a Press conferences block in Videos (content.pressers, from the official @ChicagoBears channel), and Slobby the Bear videos shown only in the Fun tab, with one pointer in Videos. v6.3, Nov 29: a "Pass it on" line under the question box invites readers to forward the email or text it, and to ask Chris to add people to the list. v6.2, Nov 29: emails use background-color and bgcolor, which Gmail keeps (it drops the background shorthand), and the email button reads "Go to Bears HQ Newsletter" under the headline in every issue. Chris approved this as the template, Nov 29; v6.1 rewords the Huddle pointer. v6 is v5 plus a Fan reactions tab with clips and fan posts, the weekly Coach's Corner with Jeff Joniak in Videos, and The Huddle tab for family and friends, with videos and voice messages).
 
 Usage: python3 bears_builder.py content.json logos_dir out_dir [last_issue.json]
   last_issue.json is the last issue's content (the artifact's data/latest.json, saved BEFORE today's edits).
@@ -156,7 +156,8 @@ def new_line_email(c, N):
 
 EMAIL_BTN = "Go to Lakefront Gridiron"
 EMAIL_SHARE = "Forward this to anyone in Bears Nation who would want it. If they'd like to keep getting it, they can reply to this email and I'll add them to the list."
-HQ_SHARE = "Know someone in Bears Nation who would like this? Forward the email or send them this page. If they want to keep getting it, they can reply to the email or text Chris, and he will add them to the list."
+HQ_SHARE = "Know someone in Bears Nation who would like this? Send them this page. To get the email yourself, ask here and Chris will add you to the list."
+EMAIL_SHARE_SITE = ("Forward this to anyone in Bears Nation who would want it. If they'd like their own copy, they can ", "ask to be added on the site", ", or reply to this email and I'll add them to the list.")
 
 
 def kit_safe(h):
@@ -526,6 +527,27 @@ def h_media(x, base):
             f'style="display:block;width:100%;max-width:420px;max-height:520px;margin-top:8px;border-radius:10px;background:#000"></video>')
 
 
+def share_email(c):
+    """The email's Pass it on line. On the site era it links to the Get the email form; content.share_line (plain text) overrides it for one issue."""
+    if c.get("share_line"):
+        return e(c["share_line"])
+    hq = str(c.get("hq_url", "")).rstrip("/")
+    if hq.startswith("https://") and "claude.ai" not in hq:
+        a, b, z = EMAIL_SHARE_SITE
+        return f'{e(a)}<a href="{e(hq)}" style="color:#1B1B1B;text-decoration:underline">{e(b)}</a>{e(z)}'
+    return e(EMAIL_SHARE)
+
+
+def join_form():
+    """The Get the email form. It sends nothing itself: the button opens the reader's own email app with the request filled in, subject "Add me"."""
+    return (f'<form id="jf" class="hf" data-to="{e(HUDDLE_EMAIL)}" novalidate>'
+            f'<div class="jf-r"><div><label for="jf-n">First name</label><input id="jf-n" type="text" maxlength="30" autocomplete="given-name"></div>'
+            f'<div><label for="jf-e">Your email</label><input id="jf-e" type="email" maxlength="80" autocomplete="email"></div></div>'
+            f'<button class="btn" type="submit">Get the email</button>'
+            f'<p id="jf-m" class="src" role="status" aria-live="polite" style="margin:6px 0 0"></p>'
+            f'<p class="src" style="margin:6px 0 0">This opens your email app with the request filled in. Press send there. It is free, and you can leave any time.</p></form>')
+
+
 def huddle_form(c, hu):
     """The Huddle form (live page only, not the archive copies). It sends nothing itself: the button opens the
     reader's own email app with the message filled in, subject "Huddle", to HUDDLE_EMAIL or content.huddle.email."""
@@ -578,7 +600,7 @@ def build_email_short(c, N=None):
              f'<tr><td style="background:{NAVY};height:5px;font-size:0;line-height:0">&nbsp;</td></tr><tr><td style="background:{ORANGE};height:6px;font-size:0;line-height:0">&nbsp;</td></tr>'
              f'<tr><td style="background:{NAVY};padding:9px 26px;font-family:{SANS};font-size:12px;letter-spacing:2px;color:#fff;font-weight:bold">{e(c["week_label"]).upper()} &middot; {e(c["countdown"]).upper()}</td></tr>')
     R.append(erow(f'<table width="100%" cellpadding="0" cellspacing="0" style="background:{CREAM};border-left:6px solid {NAVY}"><tr><td style="padding:12px 16px">'
-                  f'<p style="margin:0;font-size:16px;line-height:24px;color:#1B1B1B"><b>Pass it on.</b> {e(c.get("share_line") or EMAIL_SHARE)}</p></td></tr></table>', "18px 26px 0"))
+                  f'<p style="margin:0;font-size:16px;line-height:24px;color:#1B1B1B"><b>Pass it on.</b> {share_email(c)}</p></td></tr></table>', "18px 26px 0"))
     w = c.get("welcome")
     if w:
         note = "".join(ep(e(p), 17) for p in w["text"])
@@ -695,7 +717,7 @@ footer{text-align:center;color:var(--mute);font:13px/1.6 Inter,Arial,sans-serif;
 .hf label{display:block;font:600 14px/1.4 Inter,Arial,sans-serif;margin:10px 0 4px}
 .hf input,.hf textarea{box-sizing:border-box;width:100%;max-width:420px;font:16px/1.4 Inter,Arial,sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
 .hf textarea{max-width:640px;display:block}.hf input:focus-visible,.hf textarea:focus-visible,.hf button:focus-visible{outline:2px solid var(--orange);outline-offset:1px}
-.hf-s{display:flex;gap:12px}.hf-s div{flex:0 1 130px}.hf button{border:0;cursor:pointer;margin-top:14px}
+.jf-r{display:flex;gap:12px;flex-wrap:wrap}.jf-r div{flex:1 1 220px;max-width:420px}.hf-s{display:flex;gap:12px}.hf-s div{flex:0 1 130px}.hf button{border:0;cursor:pointer;margin-top:14px}
 @media(max-width:600px){.score{grid-template-columns:1fr}table{font-size:13px}.cd{margin-left:0;text-align:left}.fig{height:260px}
 .rs{grid-template-columns:minmax(0,1fr) auto auto}.rs-t,.rs-ends{grid-column:1/-1;grid-row:2}.rs-h b,.rs-h em{display:none}.bar{grid-template-columns:minmax(0,6em) minmax(0,1fr) 3.6em 2.6em}
 .stack tr:first-child{display:none}.stack tr{display:grid;padding:8px 0;border-bottom:1px solid var(--line)}.stack td,.stack td.n{border:0;padding:2px 0 2px 6.5em;text-align:left;white-space:normal}
@@ -748,6 +770,13 @@ const tr=D.odds.trend;line(document.getElementById('f-chance'),tr.map(p=>p.label
 // live countdown to kickoff
 const cd=document.querySelector('.cd b');if(cd&&D.kickoff){const k=new Date(D.kickoff),t=()=>{const ms=k-Date.now();if(isNaN(ms))return;if(ms<=0){cd.textContent='Game day';return}
  const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),mi=Math.floor(ms%36e5/6e4);cd.textContent=d>0?d+(d==1?' day ':' days ')+h+' hr':h+' hr '+mi+' min'};t();setInterval(t,60000)}
+// Get the email form: builds a request in the reader's own email app. The page sends nothing itself.
+const jf=document.getElementById('jf');if(jf){const g=i=>document.getElementById(i),m=g('jf-m');jf.addEventListener('submit',ev=>{ev.preventDefault();
+ const n=g('jf-n').value.trim(),em=g('jf-e').value.trim();
+ if(!n){m.textContent='Add your first name.';g('jf-n').focus();return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){m.textContent='Add your email address.';g('jf-e').focus();return}
+ m.textContent='Your email app should open now. Press send there.';
+ location.href='mailto:'+jf.dataset.to+'?subject='+encodeURIComponent('Add me')+'&body='+encodeURIComponent('Please add me to the Lakefront Gridiron email list.\nName: '+n+'\nEmail: '+em)})}
 // Huddle form: builds an email in the reader's own email app. The page sends nothing itself.
 const hf=document.getElementById('hf');if(hf){const g=i=>document.getElementById(i),m=g('hf-m');hf.addEventListener('submit',ev=>{ev.preventDefault();
  const n=g('hf-n').value.trim(),b=g('hf-b').value.trim(),o=g('hf-o').value.trim(),t=g('hf-t').value.trim(),opp=hf.dataset.opp;
@@ -867,7 +896,7 @@ def build_hq(c, L="logos/", N=None):
                        + '<a href="#huddle">See the Huddle</a></div>')
     wl = c.get("welcome")
     welcome_card = (f'<div class="card cons"><h3 style="margin-top:0">{e(wl["title"])}</h3>' + "".join(f"<p>{e(p)}</p>" for p in wl["text"]) + (f'<p>{e(wl["sign"])}</p>' if wl.get("sign") else "") + '</div>') if wl else ""
-    share_card = f'<div class="card spot"><b>Pass it on.</b> {e(HQ_SHARE)}</div>'
+    share_card = f'<div class="card spot"><b>Pass it on.</b> {e(HQ_SHARE)}{join_form()}</div>'
     today = f'''{gameday}{share_card}{welcome_card}<h2>{e(c["headline"])}</h2><p class="dek">{e(c["dek"])}</p>
 <div class="card cons"><h3 style="margin-top:0">The consensus</h3>{h_ul([T("overview.consensus", x, "text") + e(x) for x in ov["consensus"]])}</div>
 <div class="grid"><div class="card"><h3 style="margin-top:0">The week in review{S("overview.week")}</h3>{"".join(f"<p>{e(p)}</p>" for p in ov["week"])}</div>
