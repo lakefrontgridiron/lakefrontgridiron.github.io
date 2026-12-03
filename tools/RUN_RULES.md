@@ -25,3 +25,16 @@ content.qb = {title "Caleb Williams on film", note, items, sources}. It shows in
 - Do not remove or change the tag or the Privacy line, and do not add any other tracker, pixel or counter. The email carries no tracking code from us.
 - The template lock in the task prompt names builder v9.0 and v9.1. It now covers v9.2 the same way: use the builder as it is in this repo.
 - A run does not sign in to Google Analytics and does not report visitor numbers unless Chris asks for them.
+
+## 4. Sign-up pages and the confirm step (Chris, Dec 3, 2026). Builder v9.3.
+
+- Kit asks every new reader to confirm by email before they get anything. Chris chose to keep that.
+- The repo has two pages for it: check-email/index.html (shown right after the form) and welcome/index.html (shown after the reader taps Confirm). They are made by tools/make_signup_pages.py. A run never changes or removes check-email/, welcome/ or that script. They are not in the sitemap.
+- The line under the Get the email form tells readers to check their email and tap Confirm. It comes from the builder. Do not reword it.
+
+## 5. Report sign-ups that were never confirmed (Chris, Dec 3, 2026)
+
+- In every emailed issue and every site refresh, ask the Kit connector for subscribers whose state is "inactive" (list_subscribers with status inactive, in the Lakefront Gridiron account). Those are people who filled in the form and have not tapped Confirm.
+- List them in the run notes for Chris: first name, email address and the day they signed up, oldest first. If there are none, say "No unconfirmed sign-ups."
+- Report only. Never confirm, add, tag, email or remove anyone, and never put a name or address from this list on the site.
+- If the connector shows any account but Lakefront Gridiron, or cannot be reached, say so in the run notes and skip the list.
