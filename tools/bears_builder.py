@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Lakefront Gridiron builder, v8.4 (v8.4, Dec 3, Chris asked: the Archive tab groups issues by game week. An archive entry may carry a third item, the game week label, like "Week 13 vs Jaguars"; entries with the same label sit under one heading, and entries with no label sit under "Earlier issues". v8.3, Dec 3, Chris asked: YouTube videos show a thumbnail and play on the page, so readers stay on the site; each card has "Next video" and "Watch on YouTube". The thumbnail and the player load from YouTube itself (i.ytimg.com and youtube-nocookie.com); nothing is copied to the site. Other video links (X, TikTok, Facebook) still open in a new tab. A Huddle item can carry links: [{url, text}] for posts a reader shared, and the new kind "Shared" groups them. A video item with embed false, or from the NFL's own channel, links out to YouTube instead of playing on the page. The email's question box ends with a standing "Ideas welcome" line. v8.2, Dec 2: Chris changed "family and friends" to "Bears fans" in the email, the Huddle and the footers, and the build writes out/sitemap.xml for search engines (home page plus every archive page; copy it to the repo root with each issue). v8.1, Dec 2: "Pass it on" now points to a "Get the email" form in the first card of the Today tab. The form opens the reader's own email app with a request to be added, subject "Add me", addressed to HUDDLE_EMAIL; the page sends nothing itself, and nobody is added until Chris says so. In the email, the Pass it on box links to the site for it. content.share_line still rewords the email line for one issue. v8.0, Dec 2: the site and the email are both named Lakefront Gridiron. "Bears HQ" and "The Daily Bears" are retired. The site lives at https://lakefrontgridiron.com, so content.hq_url should be that address. The Huddle tab has a form for a score guess or a take: it opens the reader's own email app with the message filled in, subject "Huddle", addressed to HUDDLE_EMAIL (content.huddle.email can change it; content.huddle.form set to false hides it). Nothing is sent from the page itself. Content keys are otherwise unchanged. v7.1, Dec 2: the Bears team logos are gone. Every logo spot now shows the Lakefront Gridiron "Lake Effect" mark, Chris's own logo (the logo files keep their old names, so c-bears.png is now the Lake Effect mark). The header logo sits on the navy band with no white frame, the footer shows the mark small, alt text names Lakefront Gridiron, and the footer no longer says team logos are Bears trademarks. v7.0, Dec 1: v7.0, Dec 1: the opponent's injury report and injured reserve move from the Next game tab to the Injuries tab, right under the Bears' own tables (Bears report, opponent report, Bears injured reserve, opponent injured reserve), so readers see both teams in one place; the Next game tab keeps a one-line pointer. The content keys are unchanged: next_game.opp_injuries and next_game.opp_ir. v6.9, Dec 1: the Next game tab gains the opponent's strengths and weaknesses, a Bears-vs-opponent "Tale of the tape" with NFL ranks, the opponent's rank strip, leaders (with the sack leader), injury report and injured reserve, all from optional next_game keys; the Injuries tab roster block is titled "Roster moves and team news" and shows its sources. v6.8, Nov 30: "Pass it on" moves to the top of the email, right under the masthead, and to the top of the Today tab, so it does not get buried; content.share_line can reword the email line for one issue. v6.7, Nov 30: issues go out Mon, Wed and Fri plus pregame and postgame on game days, so "every evening" becomes "with each issue"; a standing "Pass it on" card on the Today tab; the welcome note (content.welcome) also shows at the top of Today. v6.6, Nov 30: Press conferences moves from Videos to its own tab after Opinions, grouped by the day posted (item key "day"). v6.5, Nov 30: the email NEW line and the page's NEW bar say what the orange NEW tag and the tab bubbles mean. v6.4, Nov 30: a Press conferences block in Videos (content.pressers, from the official @ChicagoBears channel), and Slobby the Bear videos shown only in the Fun tab, with one pointer in Videos. v6.3, Nov 29: a "Pass it on" line under the question box invites readers to forward the email or text it, and to ask Chris to add people to the list. v6.2, Nov 29: emails use background-color and bgcolor, which Gmail keeps (it drops the background shorthand), and the email button reads "Go to Bears HQ Newsletter" under the headline in every issue. Chris approved this as the template, Nov 29; v6.1 rewords the Huddle pointer. v6 is v5 plus a Fan reactions tab with clips and fan posts, the weekly Coach's Corner with Jeff Joniak in Videos, and The Huddle tab for family and friends, with videos and voice messages).
+"""Lakefront Gridiron builder, v9.0 (v9.0, Dec 3, the redesign Chris asked for: a short header with two buttons, "Get the email" and "Share", on every tab; the day's headline first on Today, then the top video, the rundown, the next game and the news; the note from Chris folds into one line; the twelve tabs are grouped into seven (Today, Game, News, Watch, Stats, Huddle, More) with the old sections inside them, so every old #tab link still works; an About section with reader credits (content.credits adds to it); link-preview tags for texts and social; a game-day block at the top of Today from content.gameday, with the pregame, in-game and postgame shows; an optional visitor counter (GOATCOUNTER) and a real Kit sign-up form (KIT_FORM_ID). Content keys are unchanged apart from the optional gameday.shows, gameday.tv and credits. v8.4, Dec 3, Chris asked: the Archive tab groups issues by game week. An archive entry may carry a third item, the game week label, like "Week 13 vs Jaguars"; entries with the same label sit under one heading, and entries with no label sit under "Earlier issues". v8.3, Dec 3, Chris asked: YouTube videos show a thumbnail and play on the page, so readers stay on the site; each card has "Next video" and "Watch on YouTube". The thumbnail and the player load from YouTube itself (i.ytimg.com and youtube-nocookie.com); nothing is copied to the site. Other video links (X, TikTok, Facebook) still open in a new tab. A Huddle item can carry links: [{url, text}] for posts a reader shared, and the new kind "Shared" groups them. A video item with embed false, or from the NFL's own channel, links out to YouTube instead of playing on the page. The email's question box ends with a standing "Ideas welcome" line. v8.2, Dec 2: Chris changed "family and friends" to "Bears fans" in the email, the Huddle and the footers, and the build writes out/sitemap.xml for search engines (home page plus every archive page; copy it to the repo root with each issue). v8.1, Dec 2: "Pass it on" now points to a "Get the email" form in the first card of the Today tab. The form opens the reader's own email app with a request to be added, subject "Add me", addressed to HUDDLE_EMAIL; the page sends nothing itself, and nobody is added until Chris says so. In the email, the Pass it on box links to the site for it. content.share_line still rewords the email line for one issue. v8.0, Dec 2: the site and the email are both named Lakefront Gridiron. "Bears HQ" and "The Daily Bears" are retired. The site lives at https://lakefrontgridiron.com, so content.hq_url should be that address. The Huddle tab has a form for a score guess or a take: it opens the reader's own email app with the message filled in, subject "Huddle", addressed to HUDDLE_EMAIL (content.huddle.email can change it; content.huddle.form set to false hides it). Nothing is sent from the page itself. Content keys are otherwise unchanged. v7.1, Dec 2: the Bears team logos are gone. Every logo spot now shows the Lakefront Gridiron "Lake Effect" mark, Chris's own logo (the logo files keep their old names, so c-bears.png is now the Lake Effect mark). The header logo sits on the navy band with no white frame, the footer shows the mark small, alt text names Lakefront Gridiron, and the footer no longer says team logos are Bears trademarks. v7.0, Dec 1: v7.0, Dec 1: the opponent's injury report and injured reserve move from the Next game tab to the Injuries tab, right under the Bears' own tables (Bears report, opponent report, Bears injured reserve, opponent injured reserve), so readers see both teams in one place; the Next game tab keeps a one-line pointer. The content keys are unchanged: next_game.opp_injuries and next_game.opp_ir. v6.9, Dec 1: the Next game tab gains the opponent's strengths and weaknesses, a Bears-vs-opponent "Tale of the tape" with NFL ranks, the opponent's rank strip, leaders (with the sack leader), injury report and injured reserve, all from optional next_game keys; the Injuries tab roster block is titled "Roster moves and team news" and shows its sources. v6.8, Nov 30: "Pass it on" moves to the top of the email, right under the masthead, and to the top of the Today tab, so it does not get buried; content.share_line can reword the email line for one issue. v6.7, Nov 30: issues go out Mon, Wed and Fri plus pregame and postgame on game days, so "every evening" becomes "with each issue"; a standing "Pass it on" card on the Today tab; the welcome note (content.welcome) also shows at the top of Today. v6.6, Nov 30: Press conferences moves from Videos to its own tab after Opinions, grouped by the day posted (item key "day"). v6.5, Nov 30: the email NEW line and the page's NEW bar say what the orange NEW tag and the tab bubbles mean. v6.4, Nov 30: a Press conferences block in Videos (content.pressers, from the official @ChicagoBears channel), and Slobby the Bear videos shown only in the Fun tab, with one pointer in Videos. v6.3, Nov 29: a "Pass it on" line under the question box invites readers to forward the email or text it, and to ask Chris to add people to the list. v6.2, Nov 29: emails use background-color and bgcolor, which Gmail keeps (it drops the background shorthand), and the email button reads "Go to Bears HQ Newsletter" under the headline in every issue. Chris approved this as the template, Nov 29; v6.1 rewords the Huddle pointer. v6 is v5 plus a Fan reactions tab with clips and fan posts, the weekly Coach's Corner with Jeff Joniak in Videos, and The Huddle tab for family and friends, with videos and voice messages).
 
 Usage: python3 bears_builder.py content.json logos_dir out_dir [last_issue.json]
   last_issue.json is the last issue's content (the artifact's data/latest.json, saved BEFORE today's edits).
@@ -540,6 +540,12 @@ def share_email(c):
 
 def join_form():
     """The Get the email form. It sends nothing itself: the button opens the reader's own email app with the request filled in, subject "Add me"."""
+    if KIT_FORM_ID:
+        return (f'<form id="kf" class="hf" action="https://app.kit.com/forms/{KIT_FORM_ID}/subscriptions" method="post" target="_blank">'
+                f'<div class="jf-r"><div><label for="kf-n">First name</label><input id="kf-n" name="fields[first_name]" type="text" maxlength="30" autocomplete="given-name"></div>'
+                f'<div><label for="kf-e">Your email</label><input id="kf-e" name="email_address" type="email" maxlength="80" autocomplete="email" required></div></div>'
+                f'<button class="btn" type="submit">Get the email</button>'
+                f'<p class="src" style="margin:6px 0 0">You get one email asking you to confirm. You can leave any time.</p></form>')
     return (f'<form id="jf" class="hf" data-to="{e(HUDDLE_EMAIL)}" novalidate>'
             f'<div class="jf-r"><div><label for="jf-n">First name</label><input id="jf-n" type="text" maxlength="30" autocomplete="given-name"></div>'
             f'<div><label for="jf-e">Your email</label><input id="jf-e" type="email" maxlength="80" autocomplete="email"></div></div>'
@@ -721,6 +727,19 @@ h3 mark.nw{margin:0 0 0 8px;vertical-align:.3em}
 .nd{display:inline-block;min-width:18px;margin-left:6px;padding:3px 5px;border-radius:9px;background:var(--orange);color:#fff;font:700 11px/1 Inter,Arial,sans-serif;text-align:center;vertical-align:.1em}
 .newbar{margin:0 0 18px;font:14px/1.7 Inter,Arial,sans-serif;color:var(--mute)}.newbar b{color:var(--ink)}
 .newbar a{color:var(--ink);white-space:nowrap}
+.brand img{width:clamp(48px,7vw,72px)}.brand h1{font-size:clamp(26px,4.4vw,44px)}.brand p{font-size:13px}
+.acts{margin-left:auto;display:flex;gap:8px;flex-wrap:wrap}.acts .btn{margin:0;border:0;cursor:pointer}
+.btn.ghost{background:transparent;box-shadow:inset 0 0 0 2px #4A8FB8;color:#fff}
+.joinp{background:var(--card);color:var(--ink);border-radius:12px;padding:14px 16px;margin:14px 0 0;font:15px/1.5 Inter,Arial,sans-serif}.joinp[hidden]{display:none}
+.strip{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:12px;padding:10px 0 12px;border-top:1px solid #24324D;font:14px/1.4 Inter,Arial,sans-serif;color:#C9CED6}
+.strip .cd{margin:0;text-align:left;font:inherit;color:#fff}.strip .cd b{display:inline;font:700 14px/1.4 Inter,Arial,sans-serif;color:var(--orange)}
+.sub{display:none;gap:8px;flex-wrap:wrap;margin:0 0 16px}.sub.on{display:flex}
+.sub a{font:600 14px/1 Inter,Arial,sans-serif;color:var(--ink);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:9px 13px;background:var(--card)}.sub a.on{border-color:var(--orange);color:var(--orange)}
+section{scroll-margin-top:56px}section.nx{margin-top:36px;padding-top:10px;border-top:3px solid var(--line)}
+.rd{margin:0;padding-left:20px}.rd li{margin:7px 0}.note summary{cursor:pointer}.note[open] summary{margin-bottom:8px}.ngs{border-left:5px solid var(--orange)}
+.gdw{margin:16px 0 6px;font:700 13px/1 Inter,Arial,sans-serif;letter-spacing:1px;text-transform:uppercase;color:var(--orange)}
+.gd .vids{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.gd .vid strong{font-size:14px}.gd li{padding-top:6px;padding-bottom:6px}
+@media(max-width:520px){nav{padding:0 4px;justify-content:space-between}nav a{padding:14px 6px;font:600 15px/1 Oswald,Impact,sans-serif}nav .nd{min-width:6px;width:6px;height:6px;padding:0;margin-left:2px;font-size:0;vertical-align:.5em}.acts{margin-left:0;width:100%}.acts .btn{flex:1;text-align:center}}
 footer{text-align:center;color:var(--mute);font:13px/1.6 Inter,Arial,sans-serif;padding:24px 16px 40px}footer img{width:64px;height:auto;border-radius:20%}
 .scroll{overflow-x:auto}
 .hf label{display:block;font:600 14px/1.4 Inter,Arial,sans-serif;margin:10px 0 4px}
@@ -735,14 +754,41 @@ footer{text-align:center;color:var(--mute);font:13px/1.6 Inter,Arial,sans-serif;
 """
 
 TABS = [("today", "Today"), ("huddle", "Huddle"), ("opinions", "Opinions"), ("pressers", "Press conferences"), ("injuries", "Injuries"), ("next-game", "Next game"), ("stats", "Rankings & stats"),
-        ("standings", "Standings & odds"), ("videos", "Videos & photos"), ("fans", "Fan reactions"), ("fun", "Fun"), ("archive", "Archive")]
+        ("standings", "Standings & odds"), ("videos", "Videos & photos"), ("fans", "Fan reactions"), ("fun", "Fun"), ("archive", "Archive"), ("about", "About")]
+# v9.0: the tab bar shows these groups; each holds one or more of the sections above, in this order.
+GROUPS = [("today", "Today", ["today"]), ("game", "Game", ["next-game", "injuries"]), ("news", "News", ["opinions", "pressers"]),
+          ("watch", "Watch", ["videos", "fans"]), ("stats", "Stats", ["stats", "standings"]), ("huddle", "Huddle", ["huddle"]),
+          ("more", "More", ["fun", "archive", "about"])]
+GOATCOUNTER = ""   # the site's GoatCounter code (the part before .goatcounter.com). Empty means no visitor counter.
+KIT_FORM_ID = "10279464"   # the Kit form that "Get the email" posts to. Empty means the older form that opens the reader's email app.
+JOIN_LINE = "Free. Bears news, injuries, odds and fan takes, three times a week and on game days."
+CREDITS = [("Ethan", "the opponent's injury report and injured reserve beside the Bears', the sack leaders for both teams, the opponent's strengths and weaknesses and stats, and roster moves and team news from the Bears' own site")]
+
+JS9 = r"""{
+const jp=document.getElementById('joinp'),jb=document.getElementById('b-join');
+const openJoin=()=>{if(!jp)return;jp.hidden=false;jp.scrollIntoView({block:'center'});const i=jp.querySelector('input');if(i)i.focus()};
+if(jb&&jp)jb.addEventListener('click',()=>{if(jp.hidden)openJoin();else jp.hidden=true});
+document.querySelectorAll('.js-join').forEach(a=>a.addEventListener('click',ev=>{ev.preventDefault();openJoin()}));
+if(location.hash==='#join')openJoin();
+const sb=document.getElementById('b-share');
+if(sb)sb.addEventListener('click',async()=>{const u=sb.dataset.url||location.href.split('#')[0];
+ try{if(navigator.share){await navigator.share({title:'Lakefront Gridiron',text:sb.dataset.text||'',url:u});return}}catch(er){if(er&&er.name==='AbortError')return}
+ try{await navigator.clipboard.writeText(u);sb.textContent='Link copied'}catch(er){sb.textContent=u.replace('https://','')}
+ setTimeout(()=>{sb.textContent='Share'},2600)});
+}"""
 
 JS = r"""{
 const D=JSON.parse(document.getElementById('d').textContent);
-const tabs=[...document.querySelectorAll('nav a')],secs=[...document.querySelectorAll('section')];
-const draws=[];
-function show(){let h=(location.hash||'#today').slice(1);if(!secs.some(s=>s.id===h))h='today';
-secs.forEach(s=>s.classList.toggle('on',s.id===h));tabs.forEach(t=>t.classList.toggle('on',t.dataset.t===h));draws.forEach(f=>f());}
+const tabs=[...document.querySelectorAll('nav a')],secs=[...document.querySelectorAll('section')],subs=[...document.querySelectorAll('.sub')];
+const draws=[];let firstShow=true;
+function show(){let h=(location.hash||'#today').slice(1);let s=secs.find(x=>x.id===h);if(!s){h='today';s=secs.find(x=>x.id===h)}
+const g=s.dataset.g,first=secs.find(x=>x.dataset.g===g);
+secs.forEach(x=>x.classList.toggle('on',x.dataset.g===g));
+subs.forEach(x=>{x.classList.toggle('on',x.dataset.g===g);x.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h))});
+tabs.forEach(t=>t.classList.toggle('on',t.dataset.g===g));draws.forEach(f=>f());
+const st=document.querySelector('.stripes'),nv={offsetTop:st?st.offsetTop+st.offsetHeight:0},deep=firstShow&&h!=='today'&&location.hash.length>1;
+if(s!==first){s.scrollIntoView();setTimeout(()=>s.scrollIntoView(),400)}else if(deep||(!firstShow&&window.scrollY>nv.offsetTop)){window.scrollTo(0,nv.offsetTop);if(deep)setTimeout(()=>window.scrollTo(0,nv.offsetTop),400)}
+if(!firstShow&&window.goatcounter&&window.goatcounter.count)window.goatcounter.count({path:'/'+h,title:h});firstShow=false;}
 function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 const ord=n=>n+((n%100>=10&&n%100<=20)?'th':({1:'st',2:'nd',3:'rd'}[n%10]||'th'));
 // 'win' is the navy series: it follows the page theme so it stays visible in dark mode
@@ -926,8 +972,12 @@ def build_hq(c, L="logos/", N=None):
     gameday = ""
     if gd:
         links = " ".join(f'<a class="btn" href="{e(b["url"])}" target="_blank" rel="noopener">{e(b["text"])}</a>' for b in gd.get("buttons", []))
+        shows = ""
+        for when in dict.fromkeys(x.get("when", "") for x in gd.get("shows", [])):
+            shows += (f'<h4 class="gdw">{e(when)}</h4>' if when else "") + h_vids([x for x in gd.get("shows", []) if x.get("when", "") == when])
+        tvs = (f'<h4 class="gdw">On TV and radio</h4>' + h_ul([e(x) for x in gd["tv"]])) if gd.get("tv") else ""
         gameday = (f'<div class="card gd"><h3 style="margin-top:0">{e(gd["title"])}</h3><p class="src" style="margin-top:0">Updated {e(gd.get("updated", ""))}</p>'
-                   + h_ul([e(x) for x in gd["lines"]]) + links + h_src(gd.get("sources")) + "</div>")
+                   + h_ul([e(x) for x in gd.get("lines", [])]) + tvs + shows + links + h_src(gd.get("sources")) + "</div>")
     # ---- The Huddle (family and friends): its own tab; Today gets one line pointing to it
     hu = c.get("huddle")
     huddle, huddle_line = "", ""
@@ -953,18 +1003,28 @@ def build_hq(c, L="logos/", N=None):
                        + (f'{n} from Bears fans so far: score guesses, props, takes and more. ' if n else "Bears fans: text Chris your final score prediction, player props or parlays, a video, or any take you have, whether it is a comment, video, or voice message. It goes up here with each issue, on the Huddle tab. ")
                        + '<a href="#huddle">See the Huddle</a></div>')
     wl = c.get("welcome")
-    welcome_card = (f'<div class="card cons"><h3 style="margin-top:0">{e(wl["title"])}</h3>' + "".join(f"<p>{e(p)}</p>" for p in wl["text"]) + (f'<p>{e(wl["sign"])}</p>' if wl.get("sign") else "") + '</div>') if wl else ""
-    share_card = f'<div class="card spot"><b>Pass it on.</b> {e(HQ_SHARE)}{join_form()}</div>'
-    today = f'''{gameday}{share_card}{welcome_card}<h2>{e(c["headline"])}</h2><p class="dek">{e(c["dek"])}</p>
+    welcome_card = (f'<details class="card cons note"><summary><b>A note from Chris:</b> {e(wl["title"])}</summary>' + "".join(f"<p>{e(p)}</p>" for p in wl["text"]) + (f'<p>{e(wl["sign"])}</p>' if wl.get("sign") else "") + '</details>') if wl else ""
+    fv = next((v for v in (c.get("trending") or []) if "slobby" not in (str(v.get("channel", "")) + str(v.get("title", ""))).lower()), None)
+    lead_vid = (f'<h3>{e(c.get("trending_title") or "Top video")}: the top video</h3>' + h_vids([fv])) if fv else ""
+    tabnames = dict(TABS)
+    rd = "".join(f'<li>{e(t["text"])} <a href="#{e(t["tab"])}">{e(tabnames.get(t["tab"], "See it"))}</a></li>' for t in (c.get("teasers") or [])[:5] if t.get("text") and t.get("tab"))
+    rundown = f'<div class="card"><h3 style="margin-top:0">The rundown</h3><ul class="rd">{rd}</ul></div>' if rd else ""
+    nextcard = (f'<div class="card ngs"><b>Next game:</b> {e(sb["next"]["text"])} <a href="#next-game">Game preview</a> &middot; <a href="#injuries">Injuries</a>'
+                + (' &middot; <a href="#huddle">Make your call in the Huddle</a>' if hu else "") + '</div>')
+    today = f'''{gameday}<h2>{e(c["headline"])}</h2><p class="dek">{e(c["dek"])}</p>
+{lead_vid}
+{rundown}
+{nextcard}
+{welcome_card}
+<h3>Since the last issue</h3><div class="card">{qh}</div>
+{huddle_line}
 <div class="card cons"><h3 style="margin-top:0">The consensus</h3>{h_ul([T("overview.consensus", x, "text") + e(x) for x in ov["consensus"]])}</div>
 <div class="grid"><div class="card"><h3 style="margin-top:0">The week in review{S("overview.week")}</h3>{"".join(f"<p>{e(p)}</p>" for p in ov["week"])}</div>
 <div class="card"><h3 style="margin-top:0">What the Bears need to do</h3>{h_ul([f"{T('overview.needs', x, 'row')}<b>{e(x['title'])}</b> {e(x['text'])}" for x in ov["needs"]])}</div></div>{h_src(ov.get("sources"))}
-{rooting}
-{huddle_line}
-<h3>Since the last issue</h3><div class="card">{qh}</div>
-<h3>By the numbers</h3><div class="tiles">{tiles}</div><div class="src">Navy is good news, orange is a worry. {e(c.get("numbers_note", ""))}</div>
-<h3>Key player highlights</h3><div class="card">{h_ul([f"{T('players', p)}<b>{e(p['name'])}:</b> {e(p['text'])} {h_link(p.get('url'), p.get('link_text', 'Watch'))}" for p in c["players"]])}</div>
-<h3>Coach's corner</h3><div class="card">{"".join(f"<p>{T('coach', x)}{e(x['text'])} {h_link(x.get('url'), x.get('link_text', 'Watch'))}</p>" for x in c["coach"])}</div>'''
+{rooting}'''
+    stats_extra = f'''<h3>By the numbers</h3><div class="tiles">{tiles}</div><div class="src">Navy is good news, orange is a worry. {e(c.get("numbers_note", ""))}</div>
+<h3>Key player highlights</h3><div class="card">{h_ul([f"{T('players', p)}<b>{e(p['name'])}:</b> {e(p['text'])} {h_link(p.get('url'), p.get('link_text', 'Watch'))}" for p in c["players"]])}</div>'''
+    news_extra = f'''<h3>Coach's corner</h3><div class="card">{"".join(f"<p>{T('coach', x)}{e(x['text'])} {h_link(x.get('url'), x.get('link_text', 'Watch'))}</p>" for x in c["coach"])}</div>'''
 
     # ---- Opinions: summary, then the take worth your time, then National, Chicago, shows
     ops = ""
@@ -1230,7 +1290,17 @@ def build_hq(c, L="logos/", N=None):
         arch_rows.append(f'<a href="{pre}archive/{e(d)}.html">{e(lbl)}</a>')
     arch = "".join(arch_rows)
     archive = f'<h2>Archive</h2><p class="dek">Every past issue, newest first, grouped by game week.</p><div class="card arch">{arch or "This is the first issue."}</div>'
-    secs = {"today": today, "huddle": huddle, "opinions": opinions, "pressers": pressers, "injuries": injuries, "next-game": nextg, "stats": stats, "standings": standings, "videos": videos, "fans": fans, "fun": fun, "archive": archive}
+    creds = CREDITS + [(x.get("name", ""), x.get("what", "")) for x in (c.get("credits") or []) if x.get("name") and x.get("what")]
+    about = (f'<h2>About Lakefront Gridiron</h2><p class="dek">A Chicago Bears page and email made by Chris, a Bears fan, for Bears fans.</p>'
+             f'<div class="card"><p style="margin-top:0">It puts the Bears news, injuries, odds, rankings, videos and fan takes in one place, with a link to every source. '
+             f'The email goes out Monday, Wednesday and Friday, plus before and after every game. The site is updated on the other days too. It is free.</p>'
+             + ('<p><a href="#join" class="btn js-join">Get the email</a></p>' if L == "logos/" else "")
+             + f'<p>Have a score guess or a take? Send it in the <a href="#huddle">Huddle</a>. Have an idea for the site or the email? Write to {e(HUDDLE_EMAIL)}. The good ones get built, with credit.</p></div>'
+             f'<h3>Thanks</h3><div class="card">' + h_ul([f'<b>{e(n)}</b> for {e(w)}.' for n, w in creds]) + '</div>'
+             f'<p class="src">Lakefront Gridiron is unofficial. It is not affiliated with the Chicago Bears or the NFL. Summaries are our own words, and every item links to where it came from.</p>')
+    stats += stats_extra
+    opinions += news_extra
+    secs = {"about": about, "today": today, "huddle": huddle, "opinions": opinions, "pressers": pressers, "injuries": injuries, "next-game": nextg, "stats": stats, "standings": standings, "videos": videos, "fans": fans, "fun": fun, "archive": archive}
     # NEW tags: count them per tab, badge the tabs, and list the counts at the top of Today
     tabs = [(k, v) for k, v in TABS if secs.get(k)]
     cnt = {k: v.count('<mark class="nw">') for k, v in secs.items()}
@@ -1238,29 +1308,45 @@ def build_hq(c, L="logos/", N=None):
     if N.counts:
         names = dict(TABS)
         links = " &middot; ".join(f'<a href="#{k}">{e(names[k])} {n}</a>' for k, n in N.counts.items())
-        secs["today"] = (f'<p class="newbar">{PILL}<b>{sum(N.counts.values())} new items since {e(N.since)}.</b> {links}<br>'
-                         f'New items carry an orange NEW tag. The orange bubble on each tab counts what is new there.</p>' + secs["today"])
-    nav = "".join(f'<a href="#{k}" data-t="{k}">{e(v)}' + (f'<span class="nd" title="{cnt[k]} new">{cnt[k]}</span>' if cnt.get(k) else "") + "</a>" for k, v in tabs)
-    main = "".join(f'<section id="{k}">{secs[k]}</section>' for k, _ in tabs)
+        secs["today"] = (f'<p class="newbar">{PILL}<b>{sum(N.counts.values())} new since {e(N.since)}.</b> Orange NEW tags mark them. The bubble on each tab counts them.</p>' + secs["today"])
+    present, names9 = {k for k, _ in tabs}, dict(TABS)
+    nav, main = "", ""
+    for g, glabel, members in GROUPS:
+        ms = [k for k in members if k in present]
+        if not ms:
+            continue
+        n = sum(cnt.get(k, 0) for k in ms)
+        nav += f'<a href="#{ms[0]}" data-g="{g}">{e(glabel)}' + (f'<span class="nd" title="{n} new">{n}</span>' if n else "") + "</a>"
+        if len(ms) > 1:
+            main += f'<div class="sub" data-g="{g}">' + "".join(f'<a href="#{k}">{e(names9[k])}' + (f'<span class="nd">{cnt[k]}</span>' if cnt.get(k) else "") + "</a>" for k in ms) + "</div>"
+        main += "".join(f'<section id="{k}" data-g="{g}"' + (' class="nx"' if j else "") + f'>{secs[k]}</section>' for j, k in enumerate(ms))
+    hq9 = str(c.get("hq_url") or "").rstrip("/")
+    og = (f'<meta property="og:type" content="website"><meta property="og:site_name" content="Lakefront Gridiron"><meta property="og:title" content="{e(c["headline"])}">'
+          f'<meta property="og:description" content="{e(c["dek"])}"><meta property="og:url" content="{e(hq9)}/"><meta property="og:image" content="{e(hq9)}/logos/share.png">'
+          f'<meta name="twitter:card" content="summary_large_image">') if hq9 else ""
+    live = L == "logos/"
+    acts = (f'<button type="button" class="btn" id="b-join">Get the email</button><button type="button" class="btn ghost" id="b-share" data-url="{e(hq9)}/" '
+            f'data-text="Chicago Bears news, injuries, odds and fan takes in one place.">Share</button>') if live else '<a class="btn" href="../">Go to today\'s page</a>'
+    joinp = f'<div id="joinp" class="joinp" hidden><b>Get the email.</b> {e(JOIN_LINE)}{join_form()}</div>' if live else ""
+    counter = f'<script data-goatcounter="https://{e(GOATCOUNTER)}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>' if GOATCOUNTER and live else ""
     data = json.dumps({"power_history": c["power_history"], "stats": {"games": st["games"], "ranks": ranks}, "odds": {"trend": od["trend"]},
                        "kickoff": c.get("kickoff_iso")}).replace("</", "<\\/")
     upd = f' &middot; Updated {e(c["updated_label"])}' if c.get("updated_label") else ""
     return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lakefront Gridiron</title>
 <meta name="description" content="Lakefront Gridiron: an unofficial Chicago Bears fan newsletter. News, injuries, odds, rankings and fan takes, three times a week and on game days.">
+{og}<link rel="icon" href="{L}c-bears.png"><link rel="apple-touch-icon" href="{L}c-bears.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@600;700&family=Inter:wght@400;600;700&family=Source+Serif+4:wght@400;700&display=swap" rel="stylesheet">
 <style>{CSS}</style></head><body>
 <header class="top"><div class="brand"><img src="{L}c-bears.png" alt="Lakefront Gridiron logo"><div><h1>Lakefront Gridiron</h1>
-<p>Chicago Bears &middot; Issue #{e(c["issue"])} &middot; {e(c["date_label"])}{upd}</p></div><div class="cd"><b>{e(c["countdown_days"])}</b>{e(c["countdown_label"])}</div></div>
-<div class="score"><div><div class="src" style="color:var(--orange);font-weight:700;letter-spacing:1px">{e(sb["label"]).upper()}</div>
-<div class="big">{e(sb["us"])}</div><div class="big lose">{e(sb["them"])}</div></div>
-<div><dl><dt>Record</dt><dd>{e(sb["record"])}</dd><dt>Division</dt><dd>{e(sb["division"])}</dd><dt>NFC seed</dt><dd>{e(sb["seed"])}</dd><dt>Streak</dt><dd>{e(sb["streak"])}</dd></dl></div>
-<div class="next"><b>Next up:</b> {e(sb["next"]["text"])}</div></div></header><div class="stripes"></div>
+<p>Chicago Bears &middot; Issue #{e(c["issue"])} &middot; {e(c["date_label"])}{upd}</p></div><div class="acts">{acts}</div></div>{joinp}
+<div class="strip"><span class="cd"><b>{e(c["countdown_days"])}</b> {e(c["countdown_label"])}</span><span>{e(sb["label"])}: {e(sb["us"])}, {e(sb["them"])}</span>
+<span>{e(sb["record"])} &middot; {e(sb["division"])} &middot; NFC seed {e(sb["seed"])}</span></div></header><div class="stripes"></div>
 <nav>{nav}</nav><main>{main}</main>
 <footer><img src="{L}c-bears.png" alt="Lakefront Gridiron logo"><br>An unofficial Bears fan page built each day from public reporting. Summaries are our own words.<br>
-Not affiliated with the Chicago Bears or the NFL.</footer>
+Not affiliated with the Chicago Bears or the NFL.<br><a href="#about">About</a></footer>
 <script type="application/json" id="d">{data}</script>
-<script>{JS}</script></body></html>'''
+<script>{JS}</script><script>{JS9}</script>{counter}</body></html>'''
 
 
 def main():
