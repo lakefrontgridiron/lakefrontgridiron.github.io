@@ -1140,9 +1140,15 @@
     "4",
     "7",
     "Up 3"
+   ],
+   [
+    "Tom Brady, FOX Sports",
+    "1 (tie)",
+    "1",
+    "Same"
    ]
   ],
-  "after": "ESPN's top seven: 49ers, Bills, Bears, then the Lions fifth, Jaguars sixth and Vikings seventh. The Packers are 12th.",
+  "after": "ESPN's top seven: 49ers, Bills, Bears, then the Lions fifth, Jaguars sixth and Vikings seventh. The Packers are 12th. Tom Brady ranks only ten teams and names each list for the week just played, so his Week 12 list sits in the Week 13 column. He has three teams sharing No. 1 this week, the Bears among them, with the Lions sixth, the Jaguars seventh and the Vikings eighth.",
   "sources": [
    {
     "label": "Week 13 roundup",
@@ -1167,8 +1173,19 @@
    {
     "label": "Week 12 roundup",
     "url": "https://sports.yahoo.com/nfl/articles/bears-power-rankings-round-week-200000353.html"
+   },
+   {
+    "label": "Tom Brady, FOX Sports",
+    "url": "https://www.foxsports.com/stories/nfl/tom-bradys-nfl-power-rankings-bears-49ers-bills-rams-chiefs-giants-lions"
    }
-  ]
+  ],
+  "video": {
+   "heading": "Watch: Tom Brady's power rankings",
+   "title": "Tom Brady's Week 12 NFL Power Rankings",
+   "channel": "FOX Sports",
+   "url": "https://www.youtube.com/watch?v=urj-j6qRuIc",
+   "note": "His top ten after the Thanksgiving games. 9 minutes, 403,961 views on Dec. 3."
+  }
  },
  "nerd": {
   "items": [
@@ -1551,6 +1568,16 @@
     8,
     7,
     4
+   ],
+   "Tom Brady": [
+    null,
+    7,
+    5,
+    1,
+    1,
+    1,
+    1,
+    1
    ]
   }
  },
@@ -3149,6 +3176,30 @@
    "videos|9b6b7deea9",
    "videos|c272204c42",
    "videos|e7ffee64f3"
+  ]
+ },
+ "qb": {
+  "title": "Caleb Williams on film",
+  "note": "Quarterback breakdowns of the Lions game, most watched first. View counts read Thursday, Dec. 3.",
+  "items": [
+   {
+    "title": "Caleb Williams Didn't Take the Bait (Game-Winning Drive Breakdown)",
+    "channel": "No Huddle Podcast",
+    "url": "https://www.youtube.com/watch?v=HllYmBHJo7M",
+    "note": "14 minutes, 246,405 views."
+   },
+   {
+    "title": "Caleb Williams Is Doing What NOBODY Has Seen Before - Bears QB Film Breakdown",
+    "channel": "Chase Daniel",
+    "url": "https://www.youtube.com/watch?v=V46RB2UGomk",
+    "note": "A former Bears quarterback goes through the tape. 19 minutes, 61,084 views."
+   },
+   {
+    "title": "Two Years Later, Caleb Williams FINISHED What He Started | Week 12 Film Analysis",
+    "channel": "All Things QB, hosted by Tim Jenkins",
+    "url": "https://www.youtube.com/watch?v=AQV3MlgGjmI",
+    "note": "36 minutes, 47,122 views."
+   }
   ]
  }
 }

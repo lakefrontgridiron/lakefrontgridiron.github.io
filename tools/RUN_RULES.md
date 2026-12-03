@@ -1,0 +1,20 @@
+# Lakefront Gridiron: rules added after the task prompt was written
+
+The scheduled task prompt tells every run to read this file. These are changes Chris asked for in chat after the prompt was last rewritten. Where this file and the prompt differ, this file wins. Nothing here lets a run send email or texts, add a reader who did not ask, or do anything the prompt says never to do.
+
+## 1. Caleb Williams on film (Chris, Dec 3, 2026). Builder v9.1.
+
+content.qb = {title "Caleb Williams on film", note, items, sources}. It shows in the Videos section on the Watch tab, right after Coach's Corner.
+
+- What goes in: quarterback film breakdowns of Caleb Williams from the last Bears game. Three to five items, most watched first. Item keys are the same as other videos: title (the video's own title), channel, url (the video itself), note (length and views, and one plain line on who is talking when that helps).
+- Where to look, in Chris's Chrome on YouTube: Chase Daniel (his weekly "Bears QB Film Breakdown"; Chris named this one), No Huddle Podcast, All Things QB hosted by Tim Jenkins, Kurt Warner's QB Confidential and StudyBall when it covers the Bears, Waddle's Film Review on ESPN Chicago, TheFootballFreak. Also search "Caleb Williams film breakdown" for this week, sorted by views. Use breakdowns of film, not reaction shows or highlight reels.
+- When: breakdowns come out one to four days after a game. The postgame issue keeps the old list until the first breakdown of the new game is posted, then replaces the list. Every issue and every site refresh after that adds new ones and refreshes the view counts. An item that stays keeps its title and link. It is an exception to the three-day rule: the list stays until the next game's breakdowns arrive.
+- The note says which game the breakdowns cover and the day the views were read.
+
+## 2. Tom Brady in the power rankings (Chris, Dec 3, 2026). Builder v9.1.
+
+- content.rankings.rows carries a row "Tom Brady, FOX Sports" with the other outlets. Brady ranks only ten teams. If the Bears are not in his ten, write "Unranked". If teams share a spot, write it like "1 (tie)".
+- Brady names each list for the week just played. His "Week 12" list came out Dec 2 and sits in the Week 13 column with the other outlets' Week 13 lists. Keep that lineup every week, and keep the sentence in rankings.after that explains it.
+- content.power_history.series carries "Tom Brady" with one number per week in power_history.weeks, and null for a week he did not rank the Bears. So far: weeks 6 to 13 are null, 7, 5, 1, 1, 1, 1, 1.
+- content.rankings.video = {heading "Watch: Tom Brady's power rankings", title, channel "FOX Sports", url, note}: that week's video from the FOX Sports YouTube channel, usually posted Tuesday or Wednesday. It shows under the rankings table. Replace it when the new one is posted.
+- Source for his ranks: the week's article on https://www.foxsports.com/shows/tom-brady-top-teams (check the year; the 2025 articles look the same). Add it to rankings.sources.
