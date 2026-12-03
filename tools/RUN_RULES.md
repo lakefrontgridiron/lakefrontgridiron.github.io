@@ -46,3 +46,16 @@ content.qb = {title "Caleb Williams on film", note, items, sources}. It shows in
 - Takes, quick hits, key players, coach's corner, nuggets and fan posts: when the url is a YouTube video the reader sees a small thumbnail under the text, and link_text is not shown. So always link the video itself, never a channel page or a search page.
 - When a take is about a video, link the video. When it is about an article, link the article. Do not swap an article link for a video just to get a thumbnail.
 - Never copy a photo or use an article's image as a thumbnail. Thumbnails come only from YouTube's own image address, which the builder writes.
+
+## 7. The Huddle form, post tiles and outlet buttons (Chris, Dec 3, 2026). Builder v9.5.
+
+- The Huddle tab now runs: a "Send yours" button, the entries, then "Send yours" with the form at the bottom. The builder does it. Content keys did not change.
+- A link to a TikTok video, an X post, or a Facebook reel, video or post shows as a tile. When the reader presses it, that site's own player loads in place. So link the post itself:
+  - TikTok: https://www.tiktok.com/@name/video/<number>
+  - X: https://x.com/name/status/<number>
+  - Facebook reel: https://www.facebook.com/reel/<number>
+  - Facebook post: the full address, like https://www.facebook.com/<page number>/posts/<post number>. A short share link (facebook.com/share/...) will not load. Open it in Chris's Chrome, wait for the page, and use the address it lands on, written as /<id>/posts/<story_fbid>.
+- Huddle links: content.huddle.items[].links = [{url, text}]. The text shows on the tile, so say what it is in a few words, like "the CBS Sports graphic" or "the Box Office Bears reel (1 minute)".
+- Every other inline link is a small button. If link_text is a bare word (Read, Source, More, See it, Watch) the button shows the outlet's name from the address. A link_text that says more, like "Highlights (Bears.com)", shows as written. Nothing to do in content.
+- Sources lines did not change. Every fact still carries its source and link.
+- Never write a username or a real name from a post on the page. The tile shows the site's own post only after the reader presses it.
