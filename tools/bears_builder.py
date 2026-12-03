@@ -677,7 +677,7 @@ td{padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}td.n,
 .vid.yt{padding:0 0 12px;overflow:hidden}.vid.yt>strong,.vid.yt>span{display:block;padding:0 16px}.vid.yt>span.vact{display:flex}.vid.yt>strong{margin-top:12px}.vid.yt>i{top:auto;bottom:10px}
 .thumb{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;padding:0;margin:0;background:#000;cursor:pointer}
 .thumb img,.thumb iframe{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;border:0}
-.play[hidden],.thumb img[hidden]{display:none}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:12px;background:var(--orange);color:#fff;font:700 20px/1 Inter,Arial,sans-serif;display:flex;align-items:center;justify-content:center}
+.play[hidden],.thumb img[hidden]{display:none}.tnote{position:absolute;left:0;right:0;bottom:0;padding:6px 10px;background:rgba(11,22,42,.85);color:#fff;font:600 13px/1.4 Inter,Arial,sans-serif;text-align:center}.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:64px;height:44px;border-radius:12px;background:var(--orange);color:#fff;font:700 20px/1 Inter,Arial,sans-serif;display:flex;align-items:center;justify-content:center}
 .thumb:hover .play,.thumb:focus-visible .play{background:#fff;color:var(--orange)}.thumb:focus-visible{outline:3px solid var(--orange);outline-offset:-3px}
 .vact{display:flex;gap:16px;align-items:center;margin-top:8px}.vact a,.vact button{font:600 13px/1.4 Inter,Arial,sans-serif;color:#fff;text-decoration:underline;background:none;border:0;padding:0;cursor:pointer}
 .vid.yt.jk{border-radius:12px;max-width:560px;margin-top:8px}.vid.yt.jk .vact{padding:0 16px}
@@ -778,13 +778,19 @@ const tr=D.odds.trend;line(document.getElementById('f-chance'),tr.map(p=>p.label
 const cd=document.querySelector('.cd b');if(cd&&D.kickoff){const k=new Date(D.kickoff),t=()=>{const ms=k-Date.now();if(isNaN(ms))return;if(ms<=0){cd.textContent='Game day';return}
  const d=Math.floor(ms/864e5),h=Math.floor(ms%864e5/36e5),mi=Math.floor(ms%36e5/6e4);cd.textContent=d>0?d+(d==1?' day ':' days ')+h+' hr':h+' hr '+mi+' min'};t();setInterval(t,60000)}
 // YouTube videos play on the page. Pressing a thumbnail swaps it for YouTube's own player; starting one stops any other.
+// If YouTube says the owner blocks playback on other sites, the card says so and the next press opens YouTube.
 const ytStop=()=>document.querySelectorAll('.thumb.on').forEach(t=>{t.classList.remove('on');const f=t.querySelector('iframe');if(f)f.remove();t.querySelector('img').hidden=false;t.querySelector('.play').hidden=false});
-const ytPlay=t=>{ytStop();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+t.dataset.yt+'?autoplay=1&rel=0&playsinline=1';f.title=t.getAttribute('aria-label').replace('Play here: ','');
+const ytUrl=t=>'https://www.youtube.com/watch?v='+t.dataset.yt;
+const ytPlay=t=>{ytStop();const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+t.dataset.yt+'?autoplay=1&rel=0&playsinline=1&enablejsapi=1&origin='+encodeURIComponent(location.origin);f.title=t.getAttribute('aria-label').replace('Play here: ','');
  f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.allowFullscreen=true;f.referrerPolicy='strict-origin-when-cross-origin';
+ f.addEventListener('load',()=>{try{f.contentWindow.postMessage('{"event":"listening","id":"lg","channel":"widget"}','*')}catch(e){}});
  t.querySelector('img').hidden=true;t.querySelector('.play').hidden=true;t.appendChild(f);t.classList.add('on')};
-document.addEventListener('click',ev=>{const t=ev.target.closest('.thumb');if(t){if(!t.classList.contains('on'))ytPlay(t);return}
- const n=ev.target.closest('.vnext');if(n){const all=[...n.closest('.vids').querySelectorAll('.vid.yt')],i=all.indexOf(n.closest('.vid.yt')),nx=all[(i+1)%all.length];
-  if(nx){ytPlay(nx.querySelector('.thumb'));nx.scrollIntoView({behavior:'smooth',block:'center'})}}});
+addEventListener('message',ev=>{if(!/(^|\.)youtube(-nocookie)?\.com$/.test(ev.origin.replace(/^https:\/\//,'')))return;let d;try{d=JSON.parse(ev.data)}catch(e){return}
+ if(d&&d.event==='onError'&&[100,101,150,153].includes(d.info)){const t=document.querySelector('button.thumb.on');if(!t)return;ytStop();t.dataset.out='1';
+  if(!t.querySelector('.tnote')){const n=document.createElement('span');n.className='tnote';n.textContent='This one only plays on YouTube. Press to open it there.';t.appendChild(n)}}});
+document.addEventListener('click',ev=>{const t=ev.target.closest('button.thumb');if(t){if(t.dataset.out){open(ytUrl(t),'_blank','noopener')}else if(!t.classList.contains('on'))ytPlay(t);return}
+ const n=ev.target.closest('.vnext');if(n){const all=[...n.closest('.vids').querySelectorAll('.vid.yt')].filter(v=>v.querySelector('button.thumb:not([data-out])')),i=all.indexOf(n.closest('.vid.yt')),nx=all[(i+1)%all.length];
+  if(nx){ytPlay(nx.querySelector('button.thumb'));nx.scrollIntoView({behavior:'smooth',block:'center'})}}});
 addEventListener('hashchange',ytStop);
 // Get the email form: builds a request in the reader's own email app. The page sends nothing itself.
 const jf=document.getElementById('jf');if(jf){const g=i=>document.getElementById(i),m=g('jf-m');jf.addEventListener('submit',ev=>{ev.preventDefault();
@@ -844,11 +850,21 @@ def yt_id(url):
     return m.group(1) if m else ""
 
 
-def h_thumb(url, title):
-    """A YouTube thumbnail that turns into the player when pressed. Both load from YouTube; nothing is copied."""
+def yt_here(v):
+    """False when a video is known not to play on other sites: content sets embed false, or the channel is the NFL's own (the NFL blocks playback off YouTube)."""
+    import re
+    return bool(yt_id(v.get("url", ""))) and v.get("embed") is not False and not re.match(r"\s*NFL\b", str(v.get("channel", "")))
+
+
+def h_thumb(url, title, here=True):
+    """A YouTube thumbnail that turns into the player when pressed. Both load from YouTube; nothing is copied.
+    With here False the thumbnail is a plain link that opens YouTube in a new tab."""
     vid = yt_id(url)
     if not vid:
         return ""
+    if not here:
+        return (f'<a class="thumb" href="{e(url)}" target="_blank" rel="noopener" aria-label="Watch on YouTube: {e(title)}">'
+                f'<img loading="lazy" src="https://i.ytimg.com/vi/{e(vid)}/hqdefault.jpg" alt=""><span class="play">&#9654;</span><span class="tnote">Plays on YouTube</span></a>')
     return (f'<button type="button" class="thumb" data-yt="{e(vid)}" aria-label="Play here: {e(title)}">'
             f'<img loading="lazy" src="https://i.ytimg.com/vi/{e(vid)}/hqdefault.jpg" alt=""><span class="play">&#9654;</span></button>')
 
@@ -858,8 +874,8 @@ def h_vids(lst, numbered=False, tag=None):
     for i, v in enumerate(lst):
         num = f"<i>{i + 1}</i>" if numbered else ""
         head = f'{num}<strong>{tag(v) if tag else ""}&#9654; {e(v["title"])}</strong><span>{e(v["channel"])}. {e(v.get("note", ""))}</span>'
-        th = h_thumb(v["url"], v["title"])
-        nxt = '<button type="button" class="vnext">Next video &#9654;</button>' if sum(1 for x in lst if yt_id(x["url"])) > 1 else ""
+        th = h_thumb(v["url"], v["title"], yt_here(v))
+        nxt = '<button type="button" class="vnext">Next video &#9654;</button>' if yt_here(v) and sum(1 for x in lst if yt_here(x)) > 1 else ""
         if th:
             out += (f'<div class="vid yt">{th}{head}<span class="vact">{nxt}'
                     f'<a href="{e(v["url"])}" target="_blank" rel="noopener">Watch on YouTube</a></span></div>')
@@ -1146,7 +1162,7 @@ def build_hq(c, L="logos/", N=None):
     if jk:
         joniak = (f'<div class="card spot"><h3 style="margin-top:0">{e(jk.get("title", JK_TITLE))}{S("joniak")}</h3>'
                   f'<p style="margin:0 0 6px">{e(jk.get("text", ""))}</p>'
-                  + (f'<div class="vid yt jk">{h_thumb(jk["url"], jk.get("title", JK_TITLE))}<span class="vact"><a href="{e(jk["url"])}" target="_blank" rel="noopener">Watch on YouTube</a></span></div>' if yt_id(jk["url"]) else
+                  + (f'<div class="vid yt jk">{h_thumb(jk["url"], jk.get("title", JK_TITLE), yt_here(jk))}<span class="vact"><a href="{e(jk["url"])}" target="_blank" rel="noopener">Watch on YouTube</a></span></div>' if yt_id(jk["url"]) else
                      f'<a class="btn" href="{e(jk["url"])}" target="_blank" rel="noopener">&#9654; {e(jk.get("link_text", JK_LINK))}</a>') +
                   f'{h_src(jk.get("sources"))}</div>')
     videos = f'''<h2>Watch</h2><p class="dek">Every link is free. No cable login or subscription.</p>
