@@ -2415,7 +2415,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Wed Dec 2, 5:10 PM ET",
+ "updated_label": "Thu Dec 3, 7:50 AM ET",
  "kickoff_iso": "2026-12-06T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -2771,9 +2771,29 @@
   "title": "The Huddle",
   "items": [
    {
+    "name": "Craig",
+    "kind": "Score guess",
+    "text": "Bears 31, Jaguars 17."
+   },
+   {
+    "name": "Derek",
+    "kind": "Score guess",
+    "text": "Bears 24, Jaguars 13."
+   },
+   {
     "name": "Chris",
     "kind": "Score guess",
     "text": "Bears 31, Jaguars 21."
+   },
+   {
+    "name": "Craig",
+    "kind": "Take",
+    "text": "We shall see."
+   },
+   {
+    "name": "Derek",
+    "kind": "Take",
+    "text": "Bears play up and down to their competition usually. I doubt they'll score 31."
    }
   ]
  },
@@ -2958,6 +2978,10 @@
    "fun|6e68966216",
    "fun|822916e07f",
    "fun|d4f2fc328e",
+   "huddle.items|27ef201399",
+   "huddle.items|661514fc3f",
+   "huddle.items|70bb89fc11",
+   "huddle.items|7d2d7e4898",
    "injuries.rows|5037c59a05",
    "injuries.rows|547e08b098",
    "injuries.rows|75e5894a93",
