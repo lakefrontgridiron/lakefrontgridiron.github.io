@@ -38,3 +38,11 @@ content.qb = {title "Caleb Williams on film", note, items, sources}. It shows in
 - List them in the run notes for Chris: first name, email address and the day they signed up, oldest first. If there are none, say "No unconfirmed sign-ups."
 - Report only. Never confirm, add, tag, email or remove anyone, and never put a name or address from this list on the site.
 - If the connector shows any account but Lakefront Gridiron, or cannot be reached, say so in the run notes and skip the list.
+
+## 6. Fewer text links: videos show as thumbnails (Chris, Dec 3, 2026). Builder v9.4.
+
+- Any link to a YouTube video now shows as a thumbnail that plays on the page. The builder does it. Content keys did not change, so a run writes the same content as before.
+- Slobby's corner: keep writing content.slobby.buttons as [{text, url}]. A button whose url is a YouTube video (a watch, youtu.be or shorts link) becomes a video card with a thumbnail. A button to a channel or a list page stays a button. Put the newest video first and keep the length in the text, like "New: Every NFL Team Discusses Week 12 (2 min)".
+- Takes, quick hits, key players, coach's corner, nuggets and fan posts: when the url is a YouTube video the reader sees a small thumbnail under the text, and link_text is not shown. So always link the video itself, never a channel page or a search page.
+- When a take is about a video, link the video. When it is about an article, link the article. Do not swap an article link for a video just to get a thumbnail.
+- Never copy a photo or use an article's image as a thumbnail. Thumbnails come only from YouTube's own image address, which the builder writes.
