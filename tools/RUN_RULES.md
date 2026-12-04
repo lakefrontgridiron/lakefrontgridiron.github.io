@@ -225,6 +225,8 @@ Rules.
 
 When. Start it in the first issue where three or more picks are out, usually Wednesday or Thursday. Add new picks in every issue and refresh until kickoff, and in the kickoff update. A pick that stays keeps its row word for word. The postgame issue takes the whole block down with the rest of that opponent, and the next opponent's picks go up when they are published.
 
+Open question for Chris (Dec 4). The table can run past 20 rows, which is a long scroll on a phone. Chris wants to leave it for now. In the run notes of the next emailed issue where the table shows, ask him whether it felt too long, and offer to fold it after the first eight rows with a "show all" tap. Do not change the layout. When Chris answers, this paragraph comes out.
+
 The email. The last issue before a game uses the count as one teaser. Like "17 of 21 score predictions have the Bears." Build once, read the count and the average off the built page, write the teaser from them, then build again. Never from your own count.
 
 ## 14. Show what is new on the site (Chris, Dec 4, 2026)
