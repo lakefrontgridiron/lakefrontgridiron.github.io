@@ -145,6 +145,8 @@ Where to read, in Chris's Chrome:
 
 How much. Each update reads at least 40 Bears fan comments or posts and at least 15 from the other team's fans, and counts them. If it cannot reach those numbers, it writes less and gives the real count.
 
+What to expect, from a test on Dec 4: a 72-minute CHGO episode with about 21,000 views had 47 comments, and only about one in four was about the Bears. The rest were about the hosts and the show. So pick the videos with the most comments (postgame shows, national shows about the Bears, the official channel), and read more comments than you need. On YouTube, scroll the page to load the comments, then read them in batches. Comments about a host are not Bears fan mood. Count them as "about the show" and leave them out of the Bears tally. Never repeat an insult aimed at a host or any other person, however many likes it has.
+
 The count. Sort each Bears fan comment read today as positive, negative or mixed about the team right now. Count only comments from people who read as Bears fans talking about the team or the game. Skip spam, jokes with no view, and comments about the show's hosts. Add one row to trend for today: day, n (comments read), pos, neg, mixed, and line, one plain sentence on the mood and what moved it. A second update on the same day replaces that day's row. Keep the earlier days' rows exactly as they are. The postgame issue clears trend and starts the next game week.
 
 These counts are the only numbers Fan Pulse may show, and always as a count of what was read ("27 of 52 comments read were positive"). Never a percent with no count behind it, never the word poll, and never "fans think" as a flat fact. Write "the crowd", "most of the comments we read", "a loud minority".
