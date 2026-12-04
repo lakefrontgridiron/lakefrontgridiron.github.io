@@ -791,8 +791,7 @@ PRIVACY_LINE = ("Privacy: this site uses Google Analytics, which sets cookies, t
 KIT_FORM_ID = "10279464"   # the Kit form that "Get the email" posts to. Empty means the older form that opens the reader's email app.
 JOIN_LINE = "Free. One stop for Bears news, injuries, odds, video and what fans are saying, three times a week and on game days."
 TAGLINE = "By Bears fans, for Bears fans."   # shown under the wordmark, in the email masthead and in About
-HOW_MADE = ("How it is made: Lakefront Gridiron is put together with AI help and curated by a person. Chris, a Bears fan, chose the sources, sets the rules, "
-            "checks the site as it updates and reads every email before it goes out. If something here looks wrong, write to hello@lakefrontgridiron.com and he will fix it.")
+HOW_MADE = "How it is made: put together with AI help and curated by Chris, a Bears fan. See something wrong? Write to hello@lakefrontgridiron.com."
 ORIGIN = ("It started as a daily email for family and friends who are die-hard Bears fans, so they had one stop for all their Bears content. Now it is for any Bears fan. "
           "The site has no takes of its own. It finds the best Bears coverage, and it shows what fans are saying.")
 CREDITS = [("Ethan", "the opponent's injury report and injured reserve beside the Bears', the sack leaders for both teams, the opponent's strengths and weaknesses and stats, and roster moves and team news from the Bears' own site")]
