@@ -792,7 +792,7 @@ PRIVACY_LINE = ("Privacy: this site uses Google Analytics, which sets cookies, t
                 "If you sign up, your email goes to Kit, the service that sends the newsletter, and is used to send it to you. Every email has an unsubscribe link.")
 KIT_FORM_ID = "10279464"   # the Kit form that "Get the email" posts to. Empty means the older form that opens the reader's email app.
 JOIN_LINE = "Free. One stop for Bears news, injuries, odds, video and what fans are saying, three times a week and on game days."
-CROWD_SHOW_RECEPTION = False   # True also shows crowd.show_line, how the comments took the show itself, under each video
+CROWD_SHOW_RECEPTION = True   # Chris, Dec 4: show it. True also shows crowd.show_line, how the comments took the show itself, under each video
 TAGLINE = "By Bears fans, for Bears fans."   # shown under the wordmark, in the email masthead and in About
 HOW_MADE = "How it is made: put together with AI help and curated by Chris, a Bears fan. See something wrong? Write to hello@lakefrontgridiron.com."
 ORIGIN = ("It started as a daily email for family and friends who are die-hard Bears fans, so they had one stop for all their Bears content. Now it is for any Bears fan. "

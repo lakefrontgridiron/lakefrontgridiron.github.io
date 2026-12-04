@@ -188,10 +188,12 @@ crowd = {n, line, pushback, show_line, bears_pos, bears_neg, show_pos, show_neg}
 - n: comments read.
 - line: football only, one or two short sentences in our own words. What the comments said about the Bears or the game, and the two or three subjects they kept coming back to. Like "High on Thieneman. Tired of prime-time games." If almost none of the comments were about football, write "Little Bears talk here. The comments were mostly about the show."
 - pushback: only when it happened. One sentence on where commenters disagreed with the take in the video, on football. Like "One fan asks how a first-round pick can be the steal of the draft."
-- show_line: one fair sentence on how the comments took the show itself, with the counts. Like "Split: 6 liked the episode, 7 wanted more football and less banter." It is saved in the file but not shown on the site yet; Chris is deciding. Never name a host in a negative line, and never repeat an insult aimed at a host or anyone else, however many likes it has.
+- show_line: one fair sentence on how the comments took the show itself, with the counts. Like "Split: 6 liked the episode, 7 wanted more football and less banter." Chris, Dec 4: show it. It appears under the card as "On the show". Keep it fair and plain, so a fan knows what to expect before pressing play. Never name a host in a negative line, and never repeat an insult aimed at a host or anyone else, however many likes it has.
 - The four counts are how many comments got each tag.
 
 The Bears tags from these comments count toward today's row in fan_pulse.trend (section 11). Count each comment once.
+
+The comments set Fan Pulse (Chris, Dec 4). Write the Bears mood line, the themes and today's trend row from the comments read under the week's videos first. Posts on X, TikTok, Facebook and Instagram add to it, and supply the quote of the day when no comment fits. Do the opponent's side the same way, from comments under videos on the opponent's own fan channels. The method line gives the number of comments and the number of posts as two separate counts.
 
 Words of the week. fan_pulse.words = up to eight {w, n}: the football names and phrases that came up in the most comments read this game week, with n as the number of comments. Players, coaches, position groups, the opponent, a play. Not hosts, not show names, not "Bears". Add today's counts to the counts already in the file. fan_pulse.words_note says how many comments are behind it: "Counted across the 140 comments read this game week." The postgame issue clears it.
 
