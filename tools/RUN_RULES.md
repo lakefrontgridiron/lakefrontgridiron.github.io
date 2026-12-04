@@ -168,3 +168,33 @@ The builder adds a "Send your take" card under Fan Pulse and a link in the Fan v
 The email. One teaser may point to pulse when the fan mood is the story. In the last issue before a game, one teaser should: it is the reason to send a take.
 
 If Chrome cannot reach the comments or the social sites, keep the last fan_pulse, change nothing in it, add no trend row, and say so in the run notes. Never fill it from memory or from news stories.
+
+## 12. Crowd read under videos, and Words of the week (Chris, Dec 4, 2026). Builder v10.1.
+
+Chris, Dec 4: read the comments under the videos we show, sum up what the crowd said under each one, and add it all up into Fan Pulse. Keep it simple. This starts with the Dec 4 issue.
+
+Which videos. Today's video (daily_video) always. Then up to four more of the videos on the page that have the most comments (Most watched, Fresh from your channels, the film block). Only videos with 20 or more comments. Never more than five in one run. If the run is short on time, do Today's video and stop. These can be the same videos read for Fan Pulse in section 11: read once, use twice.
+
+How. Open the video on YouTube in Chris's Chrome, scroll to load the comments, and read up to 40: the most liked and the newest. Give each comment one tag:
+
+- Bears positive, or Bears negative: it is about the team, a player, a coach or the game.
+- About the show: it is about the hosts, the take or the episode. Note whether it liked it or not.
+- Other: jokes, tangents, spam.
+
+Then set a crowd key on that video's item:
+
+crowd = {n, line, pushback, show_line, bears_pos, bears_neg, show_pos, show_neg}
+
+- n: comments read.
+- line: football only, one or two short sentences in our own words. What the comments said about the Bears or the game, and the two or three subjects they kept coming back to. Like "High on Thieneman. Tired of prime-time games." If almost none of the comments were about football, write "Little Bears talk here. The comments were mostly about the show."
+- pushback: only when it happened. One sentence on where commenters disagreed with the take in the video, on football. Like "One fan asks how a first-round pick can be the steal of the draft."
+- show_line: one fair sentence on how the comments took the show itself, with the counts. Like "Split: 6 liked the episode, 7 wanted more football and less banter." It is saved in the file but not shown on the site yet; Chris is deciding. Never name a host in a negative line, and never repeat an insult aimed at a host or anyone else, however many likes it has.
+- The four counts are how many comments got each tag.
+
+The Bears tags from these comments count toward today's row in fan_pulse.trend (section 11). Count each comment once.
+
+Words of the week. fan_pulse.words = up to eight {w, n}: the football names and phrases that came up in the most comments read this game week, with n as the number of comments. Players, coaches, position groups, the opponent, a play. Not hosts, not show names, not "Bears". Add today's counts to the counts already in the file. fan_pulse.words_note says how many comments are behind it: "Counted across the 140 comments read this game week." The postgame issue clears it.
+
+Carry-over. A video that stays on the page keeps its crowd key word for word. Read it again only if its comment count has grown by half. When a video moves to This week's picks, its crowd key goes with it.
+
+If comments are turned off, or will not load, the video gets no crowd key. Never write a Crowd read from the video's title or from memory.
