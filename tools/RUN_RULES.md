@@ -113,13 +113,15 @@ Full games: content.replay = {title "Rewatch the game", note, items, sources} ho
 - It is a trusted channel for Today's video (section 8). The other rules there still apply: the Bears are the subject of the whole video, and the length limits hold.
 - A take from one of its hosts or guests can go in Opinions under Chicago, paraphrased, with the video as the link.
 
-## 11. The fan voice: tagline, the Fans tab, Fan Pulse and the quote of the day (Chris, Dec 4, 2026). Builder v9.9.
+## 11. The fan voice: tagline, the Fans tab, Fan Pulse and the quote of the day (Chris, Dec 4, 2026). Builder v10.0.
 
-Chris, Dec 4: the site is by fans and for fans. It has no takes of its own. It finds the best Bears coverage and it shows what fans are saying, Bears fans first and the other team's fans too. Builder v9.9 carries the tagline "By Bears fans, for Bears fans." in the header, the email and About. A run never types the tagline by hand.
+Chris, Dec 4: the site is by fans and for fans, one stop for everything Bears. It has no takes of its own. It finds the best Bears coverage and it shows what fans are saying, Bears fans first and the other team's fans too. The builder carries the tagline "By Bears fans, for Bears fans." in the header, the email and About. A run never types the tagline by hand.
 
 What moved. The Huddle tab is now the Fans tab. It holds three sections in this order: Fan Pulse (id pulse), The Huddle (id huddle) and Fan reactions (id fans). Fan reactions moved there from Watch. The section ids are the same, so teasers that point to huddle or fans still work, and a teaser may now point to pulse. Where the task prompt or this file says "the Huddle tab", read "the Huddle, on the Fans tab". Nothing about what goes in content.huddle or content.fans has changed.
 
-Fan Pulse is new, and every emailed issue and every site refresh sets it. The shape:
+What Fan Pulse is. A read of what the crowd of fans is saying, pulled together from many posts and comments. It is the view of a collective, not of one person and not of this site, and the page says so. It runs for the whole game week, from the postgame issue to the next kickoff, and it shows how the mood moved from day to day. It also asks readers to answer it with their own take. Every emailed issue and every site refresh updates it.
+
+The shape:
 
 content.fan_pulse = {
  title: "Fan Pulse",
@@ -127,27 +129,40 @@ content.fan_pulse = {
  quote: {text, who, url, link_text},
  bears: {title: "What Bears fans are saying", mood, themes: [{title, text, links: [{url, text}]}]},
  opp: {title: "Bulletin board material: what <Opponent> fans are saying", mood, themes: [the same]},
+ trend_title: "The week so far",
+ trend_note: one line on what the rows are,
+ trend: [{day: "Fri, Dec 4", line, n, pos, neg, mixed}],
  sources: [{label, url}]
 }
 
-How to fill it:
+Where to read, in Chris's Chrome:
 
-- Read, in Chris's Chrome: X (searches like "Bears fans", "as a Bears fan", the game's hashtags, and replies under the week's biggest Bears posts), YouTube comments on the week's most watched Bears videos, TikTok, and public Facebook and Instagram pages. For the other team, read the same places for its fans ("<Opponent> fans", "as a <Opponent> fan", its fan channels and the comments on its team sites). Never Reddit. Skip anything behind a login wall or in a private group, and say so in the run notes.
-- Read at least 25 posts or comments from Bears fans and at least 15 from the other team's fans before writing a word. Count them. If you cannot reach those numbers, write fewer themes and give the real count.
-- bears.themes: three or four things many Bears fans are saying since the last update. Each has a short title, one or two plain sentences in our own words, and one to three links to posts that show it. opp.themes: two or three, the same way, about the game against the Bears.
+- The comments under the week's Bears videos. This is the main source (Chris: the comments under a CHGO podcast say a lot about how fans feel). Open the most watched Bears videos since the last game from the channels Chris follows (CHGO, 104.3 The Score, ESPN 1000 Chicago, Bears Now, Just Another Year Chicago, the official Bears channel) and the day's most watched Bears videos, and read the top comments and the newest comments under each. At least three videos each time.
+- X: searches like "as a Bears fan", the game's hashtags, and the replies under the week's biggest Bears posts.
+- TikTok comments on Bears videos, and public Facebook and Instagram pages where they load.
+- For the other team: the same places for its fans. The comments under its own fan channels' videos about the Bears game are the best source.
+- Never Reddit. Skip anything behind a login wall or in a private group, and say so in the run notes.
+
+How much. Each update reads at least 40 Bears fan comments or posts and at least 15 from the other team's fans, and counts them. If it cannot reach those numbers, it writes less and gives the real count.
+
+The count. Sort each Bears fan comment read today as positive, negative or mixed about the team right now. Count only comments from people who read as Bears fans talking about the team or the game. Skip spam, jokes with no view, and comments about the show's hosts. Add one row to trend for today: day, n (comments read), pos, neg, mixed, and line, one plain sentence on the mood and what moved it. A second update on the same day replaces that day's row. Keep the earlier days' rows exactly as they are. The postgame issue clears trend and starts the next game week.
+
+These counts are the only numbers Fan Pulse may show, and always as a count of what was read ("27 of 52 comments read were positive"). Never a percent with no count behind it, never the word poll, and never "fans think" as a flat fact. Write "the crowd", "most of the comments we read", "a loud minority".
+
+The words:
+
+- bears.themes: three or four things many Bears fans are saying this week. Each has a short title, one or two plain sentences in our own words, and one to three links to the posts or videos that show it. A theme that is still live stays word for word, so it gets no NEW tag. Replace the ones the talk has moved on from.
+- opp.themes: two or three, the same way, about the game against the Bears. This is bulletin board material: what the other side is saying about the Bears. Quote them fairly. Do not mock them and do not pick their worst posts. Set it in the first issue of the game week, refresh it in each issue after, and replace it in the postgame issue with the next opponent's fans. This is separate from fans.rivals, which still shows only after a win over the Packers, Lions or Vikings.
 - mood: one plain sentence for each fan base, like "Confident, and worried about the offensive line." It shows at the top of Today, so it must stand alone.
-- quote: the fan voice of the day. One short line a real fan posted, under 15 words, quoted exactly, with who as a description ("A Bears fan on X", "A Bears fan in the YouTube comments") and the link to the post. A fan, not a reporter, a team account or a show. Funny or heartfelt beats angry. Never crude, never about a player's family, never a slur or a threat. A new quote in every issue and every refresh. It can come from the other team's fans only when it is good-natured, and then who says so ("A Jaguars fan on X").
+- quote: the fan voice of the day. One short line a real fan posted, under 15 words, quoted exactly, with who as a description ("A Bears fan in the comments on CHGO", "A Bears fan on X") and the link to the video or post. A fan, not a reporter, a team account or a show. Funny or heartfelt beats angry. Never crude, never about a player's family, never a slur or a threat. A new quote in every issue and every refresh. It can come from the other team's fans only when it is good-natured, and then who says so.
 - No usernames or real names anywhere in it. Describe the person. Paraphrase everything but the one quote.
 - Fans are opinion, not news. Never state a fan's claim as a fact. If a theme rests on something that happened (an injury, a signing), the fact needs its own source somewhere on the page.
-- The other team's fans are quoted fairly. This is bulletin board material: what they are saying about the Bears and the game. Do not mock them and do not pick their worst posts.
-- note, the method line, always in this form with the real numbers: "Read from 31 Bears fan posts and 18 Jaguars fan posts on X, YouTube and TikTok between Wednesday and Friday at 4:30 PM ET. These are themes we found, not a poll." Never write a percent, a score or the word consensus for something read off social posts. Only a counted vote of our own readers gets a number, and there is none yet.
-- links: the post or comment thread itself. X, TikTok and Facebook posts load on the page from a tile and YouTube shows a thumbnail; the builder does it.
-- sources: the searches and pages read, as {label, url}.
+- note, the method line, always in this form with the real numbers: "What the crowd is saying, pulled together from 52 Bears fan comments and 18 Jaguars fan comments under this week's videos and on X, read through Friday at 4:30 PM ET. It is the fans' view, not a poll and not ours."
+- trend_note: "One row for each day we read the comments this game week. The bar is the share that were positive."
+- links: the video, post or comment thread itself. sources: the videos and searches read, as {label, url}.
 
-When. Bears fans: refreshed in every issue and every site refresh. The other team's fans: set in the first issue of the game week, refreshed in each issue after, and replaced in the postgame issue with the next opponent's fans. This is separate from fans.rivals, which still shows only after a win over the Packers, Lions or Vikings.
+The builder adds a "Send your take" card under Fan Pulse and a link in the Fan voice card on Today. A run does nothing for those. When a reader sends a take that answers the crowd, it goes in the Huddle as kind "Take", as before.
 
-Carry-over. A theme that is still what fans are talking about stays word for word, so it gets no NEW tag. Replace the ones the talk has moved on from. The quote is always new.
+The email. One teaser may point to pulse when the fan mood is the story. In the last issue before a game, one teaser should: it is the reason to send a take.
 
-The email. One teaser may point to pulse when the fan mood is the story ("Jaguars fans think the injuries decide it. Bears fans do not disagree."). Not every issue.
-
-If Chrome cannot reach the social sites, keep the last fan_pulse, change nothing in it, and say so in the run notes. Never fill it from memory or from news stories.
+If Chrome cannot reach the comments or the social sites, keep the last fan_pulse, change nothing in it, add no trend row, and say so in the run notes. Never fill it from memory or from news stories.
