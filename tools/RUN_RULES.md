@@ -238,3 +238,10 @@ Chris, Dec 4: "I want to show continual evolution for now." Readers should see t
 - If the idea came from a reader, credit them by first name in the issue's note, as the feedback rule says.
 - No teaser for fixes, wording changes or rules that only change how a run works. If nothing a reader can see is new, there is no such teaser.
 - The group text carries the same line.
+
+## 15. Tell readers to move the email to their main inbox (Chris, Dec 4, 2026). Builder v10.3.
+
+- Issue #5, the first one sent through Kit, landed in Gmail's Promotions tab. A test from a second address landed there too. No sender setting forces the main inbox. What works is each reader dragging the email to the main inbox and saying yes when Gmail asks about future messages.
+- The builder now says so in three places: the line under the Get the email form, one line in the footer of every email (INBOX_TIP), and the check-email and welcome pages. Kit's confirm email says it too. Do not remove or reword these.
+- The email stays from hello@lakefrontgridiron.com. chris@lakefrontgridiron.com is a spare from address in Kit; a run never picks it.
+- The group text keeps one short line on it while the list is new: "If the email is under Promotions, drag it to your inbox."

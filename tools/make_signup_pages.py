@@ -27,10 +27,12 @@ pages = {
  "check-email": page("One more step | Lakefront Gridiron", "One more step.",
     '<p>We just sent you an email from Lakefront Gridiron. Open it and tap the button to confirm. That is how we know it is really you.</p>'
     '<p>Don\'t see it? Give it a minute, then look in Promotions or spam. It comes from hello@lakefrontgridiron.com.</p>'
+    '<p><b>Using Gmail?</b> If you find it under Promotions, drag it to your main inbox and say yes when Gmail asks about future messages. Then every issue lands where you will see it.</p>'
     '<p><a class="btn" href="../">Back to Lakefront Gridiron</a></p>'
     '<p class="src">No emails start until you confirm.</p>'),
  "welcome": page("You're in | Lakefront Gridiron", "You're in.",
     '<p>You are on the list. The email comes Monday, Wednesday and Friday, plus before and after every Bears game.</p>'
+    '<p><b>One tip for Gmail.</b> If an issue lands under Promotions, drag it to your main inbox and say yes when Gmail asks about future messages. It comes from hello@lakefrontgridiron.com.</p>'
     '<p>Have a score guess or a take on the next game? Send it in the Huddle. It goes up with the next issue, first name only.</p>'
     '<p><a class="btn" href="../">Go to today\'s page</a><a class="btn ghost" href="../#huddle">The Huddle</a></p>'
     '<p class="src">Every email has an unsubscribe link, so you can leave any time.</p>'),
