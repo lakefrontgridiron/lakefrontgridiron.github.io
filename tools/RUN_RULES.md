@@ -95,3 +95,11 @@ Do not also list today's pick under More to watch or Fresh from your channels on
 If nothing passes even at 48 hours, leave daily_video out and say so in the run notes. The builder then shows the first Most watched video that plays on the page.
 
 Full games: content.replay = {title "Rewatch the game", note, items, sources} holds the full replay and the highlights of the last Bears game, on the Watch tab. Set it in the first issue after the replay is posted. Remove it in the postgame issue of the next game. A full game replay never goes in Most watched and is never Today's video.
+
+## 9. The new logo (Chris, Dec 3, 2026). Builder v9.7.
+
+- Chris picked a new logo on Dec 3. Two parts: the wordmark (LAKEFRONT over GRIDIRON with one lake-blue line and an orange six-pointed star) and the LG badge (LG between two rows of yard-line ticks, star at the top).
+- The site header shows the wordmark. The builder draws it from text; there is no image to manage. The LG badge is the small square everywhere else: the browser tab icon, the footer, the email masthead and the cards that show a logo.
+- The files in logos/ keep their old names. c-bears.png, helmet.png, bear-badge.png, bear-head.png and c-bear-oval.png are all the LG badge. share.png is the link-preview picture. wordmark.png is the wordmark on navy.
+- A run changes nothing in logos/ and builds with the builder as it is in this repo. The old "Lake Effect" football mark is retired. Do not bring it back, and do not use it in any draft, post or picture.
+- The template lock covers v9.7 the same way as earlier versions.
