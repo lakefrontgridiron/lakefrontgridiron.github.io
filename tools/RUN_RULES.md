@@ -102,4 +102,5 @@ Full games: content.replay = {title "Rewatch the game", note, items, sources} ho
 - The site header shows the wordmark. The builder draws it from text; there is no image to manage. The LG badge is the small square everywhere else: the browser tab icon, the footer, the email masthead and the cards that show a logo.
 - The files in logos/ keep their old names. c-bears.png, helmet.png, bear-badge.png, bear-head.png and c-bear-oval.png are all the LG badge. share.png is the link-preview picture. wordmark.png is the wordmark on navy.
 - A run changes nothing in logos/ and builds with the builder as it is in this repo. The old "Lake Effect" football mark is retired. Do not bring it back, and do not use it in any draft, post or picture.
-- The template lock covers v9.7 the same way as earlier versions.
+- Colors (builder v9.8, Dec 3): the page, the email and the charts use navy #0F2740 and orange #BE4C0C. These replaced the Bears' exact navy and orange. The builder sets them; a run never types a color by hand and never puts the old values back.
+- The template lock covers v9.7 and v9.8 the same way as earlier versions.
