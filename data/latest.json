@@ -315,29 +315,9 @@
   ],
   "picks": [
    {
-    "who": "Chicago Tribune writers",
-    "text": "All three pick the Bears: Brad Biggs 24-16, Sean Hammond 24-21 and Phil Thompson 24-23.",
-    "url": "https://sports.yahoo.com/nfl/articles/5-things-watch-chicago-bears-120000396.html"
-   },
-   {
-    "who": "ESPN's Week 13 panel",
-    "text": "Two of ESPN's three pickers took the Jaguars, 27-24 and 28-24. One took the Bears 27-24.",
-    "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
-   },
-   {
-    "who": "Pete Prisco, CBS Sports",
-    "text": "Bears 37, Jaguars 32. Expects a shootout between two strong play-callers, with Caleb Williams and Trevor Lawrence trading big plays and the Bears finding a way.",
-    "url": "https://www.cbssports.com/nfl/priscos-picks/"
-   },
-   {
-    "who": "Mike Florio, Pro Football Talk",
-    "text": "Bears 17, Jaguars 13. Expects the weather to matter and says Jacksonville could easily win, but trusts Caleb Williams to find a way.",
-    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks"
-   },
-   {
-    "who": "Frank Schwab, Yahoo Sports",
-    "text": "Takes the Bears minus 3. He says Jacksonville might be the pick on a neutral field with both teams healthy, but the Jaguars' injuries tip it.",
-    "url": "https://sports.yahoo.com/nfl/betting/article/week-13-nfl-picks-against-the-spread-predictions-for-every-game-bears-and-jaguars-meet-in-an-unlikely-marquee-matchup-142622024.html"
+    "who": "Sports Illustrated's MMQB staff",
+    "text": "Five of eight pick the Jaguars to win, Albert Breer among them. Conor Orr, Matt Verderame and Mike Kadlick pick the Bears.",
+    "url": "https://www.si.com/nfl/week-13-picks-expert-staff-picks"
    },
    {
     "who": "Bleacher Report's panel",
@@ -345,14 +325,9 @@
     "url": "https://bleacherreport.com/articles/25540361-bleacher-reports-expert-week-13-2026-nfl-picks"
    },
    {
-    "who": "Sports Illustrated's MMQB staff",
-    "text": "Five of eight pick the Jaguars to win, Albert Breer among them. Conor Orr, Matt Verderame and Mike Kadlick pick the Bears.",
-    "url": "https://www.si.com/nfl/week-13-picks-expert-staff-picks"
-   },
-   {
-    "who": "NFL.com writers",
-    "text": "Four of five pick the Bears, Gennaro Filice among them, per Jaguars Wire.",
-    "url": "https://sports.yahoo.com/nfl/articles/national-nfl-experts-predict-winner-143658833.html"
+    "who": "Frank Schwab, Yahoo Sports",
+    "text": "Takes the Bears minus 3. He says Jacksonville might be the pick on a neutral field with both teams healthy, but the Jaguars' injuries tip it.",
+    "url": "https://sports.yahoo.com/nfl/betting/article/week-13-nfl-picks-against-the-spread-predictions-for-every-game-bears-and-jaguars-meet-in-an-unlikely-marquee-matchup-142622024.html"
    },
    {
     "who": "Neil Parker, Covers",
@@ -365,9 +340,9 @@
     "url": "https://www.si.com/betting/jaguars-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-13-2026"
    },
    {
-    "who": "Steve Silverman, ClutchPoints",
-    "text": "Bears 31, Jaguars 24.",
-    "url": "https://clutchpoints.com/nfl/nfl-stories/jaguars-vs-bears-bold-predictions-nfl-week-13"
+    "who": "ESPN's Football Power Index",
+    "text": "Leans Jaguars, 52.8%, by less than a point on average.",
+    "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
    },
    {
     "who": "Prediction Markets Picks model",
@@ -836,6 +811,217 @@
     {
      "label": "Jaguars.com Friday quick hits",
      "url": "https://www.jaguars.com/news/friday-quick-hits-washington-strange-and-tuten-out"
+    }
+   ]
+  },
+  "experts": {
+   "note": "Score predictions read Dec. 4. Panels that picked a winner with no score are in the list below.",
+   "rows": [
+    {
+     "who": "Brad Biggs",
+     "outlet": "Tribune",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 16,
+     "url": "https://sports.yahoo.com/nfl/articles/5-things-watch-chicago-bears-120000396.html"
+    },
+    {
+     "who": "Sean Hammond",
+     "outlet": "Tribune",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 21,
+     "url": "https://sports.yahoo.com/nfl/articles/5-things-watch-chicago-bears-120000396.html"
+    },
+    {
+     "who": "Phil Thompson",
+     "outlet": "Tribune",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 23,
+     "url": "https://sports.yahoo.com/nfl/articles/5-things-watch-chicago-bears-120000396.html"
+    },
+    {
+     "who": "Patrick Finley",
+     "outlet": "Sun-Times",
+     "winner": "Bears",
+     "bears": 28,
+     "opp": 17,
+     "url": "https://chicago.suntimes.com/bears/2026/12/03/bears-jaguars-predictions-picks-odds-point-spread-sunday-soldier-field-week-13-jacksonville-chicago"
+    },
+    {
+     "who": "Jason Lieser",
+     "outlet": "Sun-Times",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 24,
+     "url": "https://chicago.suntimes.com/bears/2026/12/03/bears-jaguars-predictions-picks-odds-point-spread-sunday-soldier-field-week-13-jacksonville-chicago"
+    },
+    {
+     "who": "Scoop Jackson",
+     "outlet": "Sun-Times",
+     "winner": "Bears",
+     "bears": 34,
+     "opp": 27,
+     "url": "https://chicago.suntimes.com/bears/2026/12/03/bears-jaguars-predictions-picks-odds-point-spread-sunday-soldier-field-week-13-jacksonville-chicago"
+    },
+    {
+     "who": "Steve Greenberg",
+     "outlet": "Sun-Times",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 19,
+     "url": "https://chicago.suntimes.com/bears/2026/12/03/bears-jaguars-predictions-picks-odds-point-spread-sunday-soldier-field-week-13-jacksonville-chicago"
+    },
+    {
+     "who": "Jeff Agrest",
+     "outlet": "Sun-Times",
+     "winner": "Bears",
+     "bears": 41,
+     "opp": 35,
+     "url": "https://chicago.suntimes.com/bears/2026/12/03/bears-jaguars-predictions-picks-odds-point-spread-sunday-soldier-field-week-13-jacksonville-chicago"
+    },
+    {
+     "who": "Pete Prisco",
+     "outlet": "CBS Sports",
+     "winner": "Bears",
+     "bears": 37,
+     "opp": 32,
+     "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/"
+    },
+    {
+     "who": "Mike Florio",
+     "outlet": "Pro Football Talk",
+     "winner": "Bears",
+     "bears": 17,
+     "opp": 13,
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks"
+    },
+    {
+     "who": "Brooke Cersosimo",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 26,
+     "opp": 20,
+     "url": "https://www.nfl.com/news/nfl-picks-week-13-2026-nfl-season"
+    },
+    {
+     "who": "Gennaro Filice",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 17,
+     "url": "https://www.nfl.com/news/nfl-picks-week-13-2026-nfl-season"
+    },
+    {
+     "who": "Bobby Kownack",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 28,
+     "opp": 27,
+     "url": "https://www.nfl.com/news/nfl-picks-week-13-2026-nfl-season"
+    },
+    {
+     "who": "Dan Parr",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 23,
+     "url": "https://www.nfl.com/news/nfl-picks-week-13-2026-nfl-season"
+    },
+    {
+     "who": "Jeremy Bergman",
+     "outlet": "NFL.com",
+     "winner": "Jaguars",
+     "bears": 16,
+     "opp": 20,
+     "url": "https://www.nfl.com/news/nfl-picks-week-13-2026-nfl-season"
+    },
+    {
+     "who": "Eric Moody",
+     "outlet": "ESPN",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 24,
+     "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "who": "Pamela Maldonado",
+     "outlet": "ESPN",
+     "winner": "Jaguars",
+     "bears": 24,
+     "opp": 27,
+     "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "who": "Seth Walder",
+     "outlet": "ESPN",
+     "winner": "Jaguars",
+     "bears": 24,
+     "opp": 28,
+     "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "who": "Ryan Gilbert",
+     "outlet": "Sports Illustrated",
+     "winner": "Jaguars",
+     "bears": 24,
+     "opp": 27,
+     "url": "https://www.si.com/betting/jaguars-vs-bears-score-prediction-for-nfl-week-13-can-jacksonville-pull-off-upset-01m8x1fytvtd"
+    },
+    {
+     "who": "Enzo Flojo",
+     "outlet": "ClutchPoints",
+     "winner": "Bears",
+     "bears": 28,
+     "opp": 21,
+     "url": "https://clutchpoints.com/betting/jaguars-bears-prediction-odds-pick-nfl-week-13-2026"
+    },
+    {
+     "who": "Steve Silverman",
+     "outlet": "ClutchPoints",
+     "winner": "Bears",
+     "bears": 31,
+     "opp": 24,
+     "url": "https://clutchpoints.com/nfl/nfl-stories/jaguars-vs-bears-bold-predictions-nfl-week-13"
+    }
+   ],
+   "sources": [
+    {
+     "label": "Tribune predictions, on Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/5-things-watch-chicago-bears-120000396.html"
+    },
+    {
+     "label": "Sun-Times staff predictions",
+     "url": "https://chicago.suntimes.com/bears/2026/12/03/bears-jaguars-predictions-picks-odds-point-spread-sunday-soldier-field-week-13-jacksonville-chicago"
+    },
+    {
+     "label": "NFL.com Week 13 picks",
+     "url": "https://www.nfl.com/news/nfl-picks-week-13-2026-nfl-season"
+    },
+    {
+     "label": "ESPN Week 13 guide",
+     "url": "https://www.espn.com/nfl/story/_/id/50664784/week-13-picks-predictions-schedule-fantasy-odds-2026"
+    },
+    {
+     "label": "Prisco's picks, CBS Sports",
+     "url": "https://www.cbssports.com/nfl/news/priscos-week-13-nfl-picks-chiefs-top-rams-on-tnf-bears-over-jaguars-in-thriller/"
+    },
+    {
+     "label": "PFT picks",
+     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-13-2026-nfl-picks"
+    },
+    {
+     "label": "SI score prediction",
+     "url": "https://www.si.com/betting/jaguars-vs-bears-score-prediction-for-nfl-week-13-can-jacksonville-pull-off-upset-01m8x1fytvtd"
+    },
+    {
+     "label": "ClutchPoints prediction",
+     "url": "https://clutchpoints.com/betting/jaguars-bears-prediction-odds-pick-nfl-week-13-2026"
+    },
+    {
+     "label": "ClutchPoints bold predictions",
+     "url": "https://clutchpoints.com/nfl/nfl-stories/jaguars-vs-bears-bold-predictions-nfl-week-13"
     }
    ]
   }
@@ -2722,7 +2908,7 @@
    "tab": "today"
   },
   {
-   "text": "The picks are in. Most take the Bears, but two of ESPN's three pickers took the Jaguars.",
+   "text": "New on the Game tab: every expert score prediction in one table. 17 of 21 have the Bears, and the average is Bears 27, Jaguars 23.",
    "tab": "next-game"
   },
   {

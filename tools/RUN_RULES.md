@@ -200,3 +200,29 @@ Words of the week. fan_pulse.words = up to eight {w, n}: the football names and 
 Carry-over. A video that stays on the page keeps its crowd key word for word. Read it again only if its comment count has grown by half. When a video moves to This week's picks, its crowd key goes with it.
 
 If comments are turned off, or will not load, the video gets no crowd key. Never write a Crowd read from the video's title or from memory.
+
+## 13. Expert picks for the next game (Chris, Dec 4, 2026). Builder v10.2.
+
+Chris, Dec 4: add expert game predictions and scores for the upcoming game, today and going forward. They go on the Game tab under the line and odds, with one line on Today.
+
+What goes in. next_game.experts = {note, rows, sources}. One row for each writer or analyst who gave a score prediction in print or on video this week:
+
+{who, outlet, winner, bears, opp, url, via}
+
+- who: the person's name. outlet: where it ran. url: the article or video itself.
+- winner: "Bears" or the opponent's name, spelled the same way as next_game.opponent.
+- bears and opp: the predicted points for each team, as numbers. A named person who picked a winner with no score may have a row with both left out, but a panel that only picked winners is one line in next_game.picks with its count, like "Five of eight pick the Jaguars to win."
+- via: only when we read the pick somewhere other than the outlet's own page. Like "as reported by Jaguars Wire". Then url is the page we read.
+
+Where to look, every week: the Sun-Times staff predictions, the Tribune and 670 The Score staff picks when they are free to read, NFL.com's weekly picks, ESPN's weekly guide (the three score picks), Pete Prisco at CBS Sports, Pro Football Talk, Sports Illustrated, The Sporting News, USA Today, and any score prediction on a channel in Chris's list. Chicago writers go first in the list, then national ones.
+
+Rules.
+- A pick goes in only if we read it ourselves, this week, at the link. Never from memory, and never from a headline alone.
+- Copy the score exactly. If a page does not say which number belongs to which team, the bigger number is the winner's.
+- Never type a tally or an average. The builder counts the picks and works out the average score from the rows.
+- Computer models, win chances and against-the-spread picks are not rows. They go in next_game.picks, which shows under the table as "Models and betting leans". A person with a score prediction is in the table only, not in both places.
+- note says when the picks were read and where the rest are: "Score predictions read Dec. 4. Panels that picked a winner with no score are in the list below."
+
+When. Start it in the first issue where three or more picks are out, usually Wednesday or Thursday. Add new picks in every issue and refresh until kickoff, and in the kickoff update. A pick that stays keeps its row word for word. The postgame issue takes the whole block down with the rest of that opponent, and the next opponent's picks go up when they are published.
+
+The email. The last issue before a game uses the count as one teaser. Like "17 of 21 score predictions have the Bears." Build once, read the count and the average off the built page, write the teaser from them, then build again. Never from your own count.
