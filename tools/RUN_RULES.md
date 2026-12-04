@@ -226,3 +226,13 @@ Rules.
 When. Start it in the first issue where three or more picks are out, usually Wednesday or Thursday. Add new picks in every issue and refresh until kickoff, and in the kickoff update. A pick that stays keeps its row word for word. The postgame issue takes the whole block down with the rest of that opponent, and the next opponent's picks go up when they are published.
 
 The email. The last issue before a game uses the count as one teaser. Like "17 of 21 score predictions have the Bears." Build once, read the count and the average off the built page, write the teaser from them, then build again. Never from your own count.
+
+## 14. Show what is new on the site (Chris, Dec 4, 2026)
+
+Chris, Dec 4: "I want to show continual evolution for now." Readers should see that the site keeps getting better.
+
+- When this file has gained a section since the last emailed issue (check the git log for tools/RUN_RULES.md), the next emailed issue carries one teaser about it. It starts "New on the <tab> tab:" or "New on the site:" and says in plain words what the reader can now do or see. Like "New on the Game tab: every expert score prediction in one table."
+- One such teaser per issue. If more than one thing is new, pick the one a fan would use first and leave the rest for the next issue.
+- If the idea came from a reader, credit them by first name in the issue's note, as the feedback rule says.
+- No teaser for fixes, wording changes or rules that only change how a run works. If nothing a reader can see is new, there is no such teaser.
+- The group text carries the same line.
