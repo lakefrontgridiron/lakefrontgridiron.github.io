@@ -104,3 +104,11 @@ Full games: content.replay = {title "Rewatch the game", note, items, sources} ho
 - A run changes nothing in logos/ and builds with the builder as it is in this repo. The old "Lake Effect" football mark is retired. Do not bring it back, and do not use it in any draft, post or picture.
 - Colors (builder v9.8, Dec 3): the page, the email and the charts use navy #0F2740 and orange #BE4C0C. These replaced the Bears' exact navy and orange. The builder sets them; a run never types a color by hand and never puts the old values back.
 - The template lock covers v9.7 and v9.8 the same way as earlier versions.
+
+## 10. 104.3 The Score is one of Chris's channels (Chris, Dec 4, 2026)
+
+- The channel: https://www.youtube.com/@thescorechicago ("104.3 The Score", Chicago sports radio; older notes call it 670 The Score). It is in content.channels and stays there.
+- Every issue and every site refresh reads its /videos page in Chris's Chrome, the same as the other channels Chris follows. It posts many videos a day and not all are about the Bears, so look past the first row.
+- Its newest Bears video goes in fresh ("Fresh from your channels"), with views and when it was posted. One or two of its best recent Bears segments can go in more videos when they are worth watching.
+- It is a trusted channel for Today's video (section 8). The other rules there still apply: the Bears are the subject of the whole video, and the length limits hold.
+- A take from one of its hosts or guests can go in Opinions under Chicago, paraphrased, with the video as the link.
