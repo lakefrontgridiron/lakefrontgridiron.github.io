@@ -245,3 +245,13 @@ Chris, Dec 4: "I want to show continual evolution for now." Readers should see t
 - The builder now says so in three places: the line under the Get the email form, one line in the footer of every email (INBOX_TIP), and the check-email and welcome pages. Kit's confirm email says it too. Do not remove or reword these.
 - The email stays from hello@lakefrontgridiron.com. chris@lakefrontgridiron.com is a spare from address in Kit; a run never picks it.
 - The group text keeps one short line on it while the list is new: "If the email is under Promotions, drag it to your inbox."
+
+## 16. Sources fold behind a tap, and About lists them all (Chris, Dec 4, 2026). Builder v10.4.
+
+Chris, Dec 4: there was too much source clutter on the content pages.
+
+- Every Sources line on the page now shows closed, as "Sources (5)". A reader taps it to see the links. The builder does it.
+- About has a new block, "Sources for this issue": every source in the issue, grouped by section, each group closed until tapped. The builder makes it from the same sources lists.
+- Nothing changes for a run. Keep writing each section's sources as [{label, url}], with a plain label that says what the page is, like "Sun-Times staff predictions". Every fact still needs its source and link. Folding the list is not a reason to list fewer.
+- Where older sections of this file say "Sources lines did not change", this section is the newer rule: the lists are the same, only how they show changed.
+- Do not move sources into the text, add footnote numbers, or take the About block out.
