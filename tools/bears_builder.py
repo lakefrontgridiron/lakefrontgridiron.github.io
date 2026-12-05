@@ -972,7 +972,8 @@ OUTLETS = {"espn.com": "ESPN", "nfl.com": "NFL.com", "chicagobears.com": "Bears.
            "ftnfantasy.com": "FTN", "vegasinsider.com": "VegasInsider", "bleachernation.com": "Bleacher Nation", "pff.com": "PFF", "theringer.com": "The Ringer",
            "usatoday.com": "USA Today", "bearswire.usatoday.com": "Bears Wire", "profootballtalk.nbcsports.com": "ProFootballTalk", "audacy.com": "The Score", "670thescore.com": "The Score",
            "facebook.com": "Facebook", "x.com": "X", "twitter.com": "X", "tiktok.com": "TikTok", "instagram.com": "Instagram", "youtube.com": "YouTube", "youtu.be": "YouTube",
-           "pro-football-reference.com": "Pro Football Reference", "predictionmarketspicks.com": "Prediction Markets Picks", "nflplayoffpass.com": "NFL Playoff Pass", "apnews.com": "AP", "dailyherald.com": "Daily Herald", "marqueesportsnetwork.com": "Marquee"}
+           "pro-football-reference.com": "Pro Football Reference", "predictionmarketspicks.com": "Prediction Markets Picks", "nflplayoffpass.com": "NFL Playoff Pass", "apnews.com": "AP", "dailyherald.com": "Daily Herald", "marqueesportsnetwork.com": "Marquee",
+           "shawlocal.com": "Shaw Local", "sportsbookreview.com": "Sportsbook Review", "blackandteal.com": "Black and Teal", "weather.gov": "National Weather Service", "abc7chicago.com": "ABC7 Chicago", "nflweather.com": "NFLWeather", "lakefrontgridiron.com": "Lakefront Gridiron", "espn.co.uk": "ESPN", "espn.go.com": "ESPN", "wgntv.com": "WGN", "nbcchicago.com": "NBC Chicago", "fox32chicago.com": "FOX 32 Chicago", "chgo.com": "CHGO", "allchgo.com": "CHGO", "247sports.com": "247Sports", "sportingnews.com": "The Sporting News", "profootballnetwork.com": "Pro Football Network", "rotowire.com": "RotoWire", "actionnetwork.com": "Action Network", "jacksonville.com": "Florida Times-Union", "sportsmockery.com": "Sports Mockery", "dabearsblog.com": "Da Bears Blog", "nextgenstats.nfl.com": "Next Gen Stats", "kalshi.com": "Kalshi", "dimers.com": "Dimers", "on3.com": "On3", "sbnation.com": "SB Nation", "thescore.com": "theScore"}
 GENERIC_LINK_WORDS = ("read", "source", "more", "see it", "watch", "link", "article", "story")
 
 
@@ -984,7 +985,10 @@ def outlet(url):
     for h in (host, ".".join(host.split(".")[-2:])):
         if h in OUTLETS:
             return OUTLETS[h]
-    core = host.split(".")[-2] if host.count(".") else host
+    parts = host.split(".")
+    core = parts[-2] if len(parts) > 1 else host
+    if len(parts) > 2 and core in ("co", "com", "org", "net", "gov", "ac"):   # espn.co.uk is ESPN, not "Co" (v10.5)
+        core = parts[-3]
     return core[:1].upper() + core[1:] if core else "Link"
 
 
