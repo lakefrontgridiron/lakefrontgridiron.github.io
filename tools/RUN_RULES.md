@@ -143,7 +143,7 @@ Where to read, in Chris's Chrome:
 - For the other team: the same places for its fans. The comments under its own fan channels' videos about the Bears game are the best source.
 - Never Reddit. Skip anything behind a login wall or in a private group, and say so in the run notes.
 
-How much. Each update reads at least 40 Bears fan comments or posts and at least 15 from the other team's fans, and counts them. If it cannot reach those numbers, it writes less and gives the real count.
+How much. Each update reads at least 100 Bears fan comments or posts in all, added up across every video and site it reads that day, and at least 15 from the other team's fans, and counts them. (Chris raised the Bears floor from 40 on Dec 5; see section 17.) If it cannot reach those numbers, it writes less and gives the real count.
 
 What to expect, from a test on Dec 4: a 72-minute CHGO episode with about 21,000 views had 47 comments, and only about one in four was about the Bears. The rest were about the hosts and the show. So pick the videos with the most comments (postgame shows, national shows about the Bears, the official channel), and read more comments than you need. On YouTube, scroll the page to load the comments, then read them in batches. Comments about a host are not Bears fan mood. Count them as "about the show" and leave them out of the Bears tally. Never repeat an insult aimed at a host or any other person, however many likes it has.
 
@@ -159,7 +159,7 @@ The words:
 - quote: the fan voice of the day. One short line a real fan posted, under 15 words, quoted exactly, with who as a description ("A Bears fan in the comments on CHGO", "A Bears fan on X") and the link to the video or post. A fan, not a reporter, a team account or a show. Funny or heartfelt beats angry. Never crude, never about a player's family, never a slur or a threat. A new quote in every issue and every refresh. It can come from the other team's fans only when it is good-natured, and then who says so.
 - No usernames or real names anywhere in it. Describe the person. Paraphrase everything but the one quote.
 - Fans are opinion, not news. Never state a fan's claim as a fact. If a theme rests on something that happened (an injury, a signing), the fact needs its own source somewhere on the page.
-- note, the method line, always in this form with the real numbers: "What the crowd is saying, pulled together from 52 Bears fan comments and 18 Jaguars fan comments under this week's videos and on X, read through Friday at 4:30 PM ET. It is the fans' view, not a poll and not ours."
+- note, the method line, always in this form with the real numbers: "We read the comments so you don't have to. What the crowd is saying, pulled together from 52 Bears fan comments and 18 Jaguars fan comments under this week's videos and on X, read through Friday at 4:30 PM ET. It is the fans' view, not a poll and not ours."
 - trend_note: "One row for each day we read the comments this game week. The bar is the share that were positive."
 - links: the video, post or comment thread itself. sources: the videos and searches read, as {label, url}.
 
@@ -255,3 +255,13 @@ Chris, Dec 4: there was too much source clutter on the content pages.
 - Nothing changes for a run. Keep writing each section's sources as [{label, url}], with a plain label that says what the page is, like "Sun-Times staff predictions". Every fact still needs its source and link. Folding the list is not a reason to list fewer.
 - Where older sections of this file say "Sources lines did not change", this section is the newer rule: the lists are the same, only how they show changed.
 - Do not move sources into the text, add footnote numbers, or take the About block out.
+
+## 17. Read more, and lead with what we heard (Chris, Dec 5, 2026)
+
+Chris, Dec 5: the point is that we watch the comments and report back what we hear. A count like 108 is not the story and does not impress anyone.
+
+- Read more. The floor for Bears fan comments and posts is now 100 for each update, added up across every video and site read that day (it was 40). Section 11 has the new number. The other team's floor stays at 15. If a run cannot reach the floor it writes less and gives the real count. On a game-day morning, stop reading at 10:45 AM ET with what you have, so the pregame issue is not late.
+- Lead with what fans said. In the headline, the dek, the teasers, the mood lines, the group text and anything written for social, say what the fans said. Do not open with how many comments were read, and leave the count out of those places unless the number itself is the news. Write "most of the fans we heard from", "the crowd", "a loud minority".
+- The method line stays, with the real numbers, so nobody reads Fan Pulse as a poll. It now opens with one sentence: "We read the comments so you don't have to." Section 11 has the full form. The trend rows, the Crowd read counts and Words of the week keep their counts. Those are the method, and they stay where they are.
+- Ask for the reader's voice. A teaser or post that points to Fan Pulse ends by asking the reader to add their own take, and says it is free where that fits.
+- This section changes how a run writes. It is not something new for a reader to see, so it gets no "New on the site" teaser under section 14.
