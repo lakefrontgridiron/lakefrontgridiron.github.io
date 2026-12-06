@@ -280,3 +280,12 @@ Chris, Dec 6: the last report was Friday, and the tables did not show a designat
 - A change to the designation during the week (a Saturday downgrade, a player ruled out on game day) changes game and gets a line in the note and in the tab's note, with its source, as before.
 - Both teams the same way, every issue, refresh and kickoff update, as section 4b of the task prompt already says: if one team's table has game status, so does the other's.
 - This is new for readers, so the next emailed issue may tease it under section 14 ("New on the Game tab: ...").
+
+## 19. X is off until Chris says it is back (Dec 6, 2026)
+
+X suspended the Lakefront account (@LakefrontGrid) on Dec 6 at 5:13 PM ET for "inauthentic behavior" after a report. Until Chris says in a chat that the account is restored:
+
+- Do not open x.com or run any X search, in any run, under any account. Do not sign in to Chris's own X account to read it.
+- Do not make a new X account. X suspends accounts made to get around a suspension.
+- Fan Pulse, Crowd read, Fan reactions and the fan play-by-play read YouTube comments and watch-along chat replays first, then TikTok, Threads, Bluesky and public Facebook and Instagram pages. Say in the run notes that X was skipped.
+- Existing X links already on the page can stay. Add no new ones.
