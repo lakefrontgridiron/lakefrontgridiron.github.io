@@ -1,10 +1,10 @@
 {
- "date": "2026-12-05",
- "date_label": "Saturday, December 5, 2026",
- "issue": 5,
+ "date": "2026-12-06",
+ "date_label": "Sunday, December 6, 2026",
+ "issue": 6,
  "week_label": "Week 13: Jaguars week",
- "headline": "Hayden Large is out too, so a practice-squad tight end gets the call.",
- "dek": "The Bears ruled Large out on Saturday and elevated Qadir Ismail from the practice squad. He will be the third tight end behind Sam Roush and Stephen Carlson. Darnell Wright and Kyler Gordon are still questionable. The Jaguars called up a lineman and a cornerback. The line is back to Bears by 3, and Sunday's forecast is still rain.",
+ "headline": "It's game day, and Darnell Wright is a game-time decision.",
+ "dek": "The Bears host the Jaguars at 1:00 PM ET on FOX. Right tackle Darnell Wright is pushing to play on a hurt calf, per Ian Rapoport of NFL Network. Inactives come out at 11:30 AM ET. The line is still Bears by 3, the forecast is still rain, and every score guess we read in the comments this morning has the Bears winning.",
  "scoreboard": {
   "label": "Final at Ford Field, Thanksgiving",
   "us": "Bears 39",
@@ -19,14 +19,14 @@
  },
  "overview": {
   "consensus": [
-   "The Bears are 9-2, the NFC's No. 2 seed and favored by about a field goal at home on Sunday. Most pickers take them. All three Chicago Tribune writers, Pete Prisco of CBS Sports and Mike Florio of ProFootballTalk picked Chicago.",
-   "Friday's final injury reports hurt both teams. The Bears will not have Colston Loveland. Right tackle Darnell Wright is questionable after he hurt his calf in Thursday's practice, and Kyler Gordon is questionable too.",
-   "Jacksonville is worse off. The Jaguars ruled out six players, including leading rusher Bhayshul Tuten, leading receiver Parker Washington and tight end Brenton Strange.",
-   "Some pickers disagree. Two of ESPN's three pickers took the Jaguars, and so did five of eight at Sports Illustrated. The forecast is rain, with gusts up to 30 mph."
+   "It is game day. The Bears are 9-2, the NFC's No. 2 seed and favored by 3 at home against the 8-3 Jaguars. Most pickers take Chicago, and the score predictions in the Game tab's table lean the same way.",
+   "The open question is right tackle Darnell Wright. He hurt his calf Thursday, is questionable, and is a game-time decision, per Ian Rapoport of NFL Network. Colston Loveland and Hayden Large are out, and Kyler Gordon is questionable.",
+   "Jacksonville is missing more. The Jaguars ruled out six players, including leading rusher Bhayshul Tuten, leading receiver Parker Washington and tight end Brenton Strange.",
+   "The doubters are still there. Two of ESPN's three pickers took the Jaguars, and so did five of eight at Sports Illustrated. The forecast is rain."
   ],
   "week": [
-   "Saturday: the Bears ruled Hayden Large out and elevated tight end Qadir Ismail from the practice squad. Large stays on injured reserve. Ismail will be the third tight end behind Sam Roush and Stephen Carlson. The Jaguars elevated offensive lineman Geron Christian Sr. and cornerback Alijah Huzzie. Earlier in the week: the Bears practiced Thursday and Friday. Kyler Gordon was limited both days, his first practices since he hurt his shoulder Nov. 8. Darnell Wright hurt his calf on Thursday and sat out Friday. Colston Loveland did not practice all week and is out. The NFL named Jeffery Simmons the NFC Defensive Player of the Month for November. The Jaguars put Walker Little and Jarrian Jones on injured reserve Friday and activated Patrick Mekari and Caleb Ransaw. In Springfield, the stadium bill passed the Senate 38-18 and the House 80-26 on Thursday. Gov. JB Pritzker said he will sign it. The bill does not pick a site. On Thursday night the Chiefs beat the Rams 17-10, which did not change the Bears' seed.",
-   "Where it leaves the Bears: 9-2, a game up in the NFC North and a game behind the 49ers for the top seed. Sunday's home game is against an 8-3 team with a top-three scoring defense and six players ruled out. Inactives come out about 90 minutes before the 1:00 PM ET kickoff."
+   "Sunday morning: Darnell Wright is a game-time decision and is pushing to play, per Ian Rapoport of NFL Network. The line is still Bears by 3. Saturday: the Bears ruled Hayden Large out and elevated tight end Qadir Ismail from the practice squad. Large stays on injured reserve. Ismail will be the third tight end behind Sam Roush and Stephen Carlson. The Jaguars elevated offensive lineman Geron Christian Sr. and cornerback Alijah Huzzie. Earlier in the week: the Bears practiced Thursday and Friday. Kyler Gordon was limited both days, his first practices since he hurt his shoulder Nov. 8. Darnell Wright hurt his calf on Thursday and sat out Friday. Colston Loveland did not practice all week and is out. The NFL named Jeffery Simmons the NFC Defensive Player of the Month for November. The Jaguars put Walker Little and Jarrian Jones on injured reserve Friday and activated Patrick Mekari and Caleb Ransaw. In Springfield, the stadium bill passed the Senate 38-18 and the House 80-26 on Thursday. Gov. JB Pritzker said he will sign it. The bill does not pick a site. On Thursday night the Chiefs beat the Rams 17-10, which did not change the Bears' seed.",
+   "Where it leaves the Bears: 9-2, a game up in the NFC North and a game behind the 49ers for the top seed. Today's home game is against an 8-3 team with a top-three scoring defense and six players ruled out. Inactives come out at 11:30 AM ET, 90 minutes before the 1:00 PM ET kickoff."
   ],
   "needs": [
    {
@@ -47,6 +47,10 @@
    }
   ],
   "sources": [
+   {
+    "label": "Heavy on Ian Rapoport's Darnell Wright report",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/chicago-bears-news-darnell-wright-jaguars-nfl-news/"
+   },
    {
     "label": "Bears PR on X: Ismail elevated",
     "url": "https://x.com/BearsPR/status/2129324546821902653"
@@ -283,6 +287,14 @@
    {
     "label": "Sharp Fish Analytics: lines at 10 books, read Dec. 5, 5:06 PM ET",
     "url": "https://sharpfishanalytics.com/nfl/2026/week-13/jaguars-at-bears"
+   },
+   {
+    "label": "Action Network line, Sunday morning, on Yahoo Sports",
+    "url": "https://sports.yahoo.com/betting/articles/jaguars-vs-bears-prediction-pick-112503342.html"
+   },
+   {
+    "label": "For The Win's Week 13 weather, on Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/nfl-week-13-weather-5-144052381.html"
    }
   ],
   "watch": [
@@ -308,17 +320,17 @@
    },
    {
     "label": "Weather",
-    "value": "Rain, a 100% chance, mainly after 7 AM. A high near 51. The wind starts east-southeast at 5 to 10 mph and turns north-northwest at 15 to 20 mph in the afternoon, with gusts as high as 30. National Weather Service, read Saturday at 5:00 PM ET."
+    "value": "Rain, a 100% chance, mainly after 7 AM. A high near 51. The wind starts east-southeast at 5 to 10 mph and turns north-northwest at 15 to 20 mph in the afternoon, with gusts as high as 30. National Weather Service, read Saturday at 5:00 PM ET. On Sunday morning For The Win's forecast had a 95% chance of rain at kickoff and wind up to 15 mph."
    }
   ],
   "line": [
    {
     "label": "Spread",
-    "value": "Bears by 3 at all 10 books Sharp Fish Analytics tracks, read Saturday, Dec. 5 at 5:06 PM ET. It was 2.5 at bet365 on Friday."
+    "value": "Bears by 3. It was still 3 on Sunday morning, per Action Network at 6:25 AM ET. All 10 books Sharp Fish Analytics tracks had 3 on Saturday. It was 2.5 at bet365 on Friday."
    },
    {
     "label": "Moneyline",
-    "value": "Bears -167, Jaguars +140 (DraftKings, read on Sharp Fish Analytics Dec. 5)"
+    "value": "Bears -162, Jaguars +136 on Sunday morning (Action Network). DraftKings had Bears -167, Jaguars +140 on Saturday, read on Sharp Fish Analytics."
    },
    {
     "label": "Over/under",
@@ -609,7 +621,7 @@
    ]
   },
   "opp_injuries": {
-   "note": "Friday, Dec. 4, the Jaguars' final report of the week, from Jaguars.com. Six players are out and three are questionable. On Saturday the Jaguars elevated offensive lineman Geron Christian Sr. and cornerback Alijah Huzzie from the practice squad.",
+   "note": "Friday, Dec. 4, the Jaguars' final report of the week, from Jaguars.com. Six players are out and three are questionable. On Saturday the Jaguars elevated offensive lineman Geron Christian Sr. and cornerback Alijah Huzzie from the practice squad. Inactives are not out yet. They come out at 11:30 AM ET on Sunday.",
    "rows": [
     {
      "player": "Bhayshul Tuten",
@@ -835,7 +847,7 @@
    ]
   },
   "experts": {
-   "note": "Score predictions read Dec. 4 and Dec. 5. Panels that picked a winner with no score are in the list below.",
+   "note": "Score predictions read Dec. 4, Dec. 5 and Dec. 6. Panels that picked a winner with no score are in the list below.",
    "rows": [
     {
      "who": "Brad Biggs",
@@ -924,6 +936,96 @@
      "bears": 20,
      "opp": 17,
      "url": "https://ontapsportsnet.com/nfl/chicago-bears/chicago-bears-week-13-preview-vs-jacksonville-jaguars/"
+    },
+    {
+     "who": "Adam Jahns",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 20,
+     "opp": 13,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Mark Carman",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 21,
+     "opp": 18,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Patrick Norton",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 17,
+     "opp": 15,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Greg Braggs Jr.",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 14,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Joey Christopoulos",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 20,
+     "opp": 17,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Stephen Nicholas",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 21,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Corey Wootton",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 28,
+     "opp": 24,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Lance Briggs",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 28,
+     "opp": 24,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Jerry Azumah",
+     "outlet": "CHGO",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 24,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Gary Baugher Jr.",
+     "outlet": "Windy City Gridiron",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 20,
+     "url": "https://sports.yahoo.com/nfl/articles/wcg-picks-predicts-chicago-bears-003000914.html",
+     "via": "as carried by Yahoo Sports"
     },
     {
      "who": "Pete Prisco",
@@ -1074,6 +1176,14 @@
     {
      "label": "On Tap Sports Net preview and predictions",
      "url": "https://ontapsportsnet.com/nfl/chicago-bears/chicago-bears-week-13-preview-vs-jacksonville-jaguars/"
+    },
+    {
+     "label": "CHGO staff predictions, on Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-jaguars-predictions-weathering-110000614.html"
+    },
+    {
+     "label": "Windy City Gridiron staff predictions, on Yahoo Sports",
+     "url": "https://sports.yahoo.com/nfl/articles/wcg-picks-predicts-chicago-bears-003000914.html"
     }
    ]
   }
@@ -1174,7 +1284,7 @@
  ],
  "numbers_note": "Sources: Bears.com recap; Sportradar box score.",
  "injuries": {
-  "note": "Saturday, Dec. 5: Hayden Large was downgraded to out. The rest is Friday's final report with game status for Sunday. Two Bears are out and two are questionable. Wednesday's report was an estimate because the Bears did not practice.",
+  "note": "Sunday, Dec. 6: inactives are not out yet. They come out at 11:30 AM ET, 90 minutes before kickoff. Darnell Wright is a game-time decision, per Ian Rapoport of NFL Network. Saturday, Dec. 5: Hayden Large was downgraded to out. The rest is Friday's final report with game status for Sunday. Two Bears are out and two are questionable. Wednesday's report was an estimate because the Bears did not practice.",
   "rows": [
    {
     "player": "Colston Loveland",
@@ -1189,7 +1299,7 @@
     "player": "Darnell Wright",
     "pos": "RT",
     "injury": "Calf",
-    "status": "Questionable. Hurt in Thursday's practice and sat out Friday. Has started every game.",
+    "status": "Questionable. A game-time decision and pushing to play, per Ian Rapoport on Sunday morning. Hurt in Thursday's practice and sat out Friday. Has started every game.",
     "wed": "-",
     "thu": "Limited",
     "fri": "DNP"
@@ -1250,6 +1360,10 @@
    }
   ],
   "sources": [
+   {
+    "label": "Heavy on Ian Rapoport's Darnell Wright report",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/chicago-bears-news-darnell-wright-jaguars-nfl-news/"
+   },
    {
     "label": "Courtney Cronin of ESPN on X: Large downgraded to out",
     "url": "https://x.com/CourtneyRCronin/status/2129320458072006673"
@@ -1846,8 +1960,13 @@
    "link_text": "Read"
   }
  ],
- "question": "Rain is coming Sunday. Which Bear has the biggest game in the mud, and what is your final score? Reply to this email.",
+ "question": "It's game day. Who scores the first Bears touchdown, and who gets the game ball? Reply to this email.",
  "archive": [
+  [
+   "2026-12-06",
+   "Sun Dec 6: It's game day, and Darnell Wright is a game-time decision.",
+   "Week 13 vs Jaguars"
+  ],
   [
    "2026-12-05",
    "Sat Dec 5: Hayden Large is out too, so a practice-squad tight end gets the call.",
@@ -1885,10 +2004,15 @@
   ]
  ],
  "hq_url": "https://lakefrontgridiron.com",
- "countdown": "Jaguars in 1 day",
- "countdown_days": "1 day",
- "countdown_label": "to Jaguars at Soldier Field",
+ "countdown": "Jaguars today, 1:00 PM ET",
+ "countdown_days": "Today",
+ "countdown_label": "vs. Jaguars at Soldier Field, 1:00 PM ET",
  "quick_hits": [
+  {
+   "who": "Ian Rapoport, NFL Network",
+   "text": "Sunday morning: Darnell Wright is a game-time decision. Rapoport says the right tackle is pushing to play on his hurt calf. We read it on Heavy.",
+   "url": "https://heavy.com/sports/nfl/chicago-bears/chicago-bears-news-darnell-wright-jaguars-nfl-news/"
+  },
   {
    "who": "Bears PR",
    "text": "Saturday: the Bears elevated tight end Qadir Ismail from the practice squad for Sunday's game. He goes back to the practice squad after it.",
@@ -2999,31 +3123,31 @@
  ],
  "teasers": [
   {
-   "text": "The final injury reports: Colston Loveland is out, Darnell Wright and Kyler Gordon are questionable, and the Jaguars ruled out six players.",
+   "text": "Darnell Wright is a game-time decision and is pushing to play, per Ian Rapoport. Inactives for both teams come out at 11:30 AM ET.",
    "tab": "injuries"
   },
   {
-   "text": "The stadium bill passed the Illinois House 80-26 on Thursday night, and the governor says he will sign it.",
+   "text": "New on the site: Today now opens with a game-day guide. It has the pregame and postgame shows and when each one starts.",
    "tab": "today"
   },
   {
-   "text": "New on the Game tab: every expert score prediction in one table. 20 of 24 have the Bears, and the average is Bears 26, Jaguars 23.",
+   "text": "30 of 34 score predictions have the Bears, and the average is Bears 26, Jaguars 22. Nine new ones came from CHGO this morning.",
    "tab": "next-game"
   },
   {
-   "text": "Fan Pulse: the crowd is loud and confident, with real nerves about the rain and the injury list. Agree or argue, and send your take. It's free.",
+   "text": "Fan Pulse: the crowd is fired up and sure of a win. The rain and fumbles are the worry. Agree or argue, and send your take. It's free.",
    "tab": "pulse"
   },
   {
-   "text": "Last call for The Huddle before kickoff. Three score guesses are in so far, and none has the Jaguars winning.",
-   "tab": "huddle"
+   "text": "The rooting guide: four other games move the Bears' seed and division lead today. Pull for the Giants, Falcons, Saints and Panthers.",
+   "tab": "today"
   },
   {
-   "text": "Sunday's forecast is a 100% chance of rain with gusts up to 30 mph. Pack the poncho.",
-   "tab": "next-game"
+   "text": "Text or email Chris your live reactions during the game. The best ones go up in The Huddle after it.",
+   "tab": "huddle"
   }
  ],
- "updated_label": "Sat Dec 5, 5:14 PM ET",
+ "updated_label": "Sun Dec 6, 10:05 AM ET",
  "kickoff_iso": "2026-12-06T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -3728,24 +3852,24 @@
    }
   ]
  },
- "daily_video": {
-  "title": "Silvy's Tub Talks: Courtney Cronin On Why Ben Johnson is So Different for Chicago Bears",
-  "channel": "ESPN Chicago, YouTube",
-  "url": "https://www.youtube.com/watch?v=o8nWp5h0Jd4",
-  "note": "38 minutes. About 20,000 views, read Saturday at 5:00 PM ET. Posted Friday night.",
-  "why": "It is the most watched new football video about the Bears since Friday's issue. ESPN's Bears reporter Courtney Cronin talks through what sets Ben Johnson apart, how Caleb Williams has grown and how far this team can go. The interview takes place in a hot tub, and the comments had fun with that.",
-  "picked": "2026-12-05",
-  "crowd": {
-   "n": 38,
-   "line": "Little Bears talk here. The comments were mostly about the show.",
-   "show_line": "16 praised the interview and the reporter's work. 4 did not like the hot tub setup.",
-   "bears_pos": 1,
-   "bears_neg": 0,
-   "show_pos": 16,
-   "show_neg": 4
-  }
- },
  "week_picks": [
+  {
+   "title": "Silvy's Tub Talks: Courtney Cronin On Why Ben Johnson is So Different for Chicago Bears",
+   "channel": "ESPN Chicago, YouTube",
+   "url": "https://www.youtube.com/watch?v=o8nWp5h0Jd4",
+   "note": "Saturday's pick. 38 minutes. About 20,000 views, read Saturday at 5:00 PM ET. Posted Friday night.",
+   "why": "It is the most watched new football video about the Bears since Friday's issue. ESPN's Bears reporter Courtney Cronin talks through what sets Ben Johnson apart, how Caleb Williams has grown and how far this team can go. The interview takes place in a hot tub, and the comments had fun with that.",
+   "picked": "2026-12-05",
+   "crowd": {
+    "n": 38,
+    "line": "Little Bears talk here. The comments were mostly about the show.",
+    "show_line": "16 praised the interview and the reporter's work. 4 did not like the hot tub setup.",
+    "bears_pos": 1,
+    "bears_neg": 0,
+    "show_pos": 16,
+    "show_neg": 4
+   }
+  },
   {
    "title": "Bears stadium bill is passed: Illinois passes stadium authority bill to help keep the team in Illinois",
    "channel": "Just Another Year Chicago, YouTube",
@@ -3802,17 +3926,31 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 216 Bears fan comments and 105 Jaguars fan comments under this week's videos, plus 83 Bears fan posts and 16 Jaguars fan posts on X, TikTok, Facebook and Instagram, read through Saturday at 5:10 PM ET. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 400 Bears fan comments and 118 Jaguars fan comments under this week's videos, plus 83 Bears fan posts and 16 Jaguars fan posts on X, TikTok, Facebook and Instagram, read through Sunday at 10:00 AM ET. Sunday's read was YouTube comments only. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "we got no hate towards you, yall are just in our way",
-   "who": "A Bears fan, in the comments under a Locked On Jaguars video",
-   "url": "https://www.youtube.com/watch?v=Opcv-I4oLpE",
+   "text": "Playoff season in December. We are so lucky! Da Bears!",
+   "who": "A Bears fan, in the comments on Just Another Year Chicago",
+   "url": "https://www.youtube.com/watch?v=lKmTzTo5Fzg",
    "link_text": "See it on YouTube"
   },
   "bears": {
    "title": "What Bears fans are saying",
-   "mood": "Loud and confident, with real nerves about the rain, Darnell Wright's calf and a thin tight end room.",
+   "mood": "Fired up and counting on a win, with the rain and holding on to the ball as the worries on game morning.",
    "themes": [
+    {
+     "title": "Calling a Bears win",
+     "text": "Every score guess in the comments we read Sunday morning had the Bears winning, most of them by one or two scores. The worries have not changed: the rain, fumbles and whether Kyler Gordon plays.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=T7D6rMvh7qY",
+       "text": "Bears Now's Week 13 preview"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=0caM2gR61e8",
+       "text": "Bears Now's early preview"
+      }
+     ]
+    },
     {
      "title": "Worried about the rain",
      "text": "The forecast kept coming up on Saturday. Some fans say the Bears learned from a rain game against the Vikings and have the edge. Others think wind and a wet ball help Jacksonville's defense, and they want the Bears to hold on to the football.",
@@ -3856,20 +3994,6 @@
       {
        "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-makes-stance-clear-073255384.html",
        "text": "what started the talk, via Yahoo Sports"
-      }
-     ]
-    },
-    {
-     "title": "Tired of the Caleb doubt",
-     "text": "Under two First Things First episodes, Bears fans said the national panel keeps finding reasons to doubt Caleb Williams while the Bears keep winning. Several said Ben Johnson called the best offense ever a goal, not a promise.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=icOAmRZSdxA",
-       "text": "First Things First, Wednesday"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=tIaf6s8egtE",
-       "text": "First Things First, Thursday"
       }
      ]
     }
@@ -3949,24 +4073,36 @@
     "pos": 81,
     "neg": 2,
     "mixed": 25
+   },
+   {
+    "day": "Sun, Dec 6",
+    "line": "Fired up on game morning: every score guess we read had the Bears winning, and the rain and ball security were the worries. About two thirds of these comments were posted earlier in the week, under videos we had not read before.",
+    "n": 184,
+    "pos": 124,
+    "neg": 5,
+    "mixed": 55
    }
   ],
   "words": [
+   {
+    "w": "Caleb Williams",
+    "n": 83
+   },
    {
     "w": "Jaguars",
     "n": 70
    },
    {
-    "w": "Caleb Williams",
-    "n": 69
-   },
-   {
     "w": "injuries",
-    "n": 36
+    "n": 54
    },
    {
     "w": "Ben Johnson",
     "n": 31
+   },
+   {
+    "w": "rain",
+    "n": 30
    },
    {
     "w": "Super Bowl",
@@ -3979,13 +4115,9 @@
    {
     "w": "defense",
     "n": 19
-   },
-   {
-    "w": "rain",
-    "n": 17
    }
   ],
-  "words_note": "Counted across the 848 comments read this game week.",
+  "words_note": "Counted across the 1,157 comments read this game week.",
   "sources": [
    {
     "label": "ESPN Chicago: Courtney Cronin on Ben Johnson (YouTube, Dec 4)",
@@ -4178,20 +4310,122 @@
    {
     "label": "Chicago Bears on Facebook: Welcome to our jungle (Dec 3)",
     "url": "https://www.facebook.com/ChicagoBears/posts/pfbid02Rc4D54cYKJ6S3ZLfrKnDbSWh2ADutCMGNLZSfgbYmbuk7EXLJje9FSP1mPzhSAyal"
+   },
+   {
+    "label": "Bears Now: Week 13 preview (comments)",
+    "url": "https://www.youtube.com/watch?v=T7D6rMvh7qY"
+   },
+   {
+    "label": "Just Another Year Chicago: Saturday Bears news (comments)",
+    "url": "https://www.youtube.com/watch?v=lKmTzTo5Fzg"
+   },
+   {
+    "label": "Chicago Bears: Bears Weekly with Grady Jarrett (comments)",
+    "url": "https://www.youtube.com/watch?v=xXKiZERtvF4"
+   },
+   {
+    "label": "Bears Now: early preview and score prediction (comments)",
+    "url": "https://www.youtube.com/watch?v=0caM2gR61e8"
+   },
+   {
+    "label": "Bears Now: Week 13 injury break (comments)",
+    "url": "https://www.youtube.com/watch?v=1jQtdwWQres"
+   },
+   {
+    "label": "Action Sports Jax: Jaguars-Bears full preview (comments)",
+    "url": "https://www.youtube.com/watch?v=ZE4yTJlYJQY"
+   },
+   {
+    "label": "Locked On Jaguars: final prediction (comments)",
+    "url": "https://www.youtube.com/watch?v=Gd8QnrXqZVA"
+   }
+  ]
+ },
+ "gameday": {
+  "title": "Game day: Jaguars at Bears, Sunday, 1:00 PM ET",
+  "updated": "Sun Dec 6, 10:05 AM ET",
+  "lines": [
+   "Kickoff: 1:00 PM ET (noon in Chicago) at Soldier Field.",
+   "TV: FOX, with Joe Davis, Greg Olsen and Pam Oliver.",
+   "The line: Bears by 3, with an over/under of 43.5 points (Action Network, Sunday at 6:25 AM ET).",
+   "Weather: rain. For The Win's Sunday morning forecast has a 95% chance of rain at kickoff and wind up to 15 mph. The National Weather Service said Saturday that gusts could reach 30 mph in the afternoon.",
+   "Inactives: not out yet. Both teams name them at 11:30 AM ET, 90 minutes before kickoff.",
+   "Darnell Wright (calf, questionable) is a game-time decision and is pushing to play, per Ian Rapoport of NFL Network. Colston Loveland and Hayden Large are out."
+  ],
+  "tv": [
+   "Bears Gameday Live: FOX 32 Chicago, 9:30 AM Chicago time (10:30 AM ET).",
+   "ESPN Chicago radio (1000 AM): the pregame show starts at 9:00 AM Chicago time (10:00 AM ET) with Marc Silverman, Dionne Miller and Tom Waddle. Jeff Joniak, Tom Thayer and Jason McKie call the game. A two-hour postgame show follows.",
+   "Bears Postgame Live: Marquee Sports Network, right after the game. It is also on ChicagoBears.com and the Bears app."
+  ],
+  "shows": [
+   {
+    "when": "Before the game",
+    "title": "Chicago Bears Pregame Shows | ESPN Chicago LIVE!",
+    "channel": "ESPN Chicago",
+    "url": "https://www.youtube.com/watch?v=2mirLMp9Nb0",
+    "note": "Live since 8:00 AM ET."
+   },
+   {
+    "when": "Before the game",
+    "title": "BEARS PREGAME: Chicago Bears, Jacksonville Jaguars FACE OFF At Rainy Soldier Field",
+    "channel": "CHGO Bears",
+    "url": "https://www.youtube.com/watch?v=tsXSakro2yI",
+    "note": "Starts at 12:00 PM ET."
+   },
+   {
+    "when": "After the game",
+    "title": "BEARS POSTGAME: Ben Johnson, Chicago Bears Take on Liam Coen & The Jacksonville Jaguars",
+    "channel": "CHGO Bears",
+    "url": "https://www.youtube.com/watch?v=QPVyOt24uNk",
+    "note": "Starts at 4:00 PM ET."
+   },
+   {
+    "when": "After the game",
+    "title": "AFTERSHOW: Jeffery Simmons SQUARES OFF with Jacksonville Jaguars",
+    "channel": "Brick by Brick on CHGO",
+    "url": "https://www.youtube.com/watch?v=3peh_QtZnHs",
+    "note": "Starts at 6:00 PM ET."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Bears.com: how to watch",
+    "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-jacksonville-jaguars-football-2026-week-13-listen-stream-tv-radio-football-online-nfl"
+   },
+   {
+    "label": "Action Network line, on Yahoo Sports",
+    "url": "https://sports.yahoo.com/betting/articles/jaguars-vs-bears-prediction-pick-112503342.html"
+   },
+   {
+    "label": "For The Win's Week 13 weather, on Yahoo Sports",
+    "url": "https://sports.yahoo.com/nfl/articles/nfl-week-13-weather-5-144052381.html"
+   },
+   {
+    "label": "Heavy on Ian Rapoport's Darnell Wright report",
+    "url": "https://heavy.com/sports/nfl/chicago-bears/chicago-bears-news-darnell-wright-jaguars-nfl-news/"
+   },
+   {
+    "label": "CHGO live streams on YouTube",
+    "url": "https://www.youtube.com/@CHGOSports/streams"
+   },
+   {
+    "label": "ESPN Chicago live streams on YouTube",
+    "url": "https://www.youtube.com/@ESPN1000Chicago/streams"
    }
   ]
  },
  "_new": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "on": true,
   "since": "Fri, Dec 4",
   "keys": [
-   "daily_video|dae0e64d88",
    "fan_pulse.bears.themes|5cb7a05985",
    "fan_pulse.bears.themes|6e1b075340",
+   "fan_pulse.bears.themes|91f6651685",
    "fan_pulse.bears.themes|a33156e6c1",
-   "fan_pulse.quote|dca4f628ee",
+   "fan_pulse.quote|62c9999f2a",
    "fan_pulse.trend|5d8c5253a2",
+   "fan_pulse.trend|8d101c9d95",
    "fans.posts.items|1c9af4b67c",
    "fans.posts.items|c4c109acb8",
    "fans.posts.items|fe3832703f",
@@ -4202,27 +4436,44 @@
    "fresh.items|dfba6abb64",
    "fresh.items|e30b826449",
    "fresh.items|ed9d1630cb",
+   "injuries.rows|768c8583f6",
    "injuries.rows|bf2a987711",
    "ir.rows|63199dcfc1",
+   "next_game.experts.rows|03307d711b",
+   "next_game.experts.rows|04138fc30c",
+   "next_game.experts.rows|1ec63a66c2",
+   "next_game.experts.rows|2f875be0f6",
+   "next_game.experts.rows|42146e14f0",
+   "next_game.experts.rows|64dc652e94",
    "next_game.experts.rows|9971878208",
+   "next_game.experts.rows|a8ac7e9cf5",
    "next_game.experts.rows|b6a23c18a2",
+   "next_game.experts.rows|d1218edb88",
+   "next_game.experts.rows|ea6c49225d",
    "next_game.experts.rows|f5adf4c83d",
-   "next_game.line|0068d84017",
+   "next_game.experts.rows|fe53b8c48a",
    "next_game.line|1fb6a7d031",
-   "next_game.line|51dbafa37b",
+   "next_game.line|2087ca197c",
+   "next_game.line|266692cd39",
    "next_game.line|f013408bfc",
    "next_game.snapshot|43e4182981",
-   "next_game.watch|adc4e2c856",
-   "overview.week|0b4a17428c",
+   "next_game.watch|5b40f01a63",
+   "overview.consensus|645de77b83",
+   "overview.consensus|8bc6afc5d7",
+   "overview.consensus|cf9eb6c604",
+   "overview.consensus|d552d1297d",
+   "overview.week|a8ac3e09d6",
    "quick_hits|34d3a5a6a5",
    "quick_hits|55e931a0b9",
    "quick_hits|954f168826",
    "quick_hits|a5920f374f",
    "quick_hits|c73ae908c4",
+   "quick_hits|ef380dc3b9",
    "roster.items|7578d78304",
    "roster.items|7d8c48960c",
    "roster.items|fe319d3e3d",
-   "week_picks|b46d2e443d"
+   "week_picks|b46d2e443d",
+   "week_picks|ff7a1c790e"
   ]
  }
 }
