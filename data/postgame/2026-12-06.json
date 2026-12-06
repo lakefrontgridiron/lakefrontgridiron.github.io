@@ -1,0 +1,53 @@
+{
+ "game": "Bears 27, Jaguars 9 (Sun Dec 6, 2026)",
+ "approved": {"take": false, "fan_pbp": true, "gus": false},
+ "take": {
+  "id": "2026-12-06",
+  "label": "Instant take from Chris. One fan's view, not the site's.",
+  "title": "Bears 27, Jaguars 9",
+  "paras": [
+   "With a minute left in the half we were down 9-0. Six punts, 52 yards. I'd have taken 10-9 and run to the locker room. Then Caleb scrambled and found Rome for 49, Jacksonville fumbled the kickoff, and Santos hit from 47. Early in the third, Clark Phillips picked off Lawrence and Zavion Thomas scored on the next play. Seventeen points in under two minutes.",
+   "The defense is the story. On Thanksgiving, Detroit put up 549 yards on it. Today it held one of the AFC's best to nine points and took the ball away four times.",
+   "A month ago I was off Jaylon Johnson. Two picks and a sack later, I was wrong. Glad to be.",
+   "What worries me is the offensive line. Our leading rusher had 55 yards. The middle of that line needs a look.",
+   "And the replay. Jacksonville challenged whether Caleb's toe was in bounds on a throw, lost, and burned a timeout. Nobody needed that.",
+   "Seven straight for the first time since 2006. 10-2. On to Miami."
+  ],
+  "today": true,
+  "sources": [
+   {"label": "AP: Williams throws 3 TDs as Bears beat Jaguars 27-9", "url": "https://sports.yahoo.com/nfl/articles/caleb-williams-passes-3-tds-213326113.html"},
+   {"label": "WGN: Middle-8 flurry and Jaylon Johnson propel Bears", "url": "https://wgntv.com/sports/middle-8-offensive-flurry-and-jaylon-johnson-propel-chicago-bears-to-victory-over-the-jacksonville-jaguars/"},
+   {"label": "Sports Capitol DC: Bears' defense forces 4 turnovers", "url": "https://www.sportscapitoldc.com/2026/12/06/bears-defense-forces-4-turnovers-in-win-over-jaguars/"},
+   {"label": "Shaw Local: Jaylon Johnson, Bears rally past Jaguars", "url": "https://www.shawlocal.com/bears/2026/12/06/jaylon-johnson-bears-rally-past-jaguars-heres-what-you-need-to-know/"},
+   {"label": "The Bay Area Brief: box score from ESPN", "url": "https://thebayareabrief.com/articles/bears-27-9-jaguars-williams-odunze-week-13-dec-6-2026"},
+   {"label": "A to Z Sports: Lions had 549 yards on Thanksgiving", "url": "https://atozsports.com/?p=517950"},
+   {"label": "CBS Sports: first seven-game streak since 2006", "url": "https://www.cbssports.com/nfl/news/bears-vs-jaguars-live-updates-score-highlights/live/"}
+  ]
+ },
+ "fan_pbp": {
+  "title": "Fan play-by-play: Bears 27, Jaguars 9",
+  "note": "The game the way fans lived it. What fans posted in the minutes after each big play, from about 140 posts on X and about 140 comments under the NFL's highlights and play clips. People are described, never named. It is the fans' view, not a poll and not ours.",
+  "today": true,
+  "moments": [
+   {"clock": "1st and 2nd quarters", "play": "Trevor Lawrence runs one in from 9 yards and Cam Little adds a field goal. Jaguars 9, Bears 0. The Bears' first six drives all end in punts, 52 yards in all.", "fans": "Bears fans were grumbling about the offense and the rain early. One called it the Minnesota game all over again, a nod to the 9-3 loss in September. Others went after the kick return team for running sideways.", "opp": "Jaguars fans loved Lawrence doing it himself.", "mood": "Frustrated"},
+   {"clock": "2nd quarter, 0:34 to 0:02", "play": "Caleb Williams scrambles and finds Rome Odunze for 49 yards. Jacksonville fumbles the kickoff. Cairo Santos hits from 47. Bears 10, Jaguars 9 at the half.", "fans": "The mood flipped in two minutes. The griping turned into posts that the Bears were back, and plenty said they never doubted Caleb. A few pointed out he had been missing throws all half.", "mood": "Thrilled", "top": true},
+   {"clock": "3rd quarter, 13:43", "play": "Clark Phillips III picks off Lawrence. On the next play, Williams hits Zavion Thomas for 32 yards, his first NFL touchdown. Bears 17, Jaguars 9.", "fans": "“17 unanswered points. What a whirlwind.” Many noticed the camera stayed on Odunze while Thomas ran free. The top joke under the highlights: the camera got faked out worse than the defense.", "mood": "Rolling", "top": true},
+   {"clock": "3rd and 4th quarters", "play": "Jaylon Johnson picks off Lawrence on third-and-10. In the fourth he sacks Lawrence, and two plays later picks him off again. Lawrence's third interception.", "fans": "The apologies poured in. Fan after fan admitted they had given up on Johnson during his rough first half of the season. Some called it his redemption game. The one gripe: more Bears penalties, including a delay of game.", "mood": "Sheepish and happy", "top": true},
+   {"clock": "4th quarter, 2:16 to final", "play": "Williams finds Odunze again, this time for 44 yards. Final: Bears 27, Jaguars 9. Seven straight wins.", "fans": "The top comment under the NFL's highlights said the defense won it in bad weather. Others said people keep moving the goalposts on this team.", "opp": "Jaguars fans split. Some said the rain made it a coin flip. Others turned on Lawrence, and one joked his best passes went to the Bears.", "mood": "Proud"}
+  ],
+  "sources": [
+   {"label": "NFL: Jaguars vs Bears game highlights (comments)", "url": "https://www.youtube.com/watch?v=JeCHKnM9n0k"},
+   {"label": "NFL: Trevor Lawrence keeps it himself for the TD (comments)", "url": "https://www.youtube.com/watch?v=2I0bsGUuODI"},
+   {"label": "Posts on X, read in the minutes after each big play, Dec 6"},
+   {"label": "WGN: game recap", "url": "https://wgntv.com/sports/middle-8-offensive-flurry-and-jaylon-johnson-propel-chicago-bears-to-victory-over-the-jacksonville-jaguars/"},
+   {"label": "Yahoo Sports live blog", "url": "https://sports.yahoo.com/nfl/live/jaguars-bears-score-live-updates-inactives-highlights-stats-where-to-watch-152510530.html"},
+   {"label": "Shaw Local: Jaylon Johnson, Bears rally past Jaguars", "url": "https://www.shawlocal.com/bears/2026/12/06/jaylon-johnson-bears-rally-past-jaguars-heres-what-you-need-to-know/"}
+  ]
+ },
+ "gus": {
+  "title": "The Last Honk: Gus on Bears 27, Jaguars 9",
+  "note": "Gus the goose was born in the South Lot. After every Bears game he tells you how he feels, and how he feels is what the fans felt.",
+  "label": "Gus is an AI character with an AI voice. What he says comes from the fans and the box score.",
+  "today": true
+ }
+}
