@@ -621,43 +621,47 @@
    ]
   },
   "opp_injuries": {
-   "note": "Friday, Dec. 4, the Jaguars' final report of the week, from Jaguars.com. Six players are out and three are questionable. On Saturday the Jaguars elevated offensive lineman Geron Christian Sr. and cornerback Alijah Huzzie from the practice squad. Inactives are not out yet. They come out at 11:30 AM ET on Sunday.",
+   "note": "Sunday, Dec. 6: inactives are out, from the Jaguars' own list. Seven Jaguars are inactive: Parker Washington, Bhayshul Tuten, Brenton Strange, Wyatt Milum, Kaevon Merriweather, Jalen Huskey and Albert Regis. Merriweather was questionable. Caleb Ransaw and Patrick Mekari, also questionable, are not on the list. Friday, Dec. 4, the Jaguars' final report of the week, from Jaguars.com. Six players are out and three are questionable. On Saturday the Jaguars elevated offensive lineman Geron Christian Sr. and cornerback Alijah Huzzie from the practice squad.",
    "rows": [
     {
      "player": "Bhayshul Tuten",
      "pos": "RB",
      "injury": "Ankle, foot",
-     "status": "Out. Did not practice all week and misses a second straight game.",
+     "status": "Did not practice all week and misses a second straight game.",
      "wed": "DNP",
      "thu": "DNP",
-     "fri": "DNP"
+     "fri": "DNP",
+     "game": "Inactive"
     },
     {
      "player": "Parker Washington",
      "pos": "WR",
      "injury": "Shoulder",
-     "status": "Out. Did not practice all week and misses a second straight game.",
+     "status": "Did not practice all week and misses a second straight game.",
      "wed": "DNP",
      "thu": "DNP",
-     "fri": "DNP"
+     "fri": "DNP",
+     "game": "Inactive"
     },
     {
      "player": "Brenton Strange",
      "pos": "TE",
      "injury": "Concussion",
-     "status": "Out. Did not practice all week.",
+     "status": "Did not practice all week.",
      "wed": "DNP",
      "thu": "DNP",
-     "fri": "DNP"
+     "fri": "DNP",
+     "game": "Inactive"
     },
     {
      "player": "Wyatt Milum",
      "pos": "OL",
      "injury": "Concussion",
-     "status": "Out. Did not practice all week.",
+     "status": "Did not practice all week.",
      "wed": "DNP",
      "thu": "DNP",
-     "fri": "DNP"
+     "fri": "DNP",
+     "game": "Inactive"
     },
     {
      "player": "Walker Little",
@@ -681,10 +685,11 @@
      "player": "Kaevon Merriweather",
      "pos": "S",
      "injury": "Foot",
-     "status": "Questionable. Left the Titans game.",
+     "status": "Was questionable. Left the Titans game.",
      "wed": "Limited",
      "thu": "Limited",
-     "fri": "Limited"
+     "fri": "Limited",
+     "game": "Inactive"
     },
     {
      "player": "Caleb Ransaw",
@@ -733,6 +738,10 @@
     }
    ],
    "sources": [
+    {
+     "label": "Jaguars on X: inactives",
+     "url": "https://x.com/Jaguars/status/2129615949523304658"
+    },
     {
      "label": "Jaguars on X: Saturday elevations",
      "url": "https://x.com/Jaguars/status/2129322114121441746"
@@ -1284,22 +1293,23 @@
  ],
  "numbers_note": "Sources: Bears.com recap; Sportradar box score.",
  "injuries": {
-  "note": "Sunday, Dec. 6: inactives are not out yet. They come out at 11:30 AM ET, 90 minutes before kickoff. Darnell Wright is a game-time decision, per Ian Rapoport of NFL Network. Saturday, Dec. 5: Hayden Large was downgraded to out. The rest is Friday's final report with game status for Sunday. Two Bears are out and two are questionable. Wednesday's report was an estimate because the Bears did not practice.",
+  "note": "Sunday, Dec. 6: inactives are out. Darnell Wright is active. Kyler Gordon and Colston Loveland are inactive, along with Case Keenum (the emergency third quarterback), Keyshaun Elliott, Jordan McFadden and Jayden Loving, per the Sun-Times. Saturday, Dec. 5: Hayden Large was downgraded to out. The rest is Friday's final report with game status for Sunday. Wednesday's report was an estimate because the Bears did not practice.",
   "rows": [
    {
     "player": "Colston Loveland",
     "pos": "TE",
     "injury": "Knee (MCL sprain)",
-    "status": "Out. Week to week. Ben Johnson expects him back this season.",
+    "status": "Week to week. Ben Johnson expects him back this season.",
     "wed": "DNP (est.)",
     "thu": "DNP",
-    "fri": "DNP"
+    "fri": "DNP",
+    "game": "Inactive"
    },
    {
     "player": "Darnell Wright",
     "pos": "RT",
     "injury": "Calf",
-    "status": "Questionable. A game-time decision and pushing to play, per Ian Rapoport on Sunday morning. Hurt in Thursday's practice and sat out Friday. Has started every game.",
+    "status": "Questionable. Active on Sunday, per the Sun-Times. Hurt in Thursday's practice and sat out Friday. Has started every game.",
     "wed": "-",
     "thu": "Limited",
     "fri": "DNP"
@@ -1308,10 +1318,11 @@
     "player": "Kyler Gordon",
     "pos": "CB",
     "injury": "Shoulder",
-    "status": "Questionable. Limited again Friday. Has missed the last two games.",
+    "status": "Was questionable. Limited again Friday. Misses a third straight game.",
     "wed": "DNP (est.)",
     "thu": "Limited",
-    "fri": "Limited"
+    "fri": "Limited",
+    "game": "Inactive"
    },
    {
     "player": "Hayden Large",
@@ -1360,6 +1371,14 @@
    }
   ],
   "sources": [
+   {
+    "label": "Sun-Times: Wright active, Gordon inactive",
+    "url": "https://chicago.suntimes.com/bears/2026/12/06/bears-jaguars-inacvtives-darnell-wright-kyler-gordon-shoulder-calf-nfl"
+   },
+   {
+    "label": "NBC Sports: Bears inactives",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/kyler-gordons-leads-bears-week-13-inactives"
+   },
    {
     "label": "Heavy on Ian Rapoport's Darnell Wright report",
     "url": "https://heavy.com/sports/nfl/chicago-bears/chicago-bears-news-darnell-wright-jaguars-nfl-news/"
@@ -3147,7 +3166,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Sun Dec 6, 10:05 AM ET",
+ "updated_label": "Sun Dec 6, 11:50 AM ET",
  "kickoff_iso": "2026-12-06T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -4343,14 +4362,15 @@
  },
  "gameday": {
   "title": "Game day: Jaguars at Bears, Sunday, 1:00 PM ET",
-  "updated": "Sun Dec 6, 10:05 AM ET",
+  "updated": "Sun Dec 6, 11:50 AM ET",
   "lines": [
    "Kickoff: 1:00 PM ET (noon in Chicago) at Soldier Field.",
    "TV: FOX, with Joe Davis, Greg Olsen and Pam Oliver.",
-   "The line: Bears by 3, with an over/under of 43.5 points (Action Network, Sunday at 6:25 AM ET).",
-   "Weather: rain. For The Win's Sunday morning forecast has a 95% chance of rain at kickoff and wind up to 15 mph. The National Weather Service said Saturday that gusts could reach 30 mph in the afternoon.",
-   "Inactives: not out yet. Both teams name them at 11:30 AM ET, 90 minutes before kickoff.",
-   "Darnell Wright (calf, questionable) is a game-time decision and is pushing to play, per Ian Rapoport of NFL Network. Colston Loveland and Hayden Large are out."
+   "The line: Bears by 3, with an over/under of 42.5 points (DraftKings, read on ESPN on Sunday at 11:45 AM ET). The over/under was 43.5 early Sunday.",
+   "Weather: rain. The National Weather Service had heavy rain and 51 degrees at Midway Airport at 10:53 AM ET. Its forecast for the afternoon is a 100% chance of rain, a northeast wind of 10 to 20 mph turning north-northwest, and gusts up to 30 mph.",
+   "Darnell Wright (calf, questionable) is active, per Patrick Finley of the Sun-Times.",
+   "Bears inactives: Kyler Gordon (CB, shoulder), Colston Loveland (TE, knee), Case Keenum (the emergency third quarterback), Keyshaun Elliott (LB), Jordan McFadden (G) and Jayden Loving (DT), per the Sun-Times. Hayden Large stays on injured reserve.",
+   "Jaguars inactives: Parker Washington (WR), Bhayshul Tuten (RB), Brenton Strange (TE), Wyatt Milum (OL), Kaevon Merriweather (S), Jalen Huskey (S) and Albert Regis (DT), from the Jaguars' own list. Merriweather was questionable. Caleb Ransaw and Patrick Mekari, also questionable, are not on it."
   ],
   "tv": [
    "Bears Gameday Live: FOX 32 Chicago, 9:30 AM Chicago time (10:30 AM ET).",
@@ -4373,6 +4393,13 @@
     "note": "Starts at 12:00 PM ET."
    },
    {
+    "when": "During the game",
+    "title": "Bears vs. Jaguars Live Streaming Scoreboard, Free Play-By-Play, Highlights | NFL Week 13",
+    "channel": "Bears Now by Chat Sports",
+    "url": "https://www.youtube.com/watch?v=fZIMsWNIojM",
+    "note": "Starts at 11:45 AM ET. Talk and a live scoreboard. No game video."
+   },
+   {
     "when": "After the game",
     "title": "BEARS POSTGAME: Ben Johnson, Chicago Bears Take on Liam Coen & The Jacksonville Jaguars",
     "channel": "CHGO Bears",
@@ -4388,6 +4415,30 @@
    }
   ],
   "sources": [
+   {
+    "label": "Sun-Times: Wright active, Gordon inactive",
+    "url": "https://chicago.suntimes.com/bears/2026/12/06/bears-jaguars-inacvtives-darnell-wright-kyler-gordon-shoulder-calf-nfl"
+   },
+   {
+    "label": "NBC Sports: Bears inactives",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-06/kyler-gordons-leads-bears-week-13-inactives"
+   },
+   {
+    "label": "Jaguars on X: inactives",
+    "url": "https://x.com/Jaguars/status/2129615949523304658"
+   },
+   {
+    "label": "National Weather Service forecast for Soldier Field",
+    "url": "https://forecast.weather.gov/MapClick.php?lat=41.8623&lon=-87.6167"
+   },
+   {
+    "label": "ESPN game page (DraftKings line)",
+    "url": "https://www.espn.com/nfl/game/_/gameId/401873100"
+   },
+   {
+    "label": "Bears Now live streams on YouTube",
+    "url": "https://www.youtube.com/BearsNow/streams"
+   },
    {
     "label": "Bears.com: how to watch",
     "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-jacksonville-jaguars-football-2026-week-13-listen-stream-tv-radio-football-online-nfl"
