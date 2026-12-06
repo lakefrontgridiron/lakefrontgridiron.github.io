@@ -265,3 +265,18 @@ Chris, Dec 5: the point is that we watch the comments and report back what we he
 - The method line stays, with the real numbers, so nobody reads Fan Pulse as a poll. It now opens with one sentence: "We read the comments so you don't have to." Section 11 has the full form. The trend rows, the Crowd read counts and Words of the week keep their counts. Those are the method, and they stay where they are.
 - Ask for the reader's voice. A teaser or post that points to Fan Pulse ends by asking the reader to add their own take, and says it is free where that fits.
 - This section changes how a run writes. It is not something new for a reader to see, so it gets no "New on the site" teaser under section 14.
+
+## 18. Game status for every player on both injury reports (Chris, Dec 6, 2026). Builder v10.6.
+
+Chris, Dec 6: the last report was Friday, and the tables did not show a designation like questionable, out or a dash. Show it for both teams, every issue.
+
+- Both injury report tables (content.injuries.rows and next_game.opp_injuries.rows) now read like the official report: Player, Injury, Wed, Thu, Fri, Game status. The builder draws it; the note about the player shows in small type under the name.
+- Every row carries game, the official designation, in one word or a dash:
+  - "Out", "Doubtful" or "Questionable" as the team's final report of the week gives it.
+  - "-" when the final report is out and the player has no designation.
+  - "Not out yet" before the team's final report of the week (usually Wednesday and Thursday for a Sunday game). Never guess a designation from practice.
+  - "Inactive" once that team's inactives are out on game day (the kickoff update sets it). A player on the report who is active keeps his designation.
+- status is now the note only: one or two short sentences on what matters (how he practiced, a downgrade, who replaces him). Do not repeat the designation at the start of it. If a row has no game key, the builder reads the designation from the start of status, so older rows still show it, but new rows set game.
+- A change to the designation during the week (a Saturday downgrade, a player ruled out on game day) changes game and gets a line in the note and in the tab's note, with its source, as before.
+- Both teams the same way, every issue, refresh and kickoff update, as section 4b of the task prompt already says: if one team's table has game status, so does the other's.
+- This is new for readers, so the next emailed issue may tease it under section 14 ("New on the Game tab: ...").
