@@ -298,6 +298,7 @@ The keys (the builder draws them; with no key nothing shows):
 - content.fan_pbp = {title, note, today, moments [{clock, play, fans, opp, mood, top}], sources}. Full section on the Fans tab under Fan Pulse (anchor #pbp). While today is true, Today also shows a short card with the moments marked top (up to three) and a "See every moment" button.
 - content.take = {id, label, title, paras, today, sources}. A card on Today right under the headline, with thumbs up and down (counted in Google Analytics as the event take_rating) and a "Tell me why" link to hello@. Only while today is true.
 - content.gus = {title, note, label, media {type "video" or "audio", src "media/..."}, poster "media/...", today}. On Today while today is true, otherwise at the top of the Fun tab.
+- AI label (Chris, Dec 6, v10.8): the characters need no AI label on the card or in the video. About says it once: "Ray, Dee, Gus, Dibs and Poppy are AI characters with AI voices." Leave gus.label out; the builder shows it only if given.
 
 The approved file. A chat with Chris writes data/postgame/<game date>.json with take, fan_pbp and gus, and an approved block, like {"take": true, "fan_pbp": true, "gus": false}. The postgame run reads it if it exists and copies each piece marked true into content word for word. A piece marked false or missing stays off the page. Never write or edit a take or Gus's words in a run; those come only from that file. Gus's media files sit in media/ and are pushed by the chat.
 
