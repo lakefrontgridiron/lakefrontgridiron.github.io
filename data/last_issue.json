@@ -2748,7 +2748,7 @@
    "tab": "pressers"
   }
  ],
- "updated_label": "Sun Dec 6, 9:37 PM ET",
+ "updated_label": "Sun Dec 6, 9:42 PM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -3147,68 +3147,7 @@
  },
  "huddle": {
   "title": "The Huddle",
-  "items": [
-   {
-    "name": "Chris",
-    "kind": "Live",
-    "text": "True on JJ. I am happy to be wrong and see him step up. Nice win against one of the best teams in the AFC."
-   },
-   {
-    "name": "Ethan",
-    "kind": "Live",
-    "text": "Don't think we were alone in that. Most Bears fans agreed, and even Jaylon said he wasn't playing well. He's turned it up the past month or so."
-   },
-   {
-    "name": "Craig",
-    "kind": "Live",
-    "text": "You and Chris hated JJ a month ago."
-   },
-   {
-    "name": "Ethan",
-    "kind": "Live",
-    "text": "Not terribly upset with the offense with the rain, but defense and Jaylon Johnson stepped up again."
-   },
-   {
-    "name": "Craig",
-    "kind": "Live",
-    "text": "Defense won this game for us."
-   },
-   {
-    "name": "Nicholas",
-    "kind": "Live",
-    "text": "Jaylon looking awesome today. Good for him. Needed this."
-   },
-   {
-    "name": "Derek",
-    "kind": "Live",
-    "text": "I was so confused. It was as if they knew the outcome of the play already."
-   },
-   {
-    "name": "Ethan",
-    "kind": "Live",
-    "text": "That was the most odd camera angle ever. Not upset though."
-   },
-   {
-    "name": "Chris",
-    "kind": "Live",
-    "text": "The line needs to step up. I think the center position is hurting again."
-   },
-   {
-    "name": "Nicholas",
-    "kind": "Live",
-    "text": "Our running game is not there recently. Kmet and Loveland obviously made a huge difference."
-   },
-   {
-    "name": "Chris",
-    "kind": "Live",
-    "text": "Wow. Feel grateful for 10-9. Could be a lot worse."
-   },
-   {
-    "name": "Craig",
-    "kind": "Game ball",
-    "text": "Game balls a second week to Johnson and Odunze."
-   }
-  ]
+  "items": []
  },
  "joniak": {
   "title": "Coach's Corner with Jeff Joniak",
@@ -3813,7 +3752,7 @@
  },
  "gameday": {
   "title": "Final: Bears 27, Jaguars 9",
-  "updated": "Sun Dec 6, 9:37 PM ET",
+  "updated": "Sun Dec 6, 9:42 PM ET",
   "lines": [
    "Bears 27, Jaguars 9 at Soldier Field. The Bears trailed 9-0, then scored 27 points in a row.",
    "The Bears are 10-2, first in the NFC North by one game and still the NFC's No. 2 seed, one game behind the 49ers.",
