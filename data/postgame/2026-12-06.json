@@ -1,7 +1,7 @@
 {
  "game": "Bears 27, Jaguars 9 (Sun Dec 6, 2026)",
  "approved": {
-  "take": false,
+  "take": true,
   "fan_pbp": true,
   "gus": false
  },
