@@ -2888,7 +2888,7 @@
   ],
   "how_to": "+850 means a $100 bet wins $850. A minus number, like -185, means you bet $185 to win $100. The percent is the same thing written as a chance out of 100."
  },
- "trending_note": "The most-viewed Bears videos posted since the Jaguars game ended Sunday. View counts read Monday at 5:50 PM ET.",
+ "trending_note": "The most-viewed Bears videos posted since the Jaguars game ended Sunday. View counts read Monday at 5:15 PM ET.",
  "trending": [
   {
    "title": "Jacksonville Jaguars vs. Chicago Bears game highlights, Week 13",
@@ -3013,7 +3013,7 @@
    "tab": "videos"
   }
  ],
- "updated_label": "Mon Dec 7, 5:31 PM ET",
+ "updated_label": "Mon Dec 7, 5:38 PM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -3314,7 +3314,7 @@
  "trending_title": "Most watched",
  "fresh": {
   "title": "Fresh from your channels",
-  "note": "The newest Bears upload from each channel you follow, read on YouTube Monday at about 5:45 PM ET. Press conferences have their own tab.",
+  "note": "The newest Bears upload from each channel you follow, read on YouTube Monday at about 5:10 PM ET. Press conferences have their own tab.",
   "items": [
    {
     "title": "Bears postgame locker room after the 27-9 victory over the Jaguars",
@@ -3673,13 +3673,13 @@
  "week_picks": [],
  "replay": {
   "title": "Rewatch the game",
-  "note": "Jaguars at Bears, Sunday, Dec. 6. The NFL had not posted the free full game when this was read Monday at 5:50 PM ET, so these are the highlights. The full game goes here when it is posted.",
+  "note": "Jaguars at Bears, Sunday, Dec. 6. The NFL had not posted the free full game when this was read Monday at 5:15 PM ET, so these are the highlights. The full game goes here when it is posted.",
   "items": [
    {
     "title": "Jaguars vs. Bears: the NFL's game highlights",
     "channel": "NFL, YouTube",
     "url": "https://www.youtube.com/watch?v=JeCHKnM9n0k",
-    "note": "15 minutes. 1.5 million views, read Monday at 5:50 PM ET. Posted Sunday.",
+    "note": "15 minutes. 1.5 million views, read Monday at 5:15 PM ET. Posted Sunday.",
     "embed": false
    },
    {
@@ -3703,7 +3703,7 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 182 Bears fan comments and 55 Dolphins fan comments under the newest videos, read through Monday at 6:10 PM ET. X, TikTok, Instagram and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 182 Bears fan comments and 55 Dolphins fan comments under the newest videos, read through Monday at 5:25 PM ET. X, TikTok, Instagram and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
    "text": "Ben Johnson doesn't celebrate Victory Mondays.",
    "who": "A Bears fan, in the comments on Ben Johnson's Monday press conference",
@@ -4202,7 +4202,7 @@
   "title": "Caleb Williams, Chicago Bears flipped the switch to defeat Jaguars",
   "channel": "Pro Football Talk, NFL on NBC, YouTube",
   "url": "https://www.youtube.com/watch?v=GZJoL_KFh5A",
-  "note": "8 minutes. 58,000 views, read Monday at 5:50 PM ET. Posted Monday morning.",
+  "note": "8 minutes. 58,000 views, read Monday at 5:15 PM ET. Posted Monday morning.",
   "why": "Mike Florio and Chris Simms on how the Bears beat the Jaguars after a sloppy start in the rain. It was the most viewed new video today that is all about the Bears, comes from a show we trust and plays on this page.",
   "picked": "2026-12-07",
   "crowd": {
@@ -4226,7 +4226,7 @@
    "coach|820b81e255",
    "coach|99b4fb4954",
    "coach|ec33deb294",
-   "daily_video|f54910471b",
+   "daily_video|52f6fa8ee9",
    "fan_pulse.bears.themes|562ae28998",
    "fan_pulse.opp.themes|50d69d67d3",
    "fan_pulse.opp.themes|f0ba62f708",
