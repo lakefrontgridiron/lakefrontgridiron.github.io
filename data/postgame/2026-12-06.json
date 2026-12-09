@@ -3,7 +3,7 @@
  "approved": {
   "take": true,
   "fan_pbp": true,
-  "gus": false
+  "gus": true
  },
  "take": {
   "id": "2026-12-06",
@@ -112,6 +112,11 @@
  "gus": {
   "title": "The Last Honk: Gus on Bears 27, Jaguars 9",
   "note": "Gus the goose was born in the South Lot. After every Bears game he tells you how he feels, and how he feels is what the fans felt.",
-  "today": true
+  "today": true,
+  "media": {
+   "type": "video",
+   "src": "media/gus-2026-12-06.mp4"
+  },
+  "poster": "media/gus-2026-12-06.jpg"
  }
 }
