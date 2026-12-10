@@ -1316,6 +1316,9 @@ def build_hq(c, L="logos/", N=None):
     elif dv and dv.get("url"):
         lead_vid = (f'<h3>Today\'s video{S("daily_video")}</h3>' + h_vids([dv])
                     + (f'<p class="src dvw"><b>Why this one:</b> {e(dv["why"])}</p>' if dv.get("why") else ""))
+    else:
+        fv = next((v for v in (c.get("trending") or []) if yt_here(v) and "slobby" not in (str(v.get("channel", "")) + str(v.get("title", ""))).lower()), None)
+        lead_vid = (f'<h3>{e(c.get("trending_title") or "Top video")}: the top video</h3>' + h_vids([fv])) if fv else ""
     # ---- v11.0: a written piece from Chris over Today's video (content.feature)
     fe = c.get("feature") or {}
     if fe.get("paras") and fe.get("today", True):
@@ -1324,9 +1327,6 @@ def build_hq(c, L="logos/", N=None):
                    + "".join(f"<p>{e(x)}</p>" for x in fe["paras"])
                    + (f'<p class="src">{e(fe["note"])}</p>' if fe.get("note") else "") + h_src(fe.get("sources")) + "</div>")
         lead_vid = fe_card + lead_vid
-    else:
-        fv = next((v for v in (c.get("trending") or []) if yt_here(v) and "slobby" not in (str(v.get("channel", "")) + str(v.get("title", ""))).lower()), None)
-        lead_vid = (f'<h3>{e(c.get("trending_title") or "Top video")}: the top video</h3>' + h_vids([fv])) if fv else ""
     tabnames = dict(TABS)
     # ---- v10.7: Chris's instant take, the fan play-by-play and Gus (The Last Honk)
     live = (L == "logos/")
