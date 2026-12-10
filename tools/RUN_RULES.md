@@ -377,3 +377,20 @@ Chris, Dec 10, on the Cole Kmet interview: feature it in a short written piece, 
 - The video it is about is Today's video (Chris's pick, section 25). On the next day the video moves to week_picks as usual; the feature card stays on Today until the emailed issue.
 - Paraphrase the show. One short quote at most from it. Credit the show and its hosts by name, and link the video itself.
 - The next email after it goes up carries one "New on the site" teaser for it under section 14.
+- Builder v11.1 adds Yes and No buttons under the card ("More picks like this?"), counted in Google Analytics as pick_rating with take_id = content.feature.id. Give every feature an id like pick-2026-12-10-kmet. Readers decide whether these keep coming.
+
+## 27. Spot candidates for Chris's pick (Chris, Dec 10, 2026)
+
+Chris, Dec 10: when we look at content, flag the things that have "earned it" for a Chris's pick. No quota. Most weeks have zero to two.
+
+Every issue run and every refresh, while reading videos and news, ask of each strong Bears item: has this earned a Chris's pick? It has if it passes all of these:
+- It gives fans something they could not get from the headline: a long sit-down with a player, coach or GM; big news (a signing, a trade, a starter's injury, a coaching change) explained by a voice we trust; a film breakdown that changes how you see a game; a press conference moment fans will talk about all week.
+- It answers something fans have been asking, or something Fan Pulse shows they care about this week.
+- It is about the Bears for the part worth watching, from a channel we trust (section 8, rule 5), free to watch, posted in the last 48 hours.
+- It has a story worth teasing: something readers will want to press play for.
+
+It has not earned it if it is a debate show trading takes, a ranking, a recap of a game readers already saw, a rumor nobody has confirmed, reaction bait, or behind a login.
+
+What a run does:
+- In the run notes of the Gmail draft to Chris, add a line "Chris's pick candidates:" with up to two items: the title, the channel, the link, the minute where the good part starts, and one plain sentence on what earned it. If none passed, write "Chris's pick candidates: none this time."
+- Nothing else. A run never writes a feature, never sets chris_pick and never changes Today's video for a candidate. Chris says go in a chat, and the chat drafts the piece (section 26).
