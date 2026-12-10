@@ -366,3 +366,14 @@ Chris, Dec 10: the Cole Kmet interview on CHGO's Hoge and Jahns "should be today
 - Chris's pick can break section 8's rules (for example a show over 90 minutes). The why line says where the part worth watching starts.
 - A Chris pick that came with a written piece from Chris (content.feature) follows section 26 once that section exists. Until then a run leaves content.feature out of the page if it finds none, and copies it word for word if it finds one.
 - Readers can see a new featured interview, so the next email can carry one "New on the site" teaser for it under section 14.
+
+## 26. Chris's written pick: content.feature (Chris, Dec 10, 2026). Builder v11.0.
+
+Chris, Dec 10, on the Cole Kmet interview: feature it in a short written piece, tease the rest with the video below, credit the show, and include our take. "This is dipping our toe in the original content pool a bit. I am ok with that."
+
+- content.feature = {label, title, paras, note, sources, today}. The builder shows it as a card at the top of Today, labeled "Chris's pick", right above Today's video.
+- It is Chris's own piece, in his voice, like his instant take. A chat drafts it from the video and its transcript; it goes in only after Chris approves every word. A run never writes, edits or adds one.
+- A run copies content.feature word for word while it has today: true, through the next emailed issue. In that emailed issue, set today to false: it then stays only in that issue's archive page. Leave it out of the run after that.
+- The video it is about is Today's video (Chris's pick, section 25). On the next day the video moves to week_picks as usual; the feature card stays on Today until the emailed issue.
+- Paraphrase the show. One short quote at most from it. Credit the show and its hosts by name, and link the video itself.
+- The next email after it goes up carries one "New on the site" teaser for it under section 14.
