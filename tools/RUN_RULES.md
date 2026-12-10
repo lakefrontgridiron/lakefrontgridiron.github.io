@@ -373,8 +373,8 @@ Chris, Dec 10, on the Cole Kmet interview: feature it in a short written piece, 
 
 - content.feature = {label, title, paras, note, sources, today}. The builder shows it as a card at the top of Today, labeled "Chris's pick", right above Today's video.
 - It is Chris's own piece, in his voice, like his instant take. A chat drafts it from the video and its transcript; it goes in only after Chris approves every word. A run never writes, edits or adds one.
-- A run copies content.feature word for word while it has today: true, through the next emailed issue. In that emailed issue, set today to false: it then stays only in that issue's archive page. Leave it out of the run after that.
-- The video it is about is Today's video (Chris's pick, section 25). On the next day the video moves to week_picks as usual; the feature card stays on Today until the emailed issue.
+- A run copies content.feature word for word while it has today: true. It stays up through the next emailed issue and is part of that issue (Chris, Dec 10: "keep it up through Friday when the next email goes out"), so that issue's "New on the site" teaser points at something that is there and its archive page keeps it. The first run after that emailed issue (usually the next day's refresh) leaves content.feature out.
+- The video it is about is Today's video (Chris's pick, section 25). On the next day the video moves to week_picks as usual; the feature card stays on Today through the emailed issue.
 - Paraphrase the show. One short quote at most from it. Credit the show and its hosts by name, and link the video itself.
 - The next email after it goes up carries one "New on the site" teaser for it under section 14.
 - Builder v11.1 adds Yes and No buttons under the card ("More picks like this?"), counted in Google Analytics as pick_rating with take_id = content.feature.id. Give every feature an id like pick-2026-12-10-kmet. Readers decide whether these keep coming.
