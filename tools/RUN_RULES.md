@@ -355,3 +355,14 @@ Chris, Dec 7: "I want you to be able to do it once approved." Until now only Chr
 - A run does nothing extra: build as usual with the builder in this repo. Do not use content.share_line to bring back the old wording.
 - The group text already says "tap Get the email at lakefrontgridiron.com". Keep the two the same.
 - Readers cannot see this as new on the site, so it gets no "New on the site" teaser under section 14.
+
+## 25. Chris's pick for Today's video, and what a run does with it (Chris, Dec 10, 2026)
+
+Chris, Dec 10: the Cole Kmet interview on CHGO's Hoge and Jahns "should be today's featured video", whether or not it wins under section 8.
+
+- Chris can pick Today's video himself in a chat. That pick is marked daily_video.chris_pick = true, with picked = the date.
+- A run on the same date keeps it word for word, crowd line and all, and does not pick another video. A run may add or update daily_video.crowd from the comments, as section 12 allows; nothing else changes.
+- A run on a later date moves it to week_picks as section 8 says, and picks the new day's video by the rules, unless Chris picked again.
+- Chris's pick can break section 8's rules (for example a show over 90 minutes). The why line says where the part worth watching starts.
+- A Chris pick that came with a written piece from Chris (content.feature) follows section 26 once that section exists. Until then a run leaves content.feature out of the page if it finds none, and copies it word for word if it finds one.
+- Readers can see a new featured interview, so the next email can carry one "New on the site" teaser for it under section 14.

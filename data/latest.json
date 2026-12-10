@@ -4233,6 +4233,24 @@
  },
  "week_picks": [
   {
+   "title": "Tyrique Stevenson released by the Chicago Bears",
+   "channel": "CHGO, YouTube",
+   "url": "https://www.youtube.com/watch?v=cfVjsuI9yPw",
+   "note": "Wednesday's pick. 28 minutes. 51,000 views, read Wednesday at 5:00 PM ET. Streamed Tuesday evening.",
+   "why": "The Bears letting go of Tyrique Stevenson is the biggest Bears news since the last update, and this was the most viewed video about it from a channel we follow. Mark Carman, Greg Braggs Jr. and Adam Jahns talk through the move. It was recorded Tuesday evening, so it does not cover what Ben Johnson said about it on Wednesday.",
+   "picked": "2026-12-09",
+   "crowd": {
+    "n": 43,
+    "line": "Most back the move and credit rookie Malik Muhammad for taking the job. Many wished Tyrique Stevenson well, and a few guessed there is more to the story.",
+    "pushback": "A few said the Bears should have kept him as depth until the offseason.",
+    "show_line": "2 praised the set and a host. 4 took issue with the hosts or with calling it an emergency.",
+    "bears_pos": 14,
+    "bears_neg": 4,
+    "show_pos": 2,
+    "show_neg": 4
+   }
+  },
+  {
    "title": "Ben Johnson makes big benching of CB Tyrique Stevenson, plus a Josh Blackwell update and more",
    "channel": "Just Another Year Chicago, YouTube",
    "url": "https://www.youtube.com/watch?v=JyFztNtmYjk",
@@ -4871,22 +4889,13 @@
   ]
  },
  "daily_video": {
-  "title": "Tyrique Stevenson released by the Chicago Bears",
+  "title": "Cole Kmet on Injury Recovery, Bears Culture, and the Dolphins Game",
   "channel": "CHGO, YouTube",
-  "url": "https://www.youtube.com/watch?v=cfVjsuI9yPw",
-  "note": "28 minutes. 51,000 views, read Wednesday at 5:00 PM ET. Streamed Tuesday evening.",
-  "why": "The Bears letting go of Tyrique Stevenson is the biggest Bears news since the last update, and this was the most viewed video about it from a channel we follow. Mark Carman, Greg Braggs Jr. and Adam Jahns talk through the move. It was recorded Tuesday evening, so it does not cover what Ben Johnson said about it on Wednesday.",
-  "picked": "2026-12-09",
-  "crowd": {
-   "n": 43,
-   "line": "Most back the move and credit rookie Malik Muhammad for taking the job. Many wished Tyrique Stevenson well, and a few guessed there is more to the story.",
-   "pushback": "A few said the Bears should have kept him as depth until the offseason.",
-   "show_line": "2 praised the set and a host. 4 took issue with the hosts or with calling it an emergency.",
-   "bears_pos": 14,
-   "bears_neg": 4,
-   "show_pos": 2,
-   "show_neg": 4
-  }
+  "url": "https://www.youtube.com/watch?v=PSIBNzETNh4&t=245s",
+  "note": "Chris's pick. The Cole Kmet interview starts about 4 minutes in and runs about 40 minutes; the rest of the show previews the Dolphins game. Posted Thursday morning.",
+  "why": "Cole Kmet's first long talk since he hurt his knee against the Patriots on Oct. 22. CHGO's Adam Hoge and Adam Jahns sat down with him on Wednesday night. He talks about the surgery and rehab in Los Angeles, staying close to the team from afar, and why he still thinks this team can win a Super Bowl.",
+  "picked": "2026-12-10",
+  "chris_pick": true
  },
  "gus": {
   "title": "The Last Honk: Gus on Bears 27, Jaguars 9",
