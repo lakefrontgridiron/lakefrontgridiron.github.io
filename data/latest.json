@@ -5064,5 +5064,30 @@
    "week_picks|df17aae22e",
    "week_picks|fe1899073f"
   ]
+ },
+ "feature": {
+  "label": "Chris's pick",
+  "title": "Cole Kmet is coming home",
+  "paras": [
+   "Cole Kmet, one of the anchors of this team, hasn't played since he hurt his knee against the Patriots on Oct. 22. On Wednesday night he sat down with CHGO's Adam Hoge and Adam Jahns for about 40 minutes.",
+   "He's due back in Chicago this weekend, Hoge said, and will rehab at Halas Hall. Cole hopes to be on the sideline for the Packers on Christmas.",
+   "He knew right away his season was probably over. Surgeons gave him different plans, so he went with his gut and had surgery in Los Angeles. After the interview, Hoge said it's more than an ACL, and there's no timetable yet. Cole rehabs four or five hours a day. \"I'll never take for granted walking again,\" he said.",
+   "He's stayed close to the team from LA. Colston Loveland and some of the quarterbacks send him some of the opening plays the night before games, so he has an idea of what's coming. Ben Johnson has FaceTimed him an hour before kickoff. When Rome Odunze did Cole's touchdown celebration on Thanksgiving, Cole rewound it, and it brought tears to his eyes. Before the season he said this team could win a Super Bowl. He says it again in this interview.",
+   "Then there's the stanky leg. You think you know how Ben Johnson's dance started. You probably don't. It started at a Friday practice, and at first the players thought it was terrible. Cole tells the rest. He also explains why Darnell Wright got scared of tight ends coach Jim Dray, and how Theo Benedet ate a steak platter meant for four by himself. The interview starts four minutes into the video below.",
+   "My take: Cole misses his teammates as much as the game, and he can't wait to get back to them.",
+   "Why CHGO? Hoge and Jahns have covered the Bears for more than a decade. They got the interview a lot of us wanted to hear, and they let him talk. When I want to know what's really going on with this team, they're one of my first stops."
+  ],
+  "sources": [
+   {
+    "label": "CHGO: Cole Kmet with Adam Hoge and Adam Jahns",
+    "url": "https://www.youtube.com/watch?v=PSIBNzETNh4&t=245s"
+   },
+   {
+    "label": "ESPN via ABC7: Kmet out for the season",
+    "url": "https://abc7chicago.com/post/bears-te-cole-kmet-season-knee-injury-patriots/19973368/"
+   }
+  ],
+  "today": true,
+  "id": "pick-2026-12-10-kmet"
  }
 }
