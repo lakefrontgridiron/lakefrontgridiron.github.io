@@ -1,10 +1,10 @@
 {
- "date": "2026-12-09",
- "date_label": "Wednesday, December 9, 2026",
+ "date": "2026-12-10",
+ "date_label": "Thursday, December 10, 2026",
  "issue": 9,
  "week_label": "Week 14: Dolphins week",
- "headline": "Ben Johnson says cutting Tyrique Stevenson was best for both sides.",
- "dek": "The Bears waived the cornerback on Tuesday, and no team claimed him on Wednesday. The same day, Jaylon Johnson was named NFC Defensive Player of the Week. Josh Blackwell is out this week, Kyler Gordon might be back Sunday, and Miami still has not picked a quarterback.",
+ "headline": "Kyler Gordon is back at full practice, and D'Andre Swift's knee is on the report.",
+ "dek": "Thursday's injury report has Gordon as a full participant for the second day in a row. Swift was limited both days with a knee injury, and Colston Loveland and Josh Blackwell did not practice. Caleb Williams is the Bears' Walter Payton Man of the Year club winner. In Miami, Malik Willis was limited again.",
  "scoreboard": {
   "label": "Final at Soldier Field, Sunday",
   "us": "Bears 27",
@@ -14,7 +14,7 @@
   "seed": "No. 2 (a game behind the 49ers)",
   "streak": "7 straight wins",
   "next": {
-   "text": "At the Dolphins (1-11), Sunday Dec. 13, 1:00 PM ET on CBS. The Bears are favored by 16.5 points at DraftKings."
+   "text": "At the Dolphins (1-11), Sunday Dec. 13, 1:00 PM ET on CBS. The Bears are favored by 15.5 points at BetMGM."
   }
  },
  "overview": {
@@ -25,7 +25,7 @@
    "The argument is whether Miami is a trap. Brad Biggs said on 104.3 The Score that it is not. The Bears are favored by 16.5 at DraftKings, and the first three score predictions we read all have them winning by 18 or more. The Dolphins have not named a quarterback."
   ],
   "week": [
-   "Since Monday: the Bears waived cornerback Tyrique Stevenson on Tuesday, signed Isaac Yiadom from the practice squad and added defensive lineman Jamree Kromah to the practice squad. Stevenson went unclaimed on Wednesday. Ben Johnson said that day that the move was best for the team and the player. He also said Josh Blackwell will miss time with his ankle injury, that he hopes Kyler Gordon can play Sunday, and that Coby Bryant is close to practicing. Jaylon Johnson was named NFC Defensive Player of the Week. In Miami, Malik Willis practiced for the first time since Nov. 10, and Jeff Hafley has not named a starter.",
+   "Since Wednesday: the first two injury reports of Dolphins week are out. Kyler Gordon was a full participant both days. D'Andre Swift was limited both days with a knee injury, and Colston Loveland and Josh Blackwell did not practice. Wednesday's report was an estimate, because the Bears held a walkthrough. On Thursday the Bears named Caleb Williams their Walter Payton Man of the Year club winner, and the three coordinators spoke at Halas Hall. Cole Kmet told CHGO's Adam Hoge and Adam Jahns that he hopes to be on the sideline for the Packers on Christmas. In Miami, Malik Willis was limited both days, and the reports we read Thursday did not name a starter. Earlier in the week the Bears waived Tyrique Stevenson, he went unclaimed, and Jaylon Johnson was named NFC Defensive Player of the Week.",
    "Where it leaves the Bears: 10-2, first in the NFC North by one game and the NFC's No. 2 seed. ESPN Analytics gives them a 99% chance at the playoffs and a 50% chance at the division, per Athlon Sports. ESPN's list of Week 14 clinching scenarios has none for the Bears. The Vikings play at New England on Thursday night, so the Bears will know before Sunday whether Minnesota is 10-3 or 9-4."
   ],
   "needs": [
@@ -255,15 +255,15 @@
   "line": [
    {
     "label": "Spread",
-    "value": "Bears by 16.5 at DraftKings on Wednesday, per Sports Illustrated. FanDuel's own research page showed Bears by 15.5 when we read it Wednesday evening, down from 17.5 on Tuesday. On Tuesday afternoon seven books ran from 16.5 to 17.5, per VegasInsider. Circa opened at 17."
+    "value": "Bears by 15.5 on Thursday, at BetMGM per Bleacher Nation and on NFL.com's picks page. DraftKings had 16.5 on Wednesday, per Sports Illustrated. Circa opened at 17."
    },
    {
     "label": "Moneyline",
-    "value": "Bears -1820 at DraftKings on Wednesday, per Sports Illustrated. FanDuel's research page showed Bears -2000, Dolphins +1040 on Wednesday evening."
+    "value": "Bears -1800, Dolphins +980 on NFL.com's picks page on Thursday afternoon. DraftKings had Bears -1820 on Wednesday, per Sports Illustrated."
    },
    {
     "label": "Over/under",
-    "value": "41.5 points on FanDuel's research page on Wednesday evening. On Tuesday afternoon the books ran from 42.5 to 43.5, per VegasInsider."
+    "value": "40.5 points on Thursday, at BetMGM per Bleacher Nation and on NFL.com's picks page. On Tuesday afternoon the books ran from 42.5 to 43.5, per VegasInsider."
    },
    {
     "label": "Win chance",
@@ -626,15 +626,15 @@
    ]
   },
   "opp_injuries": {
-   "note": "The Dolphins practiced Wednesday, Dec. 9. The Dolphins had not posted Wednesday's official report on their site or on NFL.com when we read both at about 5:15 PM ET, so the Wednesday column is blank, the same as the Bears'. Named reporters wrote that Ollie Gordon II, Austin Jackson and Jared Wayne did not practice; that is in each player's note. No one has a game status until Friday. Quarterback Malik Willis is on injured reserve and practiced Wednesday; see the injured reserve list. On Tuesday the Dolphins put Rodney McGraw, Seydou Traore, Bradley Pinion and Chris Johnson on injured reserve.",
+   "note": "The Dolphins' first two reports of the week, as listed on the Bears' injury report page and read Thursday, Dec. 10, at about 5:00 PM ET. Did not practice either day: Ollie Gordon II, Austin Jackson and Jared Wayne. Limited both days: Malik Willis, JuJu Brents, Zayne Anderson, Dante Trader Jr., Jackson Woodard and Trey Moore. Full both days: Aaron Brewer and Chop Robinson. Willis and Moore are on injured reserve and designated to return; see the injured reserve list. Willie Gay Jr. is not on this week's report. Game status comes with Friday's final report, the same as the Bears'.",
    "rows": [
     {
      "player": "Ollie Gordon II",
      "pos": "RB",
      "injury": "Ankle",
-     "status": "Reported: did not practice Wednesday, per NBC Sports, citing ESPN's Marcel Louis-Jacques. Jeff Hafley calls him day to day. He did not play in the second half at Denver.",
-     "wed": "-",
-     "thu": "-",
+     "status": "Has not practiced this week. Jeff Hafley called him day to day on Monday. He did not play in the second half at Denver.",
+     "wed": "DNP",
+     "thu": "DNP",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -642,29 +642,9 @@
      "player": "Austin Jackson",
      "pos": "T",
      "injury": "Elbow, knee",
-     "status": "Reported: missed Wednesday's practice, as Hafley said he would, per the Sun Sentinel. He missed the Denver game, and Chukwuebuka Godrick could start again at right tackle.",
-     "wed": "-",
-     "thu": "-",
-     "fri": "-",
-     "game": "Not out yet"
-    },
-    {
-     "player": "JuJu Brents",
-     "pos": "CB",
-     "injury": "Neck, shoulder",
-     "status": "Reported: has missed the past two games. Wednesday status not confirmed. If he returns, he and Jason Marshall Jr. are expected to start, per the Sun Sentinel.",
-     "wed": "-",
-     "thu": "-",
-     "fri": "-",
-     "game": "Not out yet"
-    },
-    {
-     "player": "Willie Gay Jr.",
-     "pos": "LB",
-     "injury": "Neck",
-     "status": "Reported: Was questionable last week and inactive at Denver.",
-     "wed": "-",
-     "thu": "-",
+     "status": "Has not practiced this week. He missed the Denver game, and Chukwuebuka Godrick could start again at right tackle.",
+     "wed": "DNP",
+     "thu": "DNP",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -672,19 +652,29 @@
      "player": "Jared Wayne",
      "pos": "WR",
      "injury": "Quad",
-     "status": "Reported: did not practice Wednesday, per RotoWire on CBS Sports. The Sun Sentinel saw him working on the side. He has not played since Week 9.",
-     "wed": "-",
-     "thu": "-",
+     "status": "Has not practiced this week. He has not played since Week 9.",
+     "wed": "DNP",
+     "thu": "DNP",
      "fri": "-",
      "game": "Not out yet"
     },
     {
-     "player": "Aaron Brewer",
-     "pos": "C",
-     "injury": "Shoulder",
-     "status": "Reported: Was questionable last week and played at Denver.",
-     "wed": "-",
-     "thu": "-",
+     "player": "Malik Willis",
+     "pos": "QB",
+     "injury": "Groin",
+     "status": "On injured reserve, designated to return. Limited both days. The reports we read Thursday did not name Sunday's starter.",
+     "wed": "Limited",
+     "thu": "Limited",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "JuJu Brents",
+     "pos": "CB",
+     "injury": "Neck, shoulder",
+     "status": "Limited both days. He has missed the past two games.",
+     "wed": "Limited",
+     "thu": "Limited",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -692,17 +682,75 @@
      "player": "Zayne Anderson",
      "pos": "S",
      "injury": "Neck",
-     "status": "Reported: Was questionable last week. He was not on the inactive list at Denver.",
-     "wed": "-",
-     "thu": "-",
+     "status": "Limited both days.",
+     "wed": "Limited",
+     "thu": "Limited",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Dante Trader Jr.",
+     "pos": "S",
+     "injury": "Groin, quad",
+     "status": "Limited both days.",
+     "wed": "Limited",
+     "thu": "Limited",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Jackson Woodard",
+     "pos": "LB",
+     "injury": "Shoulder",
+     "status": "Limited both days.",
+     "wed": "Limited",
+     "thu": "Limited",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Trey Moore",
+     "pos": "LB",
+     "injury": "Ankle",
+     "status": "On injured reserve, designated to return. Limited both days. He will not play against the Bears, per ESPN.",
+     "wed": "Limited",
+     "thu": "Limited",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Aaron Brewer",
+     "pos": "C",
+     "injury": "Shoulder",
+     "status": "Full participant both days.",
+     "wed": "Full",
+     "thu": "Full",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Chop Robinson",
+     "pos": "LB",
+     "injury": "Knee",
+     "status": "Full participant both days.",
+     "wed": "Full",
+     "thu": "Full",
      "fri": "-",
      "game": "Not out yet"
     }
    ],
    "sources": [
     {
-     "label": "Dolphins.com injury report (Week 14 not posted at 5:15 PM ET, Dec. 9)",
-     "url": "https://www.miamidolphins.com/team/injury-report/"
+     "label": "Bears.com injury report, Week 14: both teams (read Thursday, Dec. 10, 5:00 PM ET)",
+     "url": "https://www.chicagobears.com/team/injury-report/"
+    },
+    {
+     "label": "Dolphins Wire, on Yahoo Sports: Thursday injury report",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-no-news-second-week-212535002.html"
+    },
+    {
+     "label": "Bears Wire, on Yahoo Sports: Thursday injury report for both teams",
+     "url": "https://sports.yahoo.com/nfl/articles/bears-dolphins-thursday-injury-report-210735135.html"
     },
     {
      "label": "NFL.com injuries, Week 14",
@@ -755,13 +803,13 @@
    ]
   },
   "opp_ir": {
-   "note": "The Dolphins' injured reserve list, from ESPN's team injuries page, read Dec. 6. ESPN gives no return dates. \"Can return\" means the four-game minimum has passed, not that he will play. \"Out for the season\" is as beat writers reported it. Updated Monday, Dec. 7, with what Jeff Hafley said, and Tuesday, Dec. 8, with the four players the Dolphins put on injured reserve. Updated Wednesday, Dec. 9: Malik Willis practiced, Chris Johnson needs shoulder surgery, and WPTV reports the four players placed on injured reserve Tuesday are done for the season.",
+   "note": "The Dolphins' injured reserve list, from ESPN's team injuries page, read Dec. 6. ESPN gives no return dates. \"Can return\" means the four-game minimum has passed, not that he will play. \"Out for the season\" is as beat writers reported it. Updated Monday, Dec. 7, with what Jeff Hafley said, and Tuesday, Dec. 8, with the four players the Dolphins put on injured reserve. Updated Wednesday, Dec. 9: Malik Willis practiced, Chris Johnson needs shoulder surgery, and WPTV reports the four players placed on injured reserve Tuesday are done for the season. Updated Thursday, Dec. 10: Willis and Trey Moore were limited in practice on Wednesday and Thursday.",
    "rows": [
     {
      "player": "Malik Willis",
      "pos": "QB",
      "injury": "Groin, core muscle",
-     "back": "Practiced Wednesday, his first practice since he went on injured reserve Nov. 10. That opened a 21-day window to activate him. Jeff Hafley has not said whether he or Kyle McCord starts against the Bears."
+     "back": "Limited in practice Wednesday and Thursday, per the official report. Wednesday was his first practice since he went on injured reserve Nov. 10, and it opened a 21-day window to activate him. The reports we read Thursday did not say whether he or Kyle McCord starts against the Bears."
     },
     {
      "player": "Rodney McGraw",
@@ -827,7 +875,7 @@
      "player": "Trey Moore",
      "pos": "LB",
      "injury": "Ankle",
-     "back": "On injured reserve since Aug. 30. Designated to return this week. He will not play against the Bears, per ESPN. Hafley said he will need a ramp-up period."
+     "back": "On injured reserve since Aug. 30. Designated to return this week and limited in practice Wednesday and Thursday. He will not play against the Bears, per ESPN. Hafley said he will need a ramp-up period."
     },
     {
      "player": "Others",
@@ -837,6 +885,10 @@
     }
    ],
    "sources": [
+    {
+     "label": "Dolphins Wire, on Yahoo Sports: Thursday injury report",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-no-news-second-week-212535002.html"
+    },
     {
      "label": "Sun Sentinel: Wednesday practice, on Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-uncertain-starts-quarterback-vs-170900030.html"
@@ -923,6 +975,14 @@
    "Everything else favors the Bears. Miami cannot protect its quarterback, cannot stay on the field on third down and has lost three defensive tackles for the season. Every number here now counts both teams' Week 13 games."
   ],
   "sources": [
+   {
+    "label": "NFL.com: Week 14 picks, with the line (Dec. 10)",
+    "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season"
+   },
+   {
+    "label": "Bleacher Nation: Bears vs. Dolphins, with BetMGM's line (Dec. 10)",
+    "url": "https://www.bleachernation.com/bears/2026/12/10/bears-dolphins-watch/"
+   },
    {
     "label": "Sun Sentinel: Dolphins uncertain who starts at quarterback, on Yahoo Sports",
     "url": "https://sports.yahoo.com/nfl/articles/dolphins-uncertain-starts-quarterback-vs-170900030.html"
@@ -1137,7 +1197,7 @@
    }
   ],
   "experts": {
-   "note": "Score predictions read Wednesday, Dec. 9. No Chicago writer had posted a score yet. Models and picks against the spread are in the list below.",
+   "note": "Score predictions read Wednesday, Dec. 9, and Thursday, Dec. 10. No Chicago writer had posted a score yet. Models and picks against the spread are in the list below.",
    "rows": [
     {
      "who": "Pete Prisco",
@@ -1162,6 +1222,55 @@
      "bears": 35,
      "opp": 13,
      "url": "https://nflspinzone.com/2026-nfl-picks-score-predictions-for-every-game-in-week-14-01m99x7nyeq4/5"
+    },
+    {
+     "who": "Jeremy Bergman",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 38,
+     "opp": 14,
+     "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season"
+    },
+    {
+     "who": "Brooke Cersosimo",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 30,
+     "opp": 18,
+     "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season"
+    },
+    {
+     "who": "Gennaro Filice",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 40,
+     "opp": 14,
+     "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season"
+    },
+    {
+     "who": "Bobby Kownack",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 42,
+     "opp": 23,
+     "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season"
+    },
+    {
+     "who": "Dan Parr",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 34,
+     "opp": 12,
+     "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season"
+    },
+    {
+     "who": "Cameron Willey",
+     "outlet": "Stadium Rant",
+     "winner": "Bears",
+     "bears": 34,
+     "opp": 13,
+     "url": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-14-picks-164121990.html",
+     "via": "on Yahoo Sports"
     }
    ],
    "sources": [
@@ -1176,6 +1285,14 @@
     {
      "label": "NFL Spin Zone: Week 14 score predictions",
      "url": "https://nflspinzone.com/2026-nfl-picks-score-predictions-for-every-game-in-week-14-01m99x7nyeq4/5"
+    },
+    {
+     "label": "NFL.com: Week 14 picks from five editors",
+     "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season"
+    },
+    {
+     "label": "Stadium Rant, on Yahoo Sports: Week 14 picks",
+     "url": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-14-picks-164121990.html"
     }
    ]
   }
@@ -1285,25 +1402,15 @@
  ],
  "numbers_note": "Sources: ESPN team stats, the CBS Sports box score and Bears.com.",
  "injuries": {
-  "note": "Wednesday, Dec. 9, was the first practice day of Dolphins week. The Bears had not posted Wednesday's official participation report on their site or on NFL.com when we read both at about 5:15 PM ET, so the Wednesday column is blank and no one has a game status yet. What Ben Johnson said Wednesday: Josh Blackwell (ankle) will miss time, and the Bears may put him on injured reserve. The Athletic's Kevin Fishbain reported that Blackwell is out this week. Johnson hopes Kyler Gordon (shoulder) can play Sunday and said he is trending the right way. Safety Coby Bryant is close to returning to practice; see the injured reserve list. Colston Loveland (knee) should miss two to four weeks, likely closer to four, NFL Network's Mike Garafolo reported, per Bears On SI. The Bears waived cornerback Tyrique Stevenson on Tuesday. He was not on the injury report.",
+  "note": "Thursday, Dec. 10: two reports are out for Dolphins week, read on the Bears' injury report page at about 5:00 PM ET. Wednesday's was an estimate, because the Bears held a walkthrough. Kyler Gordon (shoulder) was a full participant both days after missing three games. D'Andre Swift (knee) is new to the report and was limited both days. Josh Blackwell (ankle) and Colston Loveland (knee) did not practice. Hayden Large, on injured reserve and designated to return, was a full participant both days. Caleb Williams and Darnell Wright are not on this week's report. Game status comes with Friday's final report. Ben Johnson said Wednesday that Blackwell will miss time and may go on injured reserve. The Bears' transactions page showed no move for him as of Thursday afternoon. Safety Coby Bryant is close to returning to practice; see the injured reserve list. Loveland should miss two to four weeks, likely closer to four, NFL Network's Mike Garafolo reported, per Bears On SI.",
   "rows": [
    {
     "player": "Josh Blackwell",
     "pos": "CB",
     "injury": "Ankle",
-    "status": "Hurt on a kickoff Sunday and left on a cart. Ben Johnson said Wednesday he will miss time, and the Bears may put him on injured reserve. The Athletic's Kevin Fishbain reported he is out this week. Isaac Yiadom was signed to help cover his special teams work.",
-    "wed": "-",
-    "thu": "-",
-    "fri": "-",
-    "game": "Not out yet"
-   },
-   {
-    "player": "Kyler Gordon",
-    "pos": "CB",
-    "injury": "Shoulder",
-    "status": "Has missed three straight games. Ben Johnson said Wednesday he hopes Gordon can play Sunday and that he is trending the right way. He was limited in practice Thursday and Friday before the Jaguars game.",
-    "wed": "-",
-    "thu": "-",
+    "status": "Has not practiced this week. Ben Johnson said Wednesday he will miss time, and the Bears may put him on injured reserve. The Athletic's Kevin Fishbain reported he is out this week. Isaac Yiadom was signed to help cover his special teams work.",
+    "wed": "DNP (est.)",
+    "thu": "DNP",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1311,29 +1418,29 @@
     "player": "Colston Loveland",
     "pos": "TE",
     "injury": "Knee (MCL sprain)",
-    "status": "Inactive Sunday. NFL Network's Mike Garafolo reported he should miss two to four weeks, likely closer to four, and is not expected to go on injured reserve, per Bears On SI. Ben Johnson expects him back this season.",
-    "wed": "-",
-    "thu": "-",
+    "status": "Has not practiced this week. NFL Network's Mike Garafolo reported he should miss two to four weeks, likely closer to four, and is not expected to go on injured reserve, per Bears On SI. Ben Johnson expects him back this season.",
+    "wed": "DNP (est.)",
+    "thu": "DNP",
     "fri": "-",
     "game": "Not out yet"
    },
    {
-    "player": "Caleb Williams",
-    "pos": "QB",
-    "injury": "Right middle finger (ligament)",
-    "status": "Played every snap Sunday with the finger taped. He says it does not hurt. Ben Johnson said Monday that he threw it well all week.",
-    "wed": "-",
-    "thu": "-",
+    "player": "D'Andre Swift",
+    "pos": "RB",
+    "injury": "Knee",
+    "status": "New to the report this week. Limited both days. Behind him are Kyle Monangai, Roschon Johnson and Salvon Ahmed, per Bleacher Nation.",
+    "wed": "Limited (est.)",
+    "thu": "Limited",
     "fri": "-",
     "game": "Not out yet"
    },
    {
-    "player": "Darnell Wright",
-    "pos": "RT",
-    "injury": "Calf",
-    "status": "Was questionable for the Jaguars game and was active, per the Sun-Times.",
-    "wed": "-",
-    "thu": "-",
+    "player": "Kyler Gordon",
+    "pos": "CB",
+    "injury": "Shoulder",
+    "status": "Full participant both days after missing three straight games. Ben Johnson said Wednesday he hopes Gordon can play Sunday and that he is trending the right way.",
+    "wed": "Full (est.)",
+    "thu": "Full",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1341,21 +1448,37 @@
     "player": "Hayden Large",
     "pos": "TE",
     "injury": "Abdomen",
-    "status": "On injured reserve, designated to return. He practiced in full before the Jaguars game but was not activated.",
-    "wed": "-",
-    "thu": "-",
+    "status": "On injured reserve, designated to return. Full participant both days. The Bears have to activate him before he can play.",
+    "wed": "Full (est.)",
+    "thu": "Full",
     "fri": "-",
     "game": "Not out yet"
    }
   ],
   "sources": [
    {
-    "label": "Bears.com injury report (Week 14 not posted at 5:15 PM ET, Dec. 9)",
+    "label": "Bears.com injury report, Week 14 (read Thursday, Dec. 10, 5:00 PM ET)",
     "url": "https://www.chicagobears.com/team/injury-report/"
    },
    {
     "label": "NFL.com injuries, Week 14",
     "url": "https://www.nfl.com/injuries/"
+   },
+   {
+    "label": "Bears Wire, on Yahoo Sports: Thursday injury report for both teams",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-dolphins-thursday-injury-report-210735135.html"
+   },
+   {
+    "label": "NBC Chicago: Thursday report, and Wednesday's walkthrough",
+    "url": "https://www.nbcchicago.com/news/local/chicago-bears-injury-report-stays-the-same-as-preps-for-dolphins-continue/4027930/"
+   },
+   {
+    "label": "Bleacher Nation: Thursday report (Gordon, Swift, Large)",
+    "url": "https://www.bleachernation.com/bears/2026/12/10/bears-injury-report-48/"
+   },
+   {
+    "label": "Bears.com transactions",
+    "url": "https://www.chicagobears.com/team/transactions/"
    },
    {
     "label": "Sun-Times: Wednesday practice report (Gordon, Bryant)",
@@ -1442,6 +1565,22 @@
  "roster": {
   "title": "Roster moves and team news",
   "items": [
+   {
+    "text": "Thursday, Dec. 10, Bears.com: Caleb Williams is the Bears' club winner of the 2026 Walter Payton NFL Man of the Year Award. Each team names one. Fans can vote for him in the Nationwide Charity Challenge at NFL.com/ManOfTheYear.",
+    "url": "https://www.chicagobears.com/news/caleb-williams-named-bears-2026-walter-payton-man-of-the-year-club-winner"
+   },
+   {
+    "text": "Thursday, Dec. 10: no roster moves since Tuesday on the Bears' transactions page. Josh Blackwell has not been put on injured reserve.",
+    "url": "https://www.chicagobears.com/team/transactions/"
+   },
+   {
+    "text": "Wednesday, Dec. 9, Bears.com: Caleb Williams and Rome Odunze on their friendship, and how it shows up on scramble plays. Larry Mayer's notebook also has Coby Bryant getting close, and Cam Lewis and Clark Phillips III stepping up.",
+    "url": "https://www.chicagobears.com/news/rapport-between-caleb-williams-rome-odunze-paying-on-field-dividends"
+   },
+   {
+    "text": "Wednesday, Dec. 9, Bears.com: the Bears gave a longtime fan from England two Super Bowl tickets. He has followed the team since 1984, and they surprised him on the field at the Saints game on Nov. 22.",
+    "url": "https://www.chicagobears.com/news/bears-honor-uk-superfan-martin-haig-with-super-bowl-surprise"
+   },
    {
     "text": "Wednesday, Dec. 9: Tyrique Stevenson went unclaimed on waivers, ESPN's Adam Schefter reported, so he is a free agent. NFL Trade Rumors notes his $3.674 million salary may be why no team put in a claim.",
     "url": "https://nfltraderumors.co/former-bears-cb-tyrique-stevenson-wasnt-claimed/"
@@ -1536,6 +1675,22 @@
    }
   ],
   "sources": [
+   {
+    "label": "Bears.com: Caleb Williams, Walter Payton Man of the Year club winner",
+    "url": "https://www.chicagobears.com/news/caleb-williams-named-bears-2026-walter-payton-man-of-the-year-club-winner"
+   },
+   {
+    "label": "Bears.com transactions",
+    "url": "https://www.chicagobears.com/team/transactions/"
+   },
+   {
+    "label": "Bears.com: Williams and Odunze",
+    "url": "https://www.chicagobears.com/news/rapport-between-caleb-williams-rome-odunze-paying-on-field-dividends"
+   },
+   {
+    "label": "Bears.com: Super Bowl tickets for a fan from England",
+    "url": "https://www.chicagobears.com/news/bears-honor-uk-superfan-martin-haig-with-super-bowl-surprise"
+   },
    {
     "label": "Bears.com: roster moves, Dec. 8",
     "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-december-8-2026"
@@ -2254,6 +2409,11 @@
  "question": "What is your final score for Bears at Dolphins, and which player prop would you bet a sandwich on? Reply to this email.",
  "archive": [
   [
+   "2026-12-10",
+   "Thu Dec 10: Kyler Gordon is back at full practice, and D'Andre Swift's knee is on the report.",
+   "Week 14 at Dolphins"
+  ],
+  [
    "2026-12-09",
    "Wed Dec 9: Ben Johnson says cutting Tyrique Stevenson was best for both sides.",
    "Week 14 at Dolphins"
@@ -2310,10 +2470,35 @@
   ]
  ],
  "hq_url": "https://lakefrontgridiron.com",
- "countdown": "Dolphins in 4 days",
- "countdown_days": "4 days",
+ "countdown": "Dolphins in 3 days",
+ "countdown_days": "3 days",
  "countdown_label": "at Dolphins, Sunday Dec. 13, 1:00 PM ET",
  "quick_hits": [
+  {
+   "who": "Bears Wire",
+   "text": "Thursday's injury report: Kyler Gordon was a full participant for the second straight day. D'Andre Swift is new to the report with a knee injury and was limited both days. Colston Loveland and Josh Blackwell did not practice. Wednesday's report was an estimate.",
+   "url": "https://sports.yahoo.com/nfl/articles/bears-dolphins-thursday-injury-report-210735135.html"
+  },
+  {
+   "who": "Bears.com",
+   "text": "Caleb Williams is the Bears' club winner of the 2026 Walter Payton NFL Man of the Year Award. His Caleb Cares foundation works on bullying prevention and mental health awareness with kids in Chicago, Los Angeles and Washington, D.C. He buys at least 50 tickets to every home game for local students.",
+   "url": "https://www.chicagobears.com/news/caleb-williams-named-bears-2026-walter-payton-man-of-the-year-club-winner"
+  },
+  {
+   "who": "Dolphins Wire",
+   "text": "Malik Willis was limited again on Thursday. Running back Ollie Gordon II, right tackle Austin Jackson and receiver Jared Wayne did not practice. The final reports, with game status, come Friday.",
+   "url": "https://sports.yahoo.com/nfl/articles/dolphins-no-news-second-week-212535002.html"
+  },
+  {
+   "who": "Bears.com",
+   "text": "Caleb Williams on Rome Odunze: \"That's my guy.\" They trade memes and go to dinner, and Williams says a close friend is easier to read on the field. Both touchdowns Sunday came on plays the two made up after Williams scrambled.",
+   "url": "https://www.chicagobears.com/news/rapport-between-caleb-williams-rome-odunze-paying-on-field-dividends"
+  },
+  {
+   "who": "NFL.com",
+   "text": "All five NFL.com editors pick the Bears on Sunday. Their scores run from 30-18 to 42-23.",
+   "url": "https://www.nfl.com/news/nfl-picks-week-14-2026-nfl-season"
+  },
   {
    "who": "Ben Johnson, Wednesday",
    "text": "On waiving Tyrique Stevenson: he called it \"the best thing for both the team and the player.\" He said Stevenson did not ask to be released and now has a chance to play somewhere else.",
@@ -2407,7 +2592,7 @@
     "player": "Hayden Large",
     "pos": "TE",
     "injury": "Abdomen",
-    "back": "Designated to return. He practiced in full before the Jaguars game but was not activated and stays on injured reserve."
+    "back": "Designated to return on Dec. 1. He was a full participant Wednesday and Thursday and stays on injured reserve until the Bears activate him."
    },
    {
     "player": "Zavier Scott",
@@ -2459,6 +2644,10 @@
    }
   ],
   "sources": [
+   {
+    "label": "Bears.com injury report, Week 14",
+    "url": "https://www.chicagobears.com/team/injury-report/"
+   },
    {
     "label": "Sun-Times: Coby Bryant close to a practice return",
     "url": "https://chicago.suntimes.com/bears/2026/12/09/bears-practice-report-coby-bryant-close-to-practice-return-kyler-gordon-shoulder-nfl"
@@ -3531,7 +3720,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Wed Dec 9, 5:16 PM ET",
+ "updated_label": "Thu Dec 10, 5:15 PM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -3678,12 +3867,16 @@
  },
  "slobby": {
   "title": "Slobby's corner",
-  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Monday evening he posted a new 2-minute video, Every NFL Team Reacts to Week 13, another meeting of his Council of 32. Earlier Monday he posted the 12-minute Every NFC North Team Reacts to Week 13.",
-  "url": "https://youtu.be/dKIe1PRGTGc",
+  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Wednesday evening he posted the 12-minute episode for Week 13, A Storm Is Coming. Earlier in the week he posted Every NFL Team Reacts to Week 13 and Every NFC North Team Reacts to Week 13.",
+  "url": "https://youtu.be/AC62RJGNeFk",
   "link_text": "Watch the episode",
   "buttons": [
    {
-    "text": "New: Every NFL Team Reacts to Week 13 (2 min)",
+    "text": "New: The Four Families, Week 13: A Storm Is Coming (12 min)",
+    "url": "https://www.youtube.com/watch?v=AC62RJGNeFk"
+   },
+   {
+    "text": "Every NFL Team Reacts to Week 13 (2 min)",
     "url": "https://www.youtube.com/watch?v=dKIe1PRGTGc"
    },
    {
@@ -3828,59 +4021,59 @@
  "trending_title": "Most watched",
  "fresh": {
   "title": "Fresh from your channels",
-  "note": "The newest Bears upload from each channel you follow, read on YouTube Wednesday at about 5:00 PM ET. Press conferences have their own tab.",
+  "note": "The newest Bears upload from each channel you follow, read on YouTube Thursday at about 5:00 PM ET. Press conferences have their own tab.",
   "items": [
    {
-    "title": "What we learned from Week 13",
+    "title": "Caleb Williams: 2026 Chicago Bears Walter Payton Man of the Year club winner",
     "channel": "Chicago Bears",
-    "url": "https://www.youtube.com/watch?v=vpdTJ69QuQY",
-    "note": "5,600 views. 41 minutes, posted Tuesday morning. The Bears, etc. podcast: Ben Johnson joins Jeff Joniak and Tom Thayer to go over the win."
+    "url": "https://www.youtube.com/watch?v=oCIOLtWjixg",
+    "note": "9,500 views. 2 minutes, posted Thursday late morning. The team's video of the announcement."
    },
    {
-    "title": "Secondary shuffle: Coby Bryant 'getting close,' plus the latest on Tyrique Stevenson's departure",
+    "title": "How Ben Johnson changed the culture in Chicago",
     "channel": "CHGO",
-    "url": "https://www.youtube.com/watch?v=y_A8kAIHASo",
-    "note": "7,900 views. 60 minutes, streamed Wednesday afternoon. The CHGO Bears podcast with Adam Hoge and Mark Carman, after Ben Johnson spoke at Halas Hall."
+    "url": "https://www.youtube.com/watch?v=l0gPBiTU52c",
+    "note": "3,300 views. 69 minutes, streamed Thursday afternoon. The Brick by Brick podcast. Today's video, the Cole Kmet interview, is also CHGO's."
    },
    {
-    "title": "Rams and Jaguars drop, Vikings and Lions rise, and are the Bears or 49ers the best team entering Week 14?",
+    "title": "Cowboys 'hanging by a thread,' and will the 49ers, Chiefs or Bears be atop Nick's Tiers?",
     "channel": "First Things First",
-    "url": "https://www.youtube.com/watch?v=1FrQYfRposg",
-    "note": "265,000 views. 27 minutes, posted Tuesday evening. Danny Parkins ranks his top ten teams with Nick Wright, Chris Broussard and Kevin Wildes."
+    "url": "https://www.youtube.com/watch?v=vzpGa1eOmog",
+    "note": "301,000 views. 17 minutes, posted Wednesday evening. Nick Wright's weekly tiers, plus the Cowboys."
    },
    {
-    "title": "Jaguars vs. Bears: a potential Super Bowl preview",
+    "title": "Bold Week 14 preview and game predictions",
     "channel": "NFC North Roundtable",
-    "url": "https://www.youtube.com/watch?v=JpJfaDx-IEk",
-    "note": "1,900 views. 7 minutes, posted Saturday afternoon."
+    "url": "https://www.youtube.com/watch?v=CyGiF5fdwHg",
+    "note": "4,000 views. 13 minutes, posted Thursday late morning."
    },
    {
-    "title": "Bears make 3 new signings after the Stevenson release: 2 former Bears re-signed, plus a veteran offensive lineman",
+    "title": "Great news for the Bears' offense around Hayden Large, plus Rome Odunze and a big NFL award for Caleb",
     "channel": "Just Another Year Chicago",
-    "url": "https://www.youtube.com/watch?v=7277LPKoxps",
-    "note": "19,000 views. 10 minutes, posted Wednesday late morning. The title is the channel's.",
+    "url": "https://www.youtube.com/watch?v=ILzVnyj_I80",
+    "note": "12,000 views. 10 minutes, posted Thursday late morning. The title is the channel's.",
     "crowd": {
-     "n": 38,
-     "line": "Fans like that Ryan Poles is still adding depth, and a few are glad to see Jamree Kromah back. One hopes it means Coby Bryant returns soon. One admits to a little worry about Miami, given the Bears' history against the Dolphins.",
-     "show_line": "24 answered the host's call to type a cheer. None complained.",
-     "bears_pos": 12,
+     "n": 36,
+     "line": "Congratulations for Caleb Williams on his Walter Payton Man of the Year nod, from nearly everyone who wrote more than a cheer. A few feel good about Sunday, and one wants 250 rushing yards in Miami.",
+     "show_line": "14 answered the host's call to type a cheer. None complained.",
+     "bears_pos": 21,
      "bears_neg": 0,
      "show_pos": 0,
      "show_neg": 0
     }
    },
    {
-    "title": "Austin Booker contract extension? Chicago Bears rumors are heating up",
+    "title": "Chicago Bears rumors: Rome Odunze and Jaylon Johnson contract extensions?",
     "channel": "Bears Now",
-    "url": "https://www.youtube.com/watch?v=DE8sXENb2Fk",
-    "note": "13,000 views. 13 minutes, posted Wednesday late morning. The title is the channel's.",
+    "url": "https://www.youtube.com/watch?v=QotJpQNq-Sg",
+    "note": "13,000 views. 18 minutes, posted Thursday late morning. The title is the channel's.",
     "crowd": {
-     "n": 36,
-     "line": "Extend Austin Booker, said nearly everyone who answered. Several want Montez Sweat kept too. One worries about paying all the young stars at once, and one says Booker needs another half season first.",
-     "show_line": "None of the 36 was about the show itself.",
-     "bears_pos": 25,
+     "n": 40,
+     "line": "Extend Rome Odunze, said most who answered. A few would wait a year or use his fifth-year option first. The crowd is cooler on a new deal for Jaylon Johnson.",
+     "show_line": "1 credited the host for calling it. 2 noted it was recorded before Tyrique Stevenson was cut.",
+     "bears_pos": 14,
      "bears_neg": 1,
-     "show_pos": 0,
+     "show_pos": 1,
      "show_neg": 0
     }
    },
@@ -3891,10 +4084,10 @@
     "note": "Brand new: 458 views when read. 50 minutes, posted Wednesday at about 4:00 PM ET. The channel's Bears podcast, with Pat The Designer and John Jurkovic."
    },
    {
-    "title": "Clay Harbor is impressed with Austin Booker, Clark Phillips III and the Bears defense",
+    "title": "Danny Parkins: the Bears can beat anyone, and the Dolphins 'aren't a real team'",
     "channel": "104.3 The Score",
-    "url": "https://www.youtube.com/watch?v=mRO4CTYE-GM",
-    "note": "Brand new: 792 views when read. 28 minutes, posted Wednesday at about 3:50 PM ET. From the Rahimi & Grote Show."
+    "url": "https://www.youtube.com/watch?v=7wR1cMfMej0",
+    "note": "Brand new: 1,600 views when read. 16 minutes, posted Thursday at about 3:20 PM ET. From the Rahimi & Grote Show."
    }
   ]
  },
@@ -3926,6 +4119,26 @@
   "title": "The Huddle",
   "items": [
    {
+    "name": "Craig",
+    "kind": "Score guess",
+    "text": "Bears 31, Dolphins 10."
+   },
+   {
+    "name": "Derek",
+    "kind": "Score guess",
+    "text": "Bears 24, Dolphins 13. Bears play down to their opponent."
+   },
+   {
+    "name": "Nicholas",
+    "kind": "Score guess",
+    "text": "Bears 34, Dolphins 13."
+   },
+   {
+    "name": "Ethan",
+    "kind": "Score guess",
+    "text": "Bears 37, Dolphins 6. To Derek: You're not wrong. That what the score should be tho."
+   },
+   {
     "name": "Derek",
     "kind": "Take",
     "text": "Would rather be the 5th or 6th seed for wild card weekend. Do have to consider home field advantage during the division round, however."
@@ -3951,7 +4164,7 @@
  },
  "fans": {
   "title": "Fan reactions",
-  "note": "From Sunday's 27-9 win over the Jaguars at Soldier Field, and the fans' week since. The Bears fan sections are updated through the week. The newest fan comments were read Wednesday, Dec. 9. TikTok and Instagram have not been read since Sunday night, so the TikTok counts are from then.",
+  "note": "From Sunday's 27-9 win over the Jaguars at Soldier Field, and the fans' week since. The Bears fan sections are updated through the week. The newest fan comments were read Thursday, Dec. 10. TikTok and Instagram have not been read since Sunday night, so the TikTok counts are from then.",
   "celebrate": {
    "title": "Bears fans celebrating",
    "note": "Most viewed first. YouTube counts were read Tuesday, Dec. 8, and the newest clip's on Wednesday. TikTok counts were read Sunday night.",
@@ -3996,8 +4209,26 @@
   },
   "posts": {
    "title": "What fans are saying",
-   "note": "From YouTube, newest first. The first three were read Wednesday, Dec. 9, the next three Tuesday, Dec. 8, and the last two Monday, Dec. 7. A YouTube link opens the video, and the comment is under it.",
+   "note": "From YouTube, newest first. The first three were read Thursday, Dec. 10, the next three Wednesday, Dec. 9, and the last two Tuesday, Dec. 8. A YouTube link opens the video, and the comment is under it.",
    "items": [
+    {
+     "who": "A Bears fan in the comments on CHGO's Cole Kmet interview",
+     "text": "On the tight end, out since October: \"Cole is the definition of a Chicago Bear.\"",
+     "url": "https://www.youtube.com/watch?v=PSIBNzETNh4",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "A Bears fan in the comments on Just Another Year Chicago",
+     "text": "On Kyler Gordon and Coby Bryant: \"getting healthy just in time for a SUPER BOWL RUN\"",
+     "url": "https://www.youtube.com/watch?v=5Hvn8pExjMU",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "A Bears fan in the comments on the Bears' Man of the Year video",
+     "text": "On Caleb Williams' nomination: \"Bring home the Walter Payton award back to Chicago!\"",
+     "url": "https://www.youtube.com/watch?v=oCIOLtWjixg",
+     "link_text": "See it on YouTube"
+    },
     {
      "who": "A Bears fan in the comments on Ben Johnson's Wednesday press conference",
      "text": "On the head coach's new look: \"PLAYOFF BEARD ACTIVATED\"",
@@ -4027,28 +4258,22 @@
      "text": "On the pass rusher fans want paid: \"PRESSURE COOKER BOOKER! Extend the man!\"",
      "url": "https://www.youtube.com/watch?v=JpPtDcM2two",
      "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on 104.3 The Score",
-     "text": "On whether Miami is a trap game: \"There are no traps for a team that stays focused.\"",
-     "url": "https://www.youtube.com/watch?v=ckrHaO2bY8U",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on Pro Football Talk",
-     "text": "On trailing 9-0: \"the Bears were playing with their food.\"",
-     "url": "https://www.youtube.com/watch?v=GZJoL_KFh5A",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on Bears Now",
-     "text": "Has a new name for the Bears' top receiver: \"Rome O'Doomsday!\"",
-     "url": "https://www.youtube.com/watch?v=E9JlbNFpysI",
-     "link_text": "See it on YouTube"
     }
    ]
   },
   "sources": [
+   {
+    "label": "CHGO: Cole Kmet with Hoge and Jahns (YouTube comments, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=PSIBNzETNh4"
+   },
+   {
+    "label": "Just Another Year Chicago: Coby Bryant and Kyler Gordon (YouTube comments, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=5Hvn8pExjMU"
+   },
+   {
+    "label": "Chicago Bears: Walter Payton Man of the Year video (YouTube comments, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=oCIOLtWjixg"
+   },
    {
     "label": "Chicago Bears: Ben Johnson's Wednesday press conference (comments)",
     "url": "https://www.youtube.com/watch?v=m-r1pfFl17c"
@@ -4144,11 +4369,25 @@
   "note": "Coaches and players at the podium this game week, from the Bears' official YouTube channel. Several go up each week after practice. Newest first.",
   "items": [
    {
+    "day": "Thursday, Dec 10: at Halas Hall",
+    "title": "Dennis Allen, Press Taylor and Richard Hightower on the matchup with the Dolphins",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=dnV-dlzAmjU",
+    "note": "The three coordinators. 33 minutes, 8,700 views."
+   },
+   {
+    "day": "Wednesday, Dec 9: at Halas Hall",
+    "title": "Caleb Williams on sticking to his routine and showing up for teammates",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=pIuD_2BWdU0",
+    "note": "Quarterback. 14 minutes, 46,000 views."
+   },
+   {
     "day": "Wednesday, Dec 9: at Halas Hall",
     "title": "Ben Johnson on secondary depth",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=m-r1pfFl17c",
-    "note": "Head coach. 14 minutes, 26,000 views.",
+    "note": "Head coach. 14 minutes, 64,000 views.",
     "crowd": {
      "n": 32,
      "line": "Fans liked how he talked about a 1-11 opponent and trust him to have the team ready. Several wished Tyrique Stevenson well. The new beard got votes too.",
@@ -4164,7 +4403,7 @@
     "title": "Ben Johnson reviews the win over the Jaguars",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=IC2rV4WXaU4",
-    "note": "Head coach. 14 minutes, 80,000 views. By video from Halas Hall.",
+    "note": "Head coach. 14 minutes, 81,000 views. By video from Halas Hall.",
     "crowd": {
      "n": 35,
      "line": "Fans trust the coach completely. The one football worry is the blitz: a few want it fixed before the playoffs, and one is fuming that the Bears are not making teams pay for it.",
@@ -4180,7 +4419,7 @@
     "title": "Caleb Williams on the Week 13 win over the Jaguars",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=AsURZyiX_Ow",
-    "note": "Quarterback. 7 minutes, 28,000 views."
+    "note": "Quarterback. 7 minutes, 29,000 views."
    },
    {
     "day": "Sunday, Dec 6: after the Jaguars game",
@@ -4203,7 +4442,7 @@
     "title": "Rome Odunze on his 2-touchdown, 129-yard game against the Jaguars",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=v7-QHq4oW84",
-    "note": "Receiver. 3 minutes, 15,000 views."
+    "note": "Receiver. 3 minutes, 16,000 views."
    }
   ],
   "sources": [
@@ -4215,19 +4454,19 @@
  },
  "qb": {
   "title": "Caleb Williams on film",
-  "note": "Film breakdowns of the Jaguars game, most watched first. More are posted through the week. Views read Wednesday, Dec. 9.",
+  "note": "Film breakdowns of the Jaguars game, most watched first. More are posted through the week. Views read Thursday, Dec. 10.",
   "items": [
-   {
-    "title": "This Is What Makes Caleb Williams DIFFERENT | Week 13 Film Analysis",
-    "channel": "All Things QB, hosted by Tim Jenkins",
-    "url": "https://www.youtube.com/watch?v=XqsbBls0x1A",
-    "note": "33 minutes, 29,704 views."
-   },
    {
     "title": "NOBODY Realizes What Caleb Williams Is Becoming… | Bears QB Film Breakdown",
     "channel": "Chase Daniel",
     "url": "https://www.youtube.com/watch?v=iD-tHE4fgqE",
-    "note": "16 minutes, 24,742 views. Posted Wednesday. The former NFL quarterback goes through the All-22 film, per the description."
+    "note": "16 minutes, 51,497 views. Posted Wednesday. The former NFL quarterback goes through the All-22 film, per the description."
+   },
+   {
+    "title": "This Is What Makes Caleb Williams DIFFERENT | Week 13 Film Analysis",
+    "channel": "All Things QB, hosted by Tim Jenkins",
+    "url": "https://www.youtube.com/watch?v=XqsbBls0x1A",
+    "note": "33 minutes, 31,104 views."
    }
   ]
  },
@@ -4318,32 +4557,52 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 159 Bears fan comments and 60 Dolphins fan comments under the newest videos, read through Wednesday at 5:05 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 186 Bears fan comments and 24 Dolphins fan comments under the newest videos, read through Thursday at 5:05 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "I’m not used to winning like this… this is good for my mental health",
-   "who": "A Bears fan, in the comments on the NFL's Bears-Dolphins preview",
-   "url": "https://www.youtube.com/watch?v=NseCQjzeUik",
+   "text": "Kmet has earned that Super Bowl ring",
+   "who": "A Bears fan, in the comments on CHGO's Cole Kmet interview",
+   "url": "https://www.youtube.com/watch?v=PSIBNzETNh4",
    "link_text": "See it on YouTube"
   },
   "bears": {
    "title": "What Bears fans are saying",
-   "mood": "Mostly behind the decision to release Tyrique Stevenson, a little nervous about cornerback depth, and expecting a blowout in Miami.",
+   "mood": "Happy: glad to see Kyler Gordon at full practice, missing Cole Kmet, and proud of Caleb Williams.",
    "themes": [
     {
-     "title": "Behind the Stevenson move, with a few worries",
-     "text": "Most of the fans we heard from back the decision to release Tyrique Stevenson and credit rookie Malik Muhammad for taking the job. Many wished Stevenson well. A loud minority asked why the Bears would give up depth at cornerback before the playoffs, and a few guessed there is more to the story. Several hope it means Coby Bryant is close to coming back.",
+     "title": "Getting healthy at the right time",
+     "text": "The crowd cheered Kyler Gordon's full practices and the word that Coby Bryant is close. Several see the secondary whole again for the playoff push. A few said not to rush Bryant, and one wondered why a practice is worth celebrating. One noticed D'Andre Swift's knee on the report.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=cfVjsuI9yPw",
-       "text": "CHGO's emergency podcast (comments)"
+       "url": "https://www.youtube.com/watch?v=uksbIf3rolM",
+       "text": "Bears Now on Wednesday's news (comments)"
       },
       {
-       "url": "https://www.youtube.com/watch?v=hz0-dAheAcY",
-       "text": "Bears Now on the release (comments)"
+       "url": "https://www.youtube.com/watch?v=5Hvn8pExjMU",
+       "text": "Just Another Year Chicago on Bryant and Gordon (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Missing Cole Kmet",
+     "text": "Under the CHGO interview, fans called Cole Kmet the definition of a Bear and said he has earned a ring. Many wished him a fast recovery. Several were moved that Ben Johnson FaceTimes him before games. Under Caleb Williams' press conference, one said the run game misses his blocking.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=PSIBNzETNh4",
+       "text": "CHGO's Cole Kmet interview (comments)"
       },
       {
-       "url": "https://www.youtube.com/watch?v=m-r1pfFl17c",
-       "text": "Ben Johnson's Wednesday press conference (comments)"
+       "url": "https://www.youtube.com/watch?v=pIuD_2BWdU0",
+       "text": "Caleb Williams' Wednesday press conference (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Pay Rome Odunze. Wait on Jaylon Johnson.",
+     "text": "Asked whether the Bears should extend Rome Odunze, most who answered said yes. A few would wait a year or use his fifth-year option first, and one floated a trade. The crowd was cooler on a new deal for Jaylon Johnson: several want to see more than one big game.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=QotJpQNq-Sg",
+       "text": "Bears Now on the extensions (comments)"
       }
      ]
     },
@@ -4362,42 +4621,6 @@
       {
        "url": "https://www.youtube.com/watch?v=7277LPKoxps",
        "text": "Just Another Year Chicago on the signings (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Pay Austin Booker",
-     "text": "Asked whether the Bears should extend Austin Booker, nearly everyone who answered said yes, and soon. Several want Clark Phillips III kept too, and one called him the insurance policy the secondary needs. Fans also like rookie Dillon Thieneman.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=JpPtDcM2two",
-       "text": "Just Another Year Chicago on Booker and Thieneman (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=ckrHaO2bY8U",
-       "text": "104.3 The Score with Brad Biggs (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=JyFztNtmYjk",
-       "text": "Just Another Year Chicago on the cornerback change (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Fix the blitz",
-     "text": "The one worry the crowd kept coming back to on Monday was the blitz. After Ben Johnson said the Bears have not made teams pay for it, a few fans said to get it cleaned up before the playoffs. One suggested quick slants. Another is fuming that the offense takes the sack when a throw is there.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=IC2rV4WXaU4",
-       "text": "Ben Johnson's Monday press conference (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=RYZ1hzuwY1E",
-       "text": "the Ben Johnson Coaches Show (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=E9JlbNFpysI",
-       "text": "Bears Now's overreactions (comments)"
       }
      ]
     }
@@ -4493,24 +4716,32 @@
     "pos": 99,
     "neg": 14,
     "mixed": 46
+   },
+   {
+    "day": "Thu, Dec 10",
+    "line": "The most upbeat day since Sunday: the crowd cheered Kyler Gordon's full practices, sent good wishes to Cole Kmet and congratulated Caleb Williams. The one debate was whether to pay Rome Odunze now.",
+    "n": 186,
+    "pos": 160,
+    "neg": 6,
+    "mixed": 20
    }
   ],
   "words": [
    {
     "w": "Caleb Williams",
-    "n": 144
+    "n": 184
    },
    {
     "w": "Rome Odunze",
-    "n": 78
+    "n": 95
    },
    {
     "w": "Jaylon Johnson",
-    "n": 77
+    "n": 84
    },
    {
     "w": "Tyrique Stevenson",
-    "n": 61
+    "n": 65
    },
    {
     "w": "Jaguars",
@@ -4518,19 +4749,55 @@
    },
    {
     "w": "Ben Johnson",
+    "n": 59
+   },
+   {
+    "w": "Super Bowl",
     "n": 50
    },
    {
     "w": "the rain",
     "n": 45
-   },
-   {
-    "w": "Super Bowl",
-    "n": 43
    }
   ],
-  "words_note": "Counted across the 1,897 comments read this game week. Ben Johnson's count starts Monday, and Tyrique Stevenson's starts Wednesday.",
+  "words_note": "Counted across the 2,226 comments read this game week. Ben Johnson's count starts Monday, and Tyrique Stevenson's starts Wednesday.",
   "sources": [
+   {
+    "label": "CHGO: Cole Kmet with Hoge and Jahns (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=PSIBNzETNh4"
+   },
+   {
+    "label": "Chicago Bears: Caleb Williams' Wednesday press conference (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=pIuD_2BWdU0"
+   },
+   {
+    "label": "Bears Now: Wednesday's news (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=uksbIf3rolM"
+   },
+   {
+    "label": "Bears Now: Odunze and Johnson extensions (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=QotJpQNq-Sg"
+   },
+   {
+    "label": "Just Another Year Chicago: Bryant and Gordon (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=5Hvn8pExjMU"
+   },
+   {
+    "label": "Just Another Year Chicago: Hayden Large and the award (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=ILzVnyj_I80"
+   },
+   {
+    "label": "Chicago Bears: Walter Payton Man of the Year video (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=oCIOLtWjixg"
+   },
+   {
+    "label": "Chicago Bears: the coordinators' press conference (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=dnV-dlzAmjU"
+   },
+   {
+    "label": "Dolphins Today: Malik Willis, Ollie Gordon II and Chop Robinson (YouTube, Dec 10)",
+    "url": "https://www.youtube.com/watch?v=2PJjODwLe2Y"
+   },
    {
     "label": "CHGO: Bears emergency podcast on Tyrique Stevenson (YouTube, Dec 9)",
     "url": "https://www.youtube.com/watch?v=cfVjsuI9yPw"
@@ -4895,7 +5162,16 @@
   "note": "Chris's pick. The Cole Kmet interview starts about 4 minutes in and runs about 40 minutes; the rest of the show previews the Dolphins game. Posted Thursday morning.",
   "why": "Cole Kmet talks for about 40 minutes about the right knee he hurt against the Patriots on Oct. 22. CHGO's Adam Hoge and Adam Jahns recorded it with him Wednesday night. He covers the surgery and rehab in Los Angeles, staying close to the team from afar, and why he still thinks this team can win a Super Bowl.",
   "picked": "2026-12-10",
-  "chris_pick": true
+  "chris_pick": true,
+  "crowd": {
+   "n": 45,
+   "line": "Kind words for Cole Kmet from nearly everyone. Fans called him the definition of a Bear, wished him a fast recovery and said he has earned a ring. Several were moved that Ben Johnson FaceTimes him before games.",
+   "show_line": "5 thanked the hosts for the interview. 2 wished they had asked more about the injury itself.",
+   "bears_pos": 27,
+   "bears_neg": 2,
+   "show_pos": 5,
+   "show_neg": 2
+  }
  },
  "gus": {
   "title": "The Last Honk: Gus on Bears 27, Jaguars 9",
@@ -4906,164 +5182,6 @@
    "src": "media/gus-2026-12-06.mp4"
   },
   "poster": "media/gus-2026-12-06.jpg"
- },
- "_new": {
-  "date": "2026-12-09",
-  "on": true,
-  "since": "Mon, Dec 7",
-  "keys": [
-   "coach|29c1646cac",
-   "coach|92d0b029bd",
-   "coach|babd76d772",
-   "coach|daf861c1e8",
-   "coach|f2eec573c9",
-   "daily_video|2e2365b0be",
-   "fan_pulse.bears.themes|160458cd60",
-   "fan_pulse.bears.themes|7e0894284f",
-   "fan_pulse.bears.themes|d43f095119",
-   "fan_pulse.opp.themes|a136fac771",
-   "fan_pulse.quote|bcceac4796",
-   "fan_pulse.trend|a8bf79eaca",
-   "fan_pulse.trend|c81a031992",
-   "fans.celebrate.items|3a5ae1fcd8",
-   "fans.posts.items|77d1aa2e66",
-   "fans.posts.items|8b50932e1f",
-   "fans.posts.items|93003f1ef7",
-   "fans.posts.items|94c67851d1",
-   "fans.posts.items|e3f16f3775",
-   "fans.posts.items|f4c2a8a7af",
-   "fresh.items|2d6cea639a",
-   "fresh.items|4b39322af9",
-   "fresh.items|69465b7241",
-   "fresh.items|98072bd3de",
-   "fresh.items|9c2ab07465",
-   "fresh.items|ee108e79c6",
-   "fresh.items|f8d73ab1d7",
-   "fun|dd1dc70b9e",
-   "huddle.items|0d1217fa7c",
-   "huddle.items|9ae1fea5a6",
-   "huddle.items|ba76ce7ec2",
-   "injuries.rows|844d832f2f",
-   "injuries.rows|b1b5240272",
-   "injuries.rows|b2620c2b26",
-   "ir.rows|454a2b5bb0",
-   "next_game.analysis|d678c1a528",
-   "next_game.experts.rows|3099c2ef62",
-   "next_game.experts.rows|d2dd365f9e",
-   "next_game.experts.rows|f69ad9989a",
-   "next_game.keys|c376ae7716",
-   "next_game.line|8d65e99f75",
-   "next_game.line|8f6ddbee36",
-   "next_game.line|ce58427243",
-   "next_game.line|e601faeef6",
-   "next_game.opp_injuries.rows|1f7fa5d558",
-   "next_game.opp_injuries.rows|4b0fa79402",
-   "next_game.opp_injuries.rows|e31480863d",
-   "next_game.opp_injuries.rows|ec4557a607",
-   "next_game.opp_ir.rows|2b423ee972",
-   "next_game.opp_ir.rows|6d0abb963f",
-   "next_game.opp_ir.rows|83f3eb0de3",
-   "next_game.opp_ir.rows|bd589f2b62",
-   "next_game.opp_ir.rows|d6348c48f2",
-   "next_game.opp_ir.rows|dc96f9bfa9",
-   "next_game.opp_leaders.rows|1e9c87483d",
-   "next_game.opp_leaders.rows|5b5d1c6058",
-   "next_game.picks|83f39cdbaf",
-   "next_game.picks|a80593be54",
-   "next_game.picks|b2a5b27dc5",
-   "next_game.picks|be09608645",
-   "next_game.picks|d291cbacd9",
-   "next_game.scouting|28c55700e9",
-   "next_game.scouting|51dd148b2f",
-   "next_game.snapshot|a341b8564c",
-   "next_game.strengths|d08d0a548f",
-   "odds.afc|c035316440",
-   "odds.bears|1700f26e8b",
-   "odds.divisions|a458a02583",
-   "odds.nfc|0273578e18",
-   "odds.sb|d82265acaf",
-   "opinions.chicago|813c75750e",
-   "opinions.chicago|8d75bfa750",
-   "opinions.chicago|a4ee0bf572",
-   "opinions.interesting|06cc48dd8f",
-   "opinions.interesting|0b9504e28a",
-   "opinions.interesting|7c6c620a1e",
-   "opinions.national|3126e0eac9",
-   "opinions.national|afdf6a34c7",
-   "opinions.national|daf2abd9c1",
-   "opinions.shows|14b21d31eb",
-   "opinions.shows|4785628cd6",
-   "opinions.shows|4cfb5c9790",
-   "opinions.shows|887b848eac",
-   "opinions.spotlight|dd2eee7ccb",
-   "opinions.summary|90743072dc",
-   "overview.consensus|55290a0ba0",
-   "overview.consensus|8c876c0e6b",
-   "overview.consensus|cba40b3408",
-   "overview.consensus|f99179e073",
-   "overview.needs|0db598343c",
-   "overview.needs|6daa8d31df",
-   "overview.week|7ddaf8cf21",
-   "pressers.items|a2cc886ea6",
-   "qb.items|e1bd81f497",
-   "quick_hits|20ff44b7e1",
-   "quick_hits|2cc72e953e",
-   "quick_hits|3caef9794c",
-   "quick_hits|4dfada9bc9",
-   "quick_hits|639a886bec",
-   "quick_hits|702a98dbff",
-   "quick_hits|8aa53fd31b",
-   "quick_hits|8e7b025959",
-   "quick_hits|97a2dfe692",
-   "quick_hits|dcadaab28b",
-   "quick_hits|f3ea500630",
-   "rankings.rows|1c86b3ba15",
-   "rankings.rows|26ea645f18",
-   "rankings.rows|27abdee5ae",
-   "rankings.rows|2e8bf4033f",
-   "rankings.rows|35681c095b",
-   "rankings.rows|4558252e65",
-   "rankings.rows|79197b4a05",
-   "rankings.rows|815bf8de01",
-   "rankings.rows|9090eea8a4",
-   "rankings.rows|ac399f5617",
-   "rooting.rows|6e5f1f5b74",
-   "rooting.rows|c4738d4360",
-   "rooting.rows|c82e3f48f6",
-   "rooting.rows|f3979b0c15",
-   "roster.items|00adf52518",
-   "roster.items|157c4bbfb8",
-   "roster.items|3745d8e104",
-   "roster.items|5d308960ba",
-   "roster.items|5f0f0a3891",
-   "roster.items|643adeb3fe",
-   "roster.items|7281ac3d99",
-   "roster.items|8f76372587",
-   "roster.items|919c519f21",
-   "roster.items|b26e9ee202",
-   "roster.items|de798ffa64",
-   "shorts|a324fa4b00",
-   "shorts|bfae68b80e",
-   "shorts|dece57d7df",
-   "slobby|b80ae2b337",
-   "standings.if_today|7ee557f10c",
-   "standings.nfc|ba769bb237",
-   "stats.ranks|5d1ff10f3c",
-   "trending|0ec5ccc82e",
-   "trending|62ce18012e",
-   "trending|8a7930ed10",
-   "trending|da6d3d6d3e",
-   "videos|06e41a183c",
-   "videos|0a5f099480",
-   "videos|10374721aa",
-   "videos|2e9839e0d7",
-   "videos|3e7cf5e9f0",
-   "videos|499666acd9",
-   "videos|8a0fc36f51",
-   "videos|9aab0ccb04",
-   "week_picks|df17aae22e",
-   "week_picks|fe1899073f"
-  ]
  },
  "feature": {
   "label": "Chris's pick",
@@ -5089,5 +5207,75 @@
   ],
   "today": true,
   "id": "pick-2026-12-10-kmet"
+ },
+ "_new": {
+  "date": "2026-12-10",
+  "on": true,
+  "since": "Wed, Dec 9",
+  "keys": [
+   "daily_video|0704f06ff3",
+   "fan_pulse.bears.themes|9006f8e67d",
+   "fan_pulse.bears.themes|b1fd85e8ee",
+   "fan_pulse.bears.themes|df718dba22",
+   "fan_pulse.quote|6648c889f2",
+   "fan_pulse.trend|67ab479c90",
+   "fans.posts.items|13f1b23cef",
+   "fans.posts.items|6c33c103bd",
+   "fans.posts.items|877f524ac7",
+   "feature|b1202f389c",
+   "fresh.items|02823af2ea",
+   "fresh.items|5447aabd80",
+   "fresh.items|5bfed8c974",
+   "fresh.items|65153e553c",
+   "fresh.items|8a1cac8225",
+   "fresh.items|8ccaab4fe9",
+   "fresh.items|91865fbed8",
+   "huddle.items|43c1c17c95",
+   "huddle.items|493eb83a77",
+   "huddle.items|dc4f5306b4",
+   "huddle.items|f4d2691cfc",
+   "injuries.rows|20cfe4469f",
+   "injuries.rows|311a0c8557",
+   "injuries.rows|93f40b07b1",
+   "injuries.rows|b9c3def0c9",
+   "injuries.rows|d5abef8ec0",
+   "ir.rows|8b66e75142",
+   "next_game.experts.rows|3867dd7a5a",
+   "next_game.experts.rows|3caf33b8f3",
+   "next_game.experts.rows|44763139e0",
+   "next_game.experts.rows|7a83f911fc",
+   "next_game.experts.rows|7d8b409b0d",
+   "next_game.experts.rows|c918f6415d",
+   "next_game.line|579e6683fa",
+   "next_game.line|7f8948828d",
+   "next_game.line|d7f75a476f",
+   "next_game.opp_injuries.rows|03a08e2c1e",
+   "next_game.opp_injuries.rows|2a10c5799f",
+   "next_game.opp_injuries.rows|3e247ce5a5",
+   "next_game.opp_injuries.rows|5a3bd1728c",
+   "next_game.opp_injuries.rows|5bde2a6d83",
+   "next_game.opp_injuries.rows|c48d28ed9f",
+   "next_game.opp_injuries.rows|ccf4790d06",
+   "next_game.opp_injuries.rows|d093bcac65",
+   "next_game.opp_injuries.rows|eb956e1c62",
+   "next_game.opp_injuries.rows|f6c8019868",
+   "next_game.opp_injuries.rows|f816d13855",
+   "next_game.opp_ir.rows|0e8f6cbfc2",
+   "next_game.opp_ir.rows|f9bbd8266f",
+   "overview.week|d11e065b0b",
+   "pressers.items|d7a1d9540a",
+   "pressers.items|e4aed99c49",
+   "quick_hits|07da4f970f",
+   "quick_hits|0b7a2bafda",
+   "quick_hits|158e2b4cbb",
+   "quick_hits|cf8c002d53",
+   "quick_hits|e0693a7d70",
+   "roster.items|0d8a2df649",
+   "roster.items|c44d70594b",
+   "roster.items|e4dfe811a6",
+   "roster.items|e72b8864a0",
+   "slobby|026a95e47c",
+   "week_picks|44ccc446c6"
+  ]
  }
 }
