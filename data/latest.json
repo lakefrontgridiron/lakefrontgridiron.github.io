@@ -4202,7 +4202,7 @@
   ],
   "how_to": "+850 means a $100 bet wins $850. A minus number, like -185, means you bet $185 to win $100. The percent is the same thing written as a chance out of 100."
  },
- "trending_note": "The most-viewed Bears videos posted since Tuesday evening. View counts read Friday at about 5:45 PM ET. Today's video, this week's picks and the newest upload from each channel you follow have their own spots, so they are not repeated here.",
+ "trending_note": "The most-viewed Bears videos posted since Tuesday evening. View counts read Friday at about 5:15 PM ET. Today's video, this week's picks and the newest upload from each channel you follow have their own spots, so they are not repeated here.",
  "trending": [
   {
    "title": "Dak and Stafford plummet, Jordan Love climbs, and will Caleb or Purdy be atop Mahomes Mountain?",
@@ -4308,7 +4308,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Fri Dec 11, 6:35 PM ET",
+ "updated_label": "Fri Dec 11, 5:30 PM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -4629,7 +4629,7 @@
  "trending_title": "Most watched",
  "fresh": {
   "title": "Fresh from your channels",
-  "note": "The newest Bears upload from each channel you follow, read on YouTube Friday at about 5:45 PM ET. Press conferences have their own tab.",
+  "note": "The newest Bears upload from each channel you follow, read on YouTube Friday at about 5:15 PM ET. Press conferences have their own tab.",
   "items": [
    {
     "title": "T.J. Edwards on suiting up for his hometown team",
@@ -5111,7 +5111,7 @@
    "title": "Cole Kmet on Injury Recovery, Bears Culture, and the Dolphins Game",
    "channel": "CHGO, YouTube",
    "url": "https://www.youtube.com/watch?v=PSIBNzETNh4&t=245s",
-   "note": "Thursday's pick, and Chris's pick. The Cole Kmet interview starts about 4 minutes in and runs about 40 minutes; the rest of the show previews the Dolphins game. 25,000 views, read Friday at about 5:45 PM ET. Streamed Thursday morning.",
+   "note": "Thursday's pick, and Chris's pick. The Cole Kmet interview starts about 4 minutes in and runs about 40 minutes; the rest of the show previews the Dolphins game. 25,000 views, read Friday at about 5:15 PM ET. Streamed Thursday morning.",
    "why": "Cole Kmet talks for about 40 minutes about the right knee he hurt against the Patriots on Oct. 22. CHGO's Adam Hoge and Adam Jahns recorded it with him Wednesday night. He covers the surgery and rehab in Los Angeles, staying close to the team from afar, and why he still thinks this team can win a Super Bowl.",
    "picked": "2026-12-10",
    "chris_pick": true,
@@ -5211,7 +5211,7 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 126 Bears fan comments and 34 Dolphins fan comments under the newest videos, read through Friday at 5:45 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 126 Bears fan comments and 34 Dolphins fan comments under the newest videos, read through Friday at 5:15 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
    "text": "I was hate watching so hard last night LOL",
    "who": "A Bears fan on the Vikings' win, in the comments on Just Another Year Chicago",
@@ -5877,7 +5877,7 @@
   "title": "Dave Wannstedt wasn't shocked by Tyrique Stevenson's departure, previews Bears-Dolphins game",
   "channel": "104.3 The Score, YouTube",
   "url": "https://www.youtube.com/watch?v=vdhjuQTUbjc",
-  "note": "16 minutes. 22,000 views, read Friday at about 5:45 PM ET. Posted Thursday evening.",
+  "note": "16 minutes. 22,000 views, read Friday at about 5:15 PM ET. Posted Thursday evening.",
   "why": "Dave Wannstedt was the head coach of both teams, the Bears from 1993 to 1998 and the Dolphins from 2000 to 2004. On the Spiegel & Holmes Show he reacts to the Bears waiving Tyrique Stevenson and previews Sunday's game, per the description. It was one of the two most viewed new Bears videos from the channels we follow.",
   "picked": "2026-12-11",
   "crowd": {
@@ -5932,7 +5932,7 @@
   "keys": [
    "coach|1c7729a961",
    "coach|d86b9abae5",
-   "daily_video|45c07f7009",
+   "daily_video|f7fb96b6f5",
    "fan_pulse.bears.themes|25cb01e37d",
    "fan_pulse.bears.themes|a2f52801fe",
    "fan_pulse.bears.themes|df718dba22",
@@ -6107,7 +6107,7 @@
    "videos|d773941706",
    "videos|dffcd76de7",
    "week_picks|44ccc446c6",
-   "week_picks|a095d3479b"
+   "week_picks|5c844274fe"
   ]
  }
 }
