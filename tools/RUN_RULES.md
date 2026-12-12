@@ -2,6 +2,8 @@
 
 The scheduled task prompt tells every run to read this file. These are changes Chris asked for in chat after the prompt was last rewritten. Where this file and the prompt differ, this file wins. Nothing here lets a run send email or texts, add a reader who did not ask, or do anything the prompt says never to do.
 
+Every issue, refresh, pregame, kickoff and postgame run must also do section 28 (the fan ledger): save the comments it reads to the private ledger and put the "Fan ledger:" line in its run notes. The Dec 11 issue skipped it; do not skip it.
+
 ## 1. Caleb Williams on film (Chris, Dec 3, 2026). Builder v9.1.
 
 content.qb = {title "Caleb Williams on film", note, items, sources}. It shows in the Videos section on the Watch tab, right after Coach's Corner.
@@ -396,19 +398,20 @@ What a run does:
 - In the run notes of the Gmail draft to Chris, add a line "Chris's pick candidates:" with up to two items: the title, the channel, the link, the minute where the good part starts, and one plain sentence on what earned it. If none passed, write "Chris's pick candidates: none this time."
 - Nothing else. A run never writes a feature, never sets chris_pick and never changes Today's video for a candidate. Chris says go in a chat, and the chat drafts the piece (section 26).
 
-## 28. The fan ledger: keep a record of every comment we read (Chris, Dec 10, 2026)
+## 28. The fan ledger: keep a record of every comment we read (Chris, Dec 10, 2026; how-to updated Dec 12)
 
-Chris, Dec 10: keep a record of every comment we read, private, so we can refer back to it and check our own counting. Counting Bears talk the same way every week, and keeping it, is what the fan side of the site is built on.
+Chris, Dec 10: keep a record of every comment we read, private, so we can refer back to it and check our own counting. Counting Bears talk the same way every week, and keeping it, is what the fan side of the site is built on. This is a required step of every issue, refresh, pregame, kickoff and postgame run.
 
-- Where: the private repo lakefrontgridiron/fan-ledger. Add it to the session with push access, the same way as this repo, and read its CODEBOOK.md before tagging. If it cannot be added, read, tag and count as before, write "Fan ledger not reachable" in the run notes, and keep nothing anywhere else.
+How, step by step:
+1. At the start, add the private repo lakefrontgridiron/fan-ledger to the session with push access, the same way as this repo, and clone it. Read its CODEBOOK.md. If it cannot be added, read, tag and count as before, keep nothing anywhere else, and write "Fan ledger not reachable: <the error>" in the run notes.
+2. While you read comments for Fan Pulse, Crowd read, Bulletin board material or the fan play-by-play, write one line per comment to a scratch file in your workspace (not in either repo), with the fields CODEBOOK.md lists, including clean. Write one line per video to a second scratch file. Tag once, use twice: the counts on the page (the trend row, Crowd read, Words of the week) come from the same tags.
+3. A channel or a player that is not in the ledger's ref/channels.csv or ref/players.csv gets a row there first.
+4. After the drafts are made (on a game-day morning, after the 10:20 AM drafts), run, from the ledger repo: `python3 tools/add_rows.py comments <comments scratch file> <run>` and `python3 tools/add_rows.py videos <videos scratch file> <run>`, where run is issue, refresh, pregame, kickoff or postgame. The script hashes ids, writes @user for every handle, fills the room, skips repeats and files the rows. Then commit and push the ledger repo.
+5. Copy the line the script prints ("Fan ledger: 214 comments added, 12 repeats skipped (chicago 160, national 41, opponent 13).") into the run notes.
+
+Rules:
 - Nothing from that repo comes here. No ledger rows, no comment text, no tags go in this public repo or on the site. The page shows only the totals its sections already show.
-- Comments: every YouTube comment, reply and chat replay message read for Fan Pulse, Crowd read, Bulletin board material or the fan play-by-play gets one row in comments/<date>.jsonl in the ledger, tagged as its CODEBOOK.md says. Tag once, use twice: the counts on the page (the trend row, Crowd read, Words of the week) come from the same tags.
-- Videos: every video whose comments were read, and every video put on the page with a view count, gets a row in videos/<date>.jsonl in the ledger.
-- Once. A comment is one row ever. Before writing, check its cid against the game week's files and skip repeats.
-- No usernames, handles or profile links in the ledger, ever. Write every @handle in a comment as @user. Do not log a comment that shares someone's personal details.
-- A channel or a player that is not in the ledger's ref/channels.csv or ref/players.csv gets a row there before it is used.
-- When: commit and push the ledger at the end of the run, after the drafts are made. On a game-day morning the drafts come first; push the ledger after them.
-- Run notes: one line, like "Fan ledger: 214 comments and 9 videos added, 12 repeats skipped (Chicago 160, national 41, opponent 13)."
+- No usernames, handles or profile links in the ledger, ever. Do not log a comment that shares someone's personal details.
 - The ledger also feeds the Monday task "Lakefront Gridiron fan ledger weekly (Mon)", which a run never does itself.
-- Nothing changes for readers yet. No new section, and no "New on the site" teaser under section 14. New fan numbers go on the site only when Chris says so, after the weekly checks in the ledger's WEEKLY.md pass.
+- Nothing changes for readers yet. No new section, no random pull on the page, and no "New on the site" teaser under section 14. New fan numbers and the random pull go on the site only when Chris says so, after the weekly checks in the ledger's WEEKLY.md pass.
 - Only Chris, in a chat, can change this section.
