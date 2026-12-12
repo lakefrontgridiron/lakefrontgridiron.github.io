@@ -5923,7 +5923,13 @@
    }
   ],
   "today": true,
-  "id": "pick-2026-12-10-kmet"
+  "id": "pick-2026-12-10-kmet",
+  "video": {
+   "title": "Cole Kmet on Injury Recovery, Bears Culture, and the Dolphins Game",
+   "channel": "CHGO, YouTube",
+   "url": "https://www.youtube.com/watch?v=PSIBNzETNh4&t=245s",
+   "note": "The interview starts about 4 minutes in and runs about 40 minutes. Press play and it starts there."
+  }
  },
  "_new": {
   "date": "2026-12-11",
@@ -5946,7 +5952,7 @@
    "fans.posts.items|60fb9cb466",
    "fans.posts.items|6c33c103bd",
    "fans.posts.items|877f524ac7",
-   "feature|b1202f389c",
+   "feature|45795696af",
    "fresh.items|02823af2ea",
    "fresh.items|0501cd01c7",
    "fresh.items|1fad9a84ca",

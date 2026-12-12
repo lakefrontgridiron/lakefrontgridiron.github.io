@@ -377,6 +377,7 @@ Chris, Dec 10, on the Cole Kmet interview: feature it in a short written piece, 
 - The video it is about is Today's video (Chris's pick, section 25). On the next day the video moves to week_picks as usual; the feature card stays on Today through the emailed issue.
 - Paraphrase the show. One short quote at most from it. Credit the show and its hosts by name, and link the video itself.
 - The next email after it goes up carries one "New on the site" teaser for it under section 14.
+- Builder v11.2 (Chris, Dec 11): content.feature.video = {title, channel, url, note} is the video the piece is about. Give every feature one, with the start time in the link. The builder shows it inside the card whenever Today's video is a different video, so the piece always has its video. While they are the same video it shows once, under the card. A run copies feature.video word for word with the rest of the feature.
 - Builder v11.1 adds Yes and No buttons under the card ("More picks like this?"), counted in Google Analytics as pick_rating with take_id = content.feature.id. Give every feature an id like pick-2026-12-10-kmet. Readers decide whether these keep coming.
 
 ## 27. Spot candidates for Chris's pick (Chris, Dec 10, 2026)
