@@ -1,10 +1,10 @@
 {
- "date": "2026-12-11",
- "date_label": "Friday, December 11, 2026",
+ "date": "2026-12-12",
+ "date_label": "Saturday, December 12, 2026",
  "issue": 10,
  "week_label": "Week 14: Dolphins week",
- "headline": "Kyler Gordon is back Sunday. Josh Blackwell goes on injured reserve.",
- "dek": "Friday's final report: Gordon has no game status after three missed games, Colston Loveland and Blackwell are out, and D'Andre Swift is questionable. Tyrique Stevenson is signing with the Dolphins, ESPN reported, but he was not on their roster Friday. The Vikings won 10-9 on Thursday night, so the Bears lead the North by half a game.",
+ "headline": "Malik Willis is out, so Miami starts Kyle McCord. Hayden Large is out too.",
+ "dek": "Saturday's moves: the Dolphins did not activate Malik Willis from injured reserve, so Kyle McCord starts a fifth straight game, the Sun-Times reported. Tyrique Stevenson's signing was not finished in time, so he will not face the Bears. The Bears ruled out Hayden Large and elevated tight end Qadir Ismail from the practice squad.",
  "scoreboard": {
   "label": "Final at Soldier Field, Sunday",
   "us": "Bears 27",
@@ -25,7 +25,7 @@
    "The argument is how hard to push. Biggs suggests fewer snaps for Jeffery Simmons if the game is in hand. ESPN's Seth Walder predicts at least 42 points, because Ben Johnson will not ease off. And the North got tighter: the Vikings won 10-9 on Thursday night and sit half a game back."
   ],
   "week": [
-   "Since Wednesday: the final injury reports came out Friday. Kyler Gordon has no game status and is set to return. Josh Blackwell and Colston Loveland are out, and the Bears put Blackwell on injured reserve. D'Andre Swift is questionable. On Thursday the Bears named Caleb Williams their Walter Payton Man of the Year club winner. That evening ESPN reported that Tyrique Stevenson, waived Tuesday, is signing with the Dolphins. On Friday Jeff Hafley said Stevenson was not on Miami's roster yet. Miami lists Malik Willis as questionable and has not named a quarterback. The Vikings beat the Patriots 10-9 on Thursday night.",
+   "Saturday: the Dolphins did not activate Malik Willis or Trey Moore from injured reserve, so both are out, and Kyle McCord starts at quarterback for the fifth straight game, the Sun-Times reported. Miami did not finish Tyrique Stevenson's signing by Saturday's deadline, so he will not play against his old team. The Bears downgraded Hayden Large to out and elevated tight end Qadir Ismail from the practice squad. Large stays on injured reserve. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler. Earlier in the week: the final injury reports came out Friday. Kyler Gordon has no game status and is set to return. Josh Blackwell and Colston Loveland are out, and the Bears put Blackwell on injured reserve. D'Andre Swift is questionable. On Thursday the Bears named Caleb Williams their Walter Payton Man of the Year club winner. That evening ESPN reported that Tyrique Stevenson, waived Tuesday, is signing with the Dolphins. On Friday Jeff Hafley said Stevenson was not on Miami's roster yet. The Vikings beat the Patriots 10-9 on Thursday night.",
    "Where it leaves the Bears: 10-2, first in the NFC North by half a game over the 10-3 Vikings, and the NFC's No. 2 seed. ESPN gives them a 50% chance to win the division: 52% with a win Sunday and 33% with a loss. They cannot clinch a playoff spot this weekend, per the NFL's list of Week 14 scenarios. After Miami come the Bills, Packers, Lions and Vikings."
   ],
   "needs": [
@@ -47,6 +47,18 @@
    }
   ],
   "sources": [
+   {
+    "label": "Sun-Times: Dolphins to start Kyle McCord; Stevenson not on the roster Sunday (Saturday, Dec. 12)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/12/dolphins-to-start-backup-qb-kyle-mccord-wont-have-former-bears-cb-tyrique-stevenson-on-roster-for-sunday"
+   },
+   {
+    "label": "Pro Football Talk: Bears elevate Qadir Ismail, Hayden Large out (Saturday, Dec. 12)",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad"
+   },
+   {
+    "label": "Dolphins On SI: the Dolphins' Saturday moves (Dec. 12)",
+    "url": "https://www.si.com/nfl/dolphins/onsi/breaking-down-the-dolphins-saturday-updates-for-week-14-another-week-without-malik-moore-01m9p11awqh9"
+   },
    {
     "label": "Bears.com: Friday injury update",
     "url": "https://www.chicagobears.com/news/injury-update-kyler-gordon-set-to-return-vs-dolphins"
@@ -382,8 +394,8 @@
    "Record: 1-11 and last in the AFC East. Miami has lost six in a row. Its one win was 28-25 at the Jets on Oct. 25.",
    "Sunday at Denver: lost 41-10. The Broncos scored on their first seven possessions, not counting a kneel-down. Miami gained 177 yards, went 1 for 10 on third down and punted on six straight drives. Bo Nix went 23 of 27 for 258 yards and three touchdowns.",
    "Kyle McCord went 15 of 25 for 162 yards and a touchdown at Denver and was sacked four times. Dolphins Wire counted 99 of those yards and the touchdown in the fourth quarter, with the game decided.",
-   "Quarterback: still not decided. Malik Willis was limited in all three practices and is questionable on the final report. He is still on injured reserve, and Miami has to activate him by 4:00 PM ET Saturday for him to play. Jeff Hafley said Friday, \"This one's going to play out a little bit longer.\" If Willis is not activated, Kyle McCord starts a fifth straight game. McCord is 0-4 in his place.",
-   "This week in Miami: ESPN reported Thursday that the Dolphins are signing Tyrique Stevenson, the cornerback the Bears waived Tuesday. Hafley said Friday he was not on the roster yet. The Dolphins practiced with a silent count because they expect a crowd full of Bears fans, the Miami Herald reported. Hafley named edge rusher Chop Robinson a captain this week and said Caleb Williams' big plays are not luck, per ClutchPoints.",
+   "Quarterback: Kyle McCord. Miami did not activate Malik Willis from injured reserve on Saturday, so Willis is out and McCord starts a fifth straight game, the Sun-Times reported. McCord is 0-4 in his place.",
+   "This week in Miami: ESPN reported Thursday that the Dolphins are signing Tyrique Stevenson, the cornerback the Bears waived Tuesday. The signing was not finished by Saturday's deadline, so he will not play Sunday, the Sun-Times reported. The Dolphins practiced with a silent count because they expect a crowd full of Bears fans, the Miami Herald reported. Hafley named edge rusher Chop Robinson a captain this week and said Caleb Williams' big plays are not luck, per ClutchPoints.",
    "Head coach: Jeff Hafley, in his first season. Miami hired him on Jan. 19, 2026, to replace Mike McDaniel. He ran the Packers' defense in 2024 and 2025 and was the head coach at Boston College before that.",
    "Home and road: 0-5 at Hard Rock Stadium, with 74 points in the five games. The losses were to the Chiefs, Bengals, Patriots, Lions and Jets. On the road Miami is 1-6.",
    "Recent form: in McCord's first three starts Miami scored 14.3 points a game, per Athlon. Then came 10 at Denver. The offense is 2 for 21 on third down over the last two games.",
@@ -612,17 +624,17 @@
     {
      "name": "Kyle McCord",
      "pos": "QB",
-     "line": "71 of 130 (54.6%), 691 yards, 2 TD, 3 INT, 65.3 passer rating in four starts, all losses. At Denver: 15 of 25, 162 yards, 1 TD, four sacks."
+     "line": "71 of 130 (54.6%), 691 yards, 2 TD, 3 INT, 65.3 passer rating in four starts, all losses. At Denver: 15 of 25, 162 yards, 1 TD, four sacks. He starts Sunday, the Sun-Times reported."
     },
     {
      "name": "Malik Willis",
      "pos": "QB",
-     "line": "121 of 208 (58.2%), 1,396 yards, 6 TD, 6 INT, 76.1 passer rating, plus 232 rushing yards and 3 TD in 8 games. On injured reserve; back at practice Wednesday. No starter named."
+     "line": "121 of 208 (58.2%), 1,396 yards, 6 TD, 6 INT, 76.1 passer rating, plus 232 rushing yards and 3 TD in 8 games. Out Sunday. Miami did not activate him from injured reserve."
     },
     {
      "name": "Ollie Gordon II",
      "pos": "RB",
-     "line": "705 rushing yards and 4 TD on 161 carries. Did not practice Wednesday with an ankle injury. Day to day."
+     "line": "705 rushing yards and 4 TD on 161 carries. Doubtful for Sunday with an ankle injury. He did not practice all week."
     },
     {
      "name": "Caleb Douglas",
@@ -696,13 +708,13 @@
    ]
   },
   "opp_injuries": {
-   "note": "The Dolphins' final report, posted on Dolphins.com Friday, Dec. 11, at 3:11 PM ET. Out: Jared Wayne. Doubtful: Ollie Gordon II, Austin Jackson and Trey Moore. Questionable: Malik Willis and Dante Trader Jr. The other five have no game status. Willis and Moore are on injured reserve and have to be activated by 4:00 PM ET Saturday to play; see the injured reserve list. Friday's changes: Jackson practiced on a limited basis for the first time this week, and Zayne Anderson and Jackson Woodard were upgraded to full. Wednesday's and Thursday's practice come from the Dolphins' injury report page, and Friday's from Dolphins Wire. Tyrique Stevenson, who ESPN reported is signing with Miami, was not on the Dolphins' roster or at practice Friday, Jeff Hafley said.",
+   "note": "Saturday, Dec. 12: the Dolphins downgraded Malik Willis and Trey Moore to out. Neither was activated from injured reserve, per the Sun Sentinel and Dolphins On SI. Kyle McCord starts at quarterback, the Sun-Times reported. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler from the practice squad. Tyrique Stevenson's signing was not finished in time, so he will not play. The Dolphins' final report, posted on Dolphins.com Friday, Dec. 11, at 3:11 PM ET. Out: Jared Wayne. Doubtful: Ollie Gordon II, Austin Jackson and Trey Moore. Questionable: Malik Willis and Dante Trader Jr. The other five have no game status. Willis and Moore are on injured reserve and have to be activated by 4:00 PM ET Saturday to play; see the injured reserve list. Friday's changes: Jackson practiced on a limited basis for the first time this week, and Zayne Anderson and Jackson Woodard were upgraded to full. Wednesday's and Thursday's practice come from the Dolphins' injury report page, and Friday's from Dolphins Wire. Tyrique Stevenson, who ESPN reported is signing with Miami, was not on the Dolphins' roster or at practice Friday, Jeff Hafley said.",
    "rows": [
     {
      "player": "Ollie Gordon II",
      "pos": "RB",
      "injury": "Ankle",
-     "status": "Did not practice all week. Jaylen Wright and Kaytron Allen are expected to split the carries, per the Miami Herald and Dolphins On SI.",
+     "status": "Did not practice all week. Miami elevated running back Carlos Washington Jr. on Saturday, which Dolphins On SI reads as a sign Gordon is unlikely to play. Jaylen Wright and Kaytron Allen are expected to split the carries, per the Miami Herald and Dolphins On SI.",
      "wed": "DNP",
      "thu": "DNP",
      "fri": "DNP",
@@ -732,11 +744,11 @@
      "player": "Malik Willis",
      "pos": "QB",
      "injury": "Groin",
-     "status": "On injured reserve, designated to return. Limited all three days. Miami has to activate him by 4:00 PM ET Saturday for him to play. Jeff Hafley had not named a starter as of Friday afternoon. Kyle McCord starts if Willis is not activated.",
+     "status": "Downgraded to out on Saturday, Dec. 12. Miami did not activate him from injured reserve, so he misses a fifth straight game, per Dolphins On SI. He was limited all three days. Kyle McCord starts, the Sun-Times reported.",
      "wed": "Limited",
      "thu": "Limited",
      "fri": "Limited",
-     "game": "Questionable"
+     "game": "Out"
     },
     {
      "player": "JuJu Brents",
@@ -782,11 +794,11 @@
      "player": "Trey Moore",
      "pos": "LB",
      "injury": "Ankle",
-     "status": "On injured reserve, designated to return. Limited all week. Dolphins On SI says next week is the more realistic return.",
+     "status": "Downgraded to out on Saturday, Dec. 12, and not activated from injured reserve, per the Sun Sentinel. He was limited all week.",
      "wed": "Limited",
      "thu": "Limited",
      "fri": "Limited",
-     "game": "Doubtful"
+     "game": "Out"
     },
     {
      "player": "Aaron Brewer",
@@ -810,6 +822,18 @@
     }
    ],
    "sources": [
+    {
+     "label": "Sun Sentinel, on Yahoo Sports: Willis not activated, Moore ruled out, two elevated (Saturday, Dec. 12)",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-opt-against-malik-willis-211800138.html"
+    },
+    {
+     "label": "Dolphins On SI, Alain Poupart: the Dolphins' Saturday updates (Dec. 12)",
+     "url": "https://www.si.com/nfl/dolphins/onsi/breaking-down-the-dolphins-saturday-updates-for-week-14-another-week-without-malik-moore-01m9p11awqh9"
+    },
+    {
+     "label": "Sun-Times: Dolphins to start Kyle McCord (Saturday, Dec. 12)",
+     "url": "https://chicago.suntimes.com/bears/2026/12/12/dolphins-to-start-backup-qb-kyle-mccord-wont-have-former-bears-cb-tyrique-stevenson-on-roster-for-sunday"
+    },
     {
      "label": "Dolphins.com: Injury Report, Week 14 vs. Bears (game statuses, as of Friday, Dec. 11)",
      "url": "https://www.miamidolphins.com/news/injury-report-week-14-dolphins-vs-bears"
@@ -901,13 +925,13 @@
    ]
   },
   "opp_ir": {
-   "note": "The Dolphins' injured reserve list, from ESPN's team injuries page, read Dec. 6. ESPN gives no return dates. \"Can return\" means the four-game minimum has passed, not that he will play. \"Out for the season\" is as beat writers reported it. Updated Monday, Dec. 7, with what Jeff Hafley said, and Tuesday, Dec. 8, with the four players the Dolphins put on injured reserve. Updated Wednesday, Dec. 9: Malik Willis practiced, Chris Johnson needs shoulder surgery, and WPTV reports the four players placed on injured reserve Tuesday are done for the season. Updated Thursday, Dec. 10: Willis and Trey Moore were limited in practice on Wednesday and Thursday. Updated Friday, Dec. 11: Willis is questionable and Moore is doubtful on the final report. Neither had been activated as of Friday afternoon, and the deadline for Sunday is 4:00 PM ET Saturday.",
+   "note": "The Dolphins' injured reserve list, from ESPN's team injuries page, read Dec. 6. ESPN gives no return dates. \"Can return\" means the four-game minimum has passed, not that he will play. \"Out for the season\" is as beat writers reported it. Updated Monday, Dec. 7, with what Jeff Hafley said, and Tuesday, Dec. 8, with the four players the Dolphins put on injured reserve. Updated Wednesday, Dec. 9: Malik Willis practiced, Chris Johnson needs shoulder surgery, and WPTV reports the four players placed on injured reserve Tuesday are done for the season. Updated Thursday, Dec. 10: Willis and Trey Moore were limited in practice on Wednesday and Thursday. Updated Friday, Dec. 11: Willis is questionable and Moore is doubtful on the final report. Neither had been activated as of Friday afternoon, and the deadline for Sunday is 4:00 PM ET Saturday. Updated Saturday, Dec. 12: Miami did not activate Willis or Moore, and both are out Sunday.",
    "rows": [
     {
      "player": "Malik Willis",
      "pos": "QB",
      "injury": "Groin, core muscle",
-     "back": "Questionable on Friday's final report after three limited practices. On injured reserve since Nov. 10 and designated to return. Miami has to activate him by 4:00 PM ET Saturday for him to play Sunday."
+     "back": "Out Sunday. Miami did not activate him on Saturday, Dec. 12, and changed his status from questionable to out. On injured reserve since Nov. 10. His 21-day practice window opened Wednesday, Dec. 9, per the Sun Sentinel."
     },
     {
      "player": "Rodney McGraw",
@@ -973,7 +997,7 @@
      "player": "Trey Moore",
      "pos": "LB",
      "injury": "Ankle",
-     "back": "Doubtful on Friday's final report. On injured reserve since Aug. 30 and designated to return this week. He was limited in all three practices."
+     "back": "Out Sunday. Downgraded from doubtful on Saturday, Dec. 12, and not activated. On injured reserve since Aug. 30. He returned to practice this week."
     },
     {
      "player": "Others",
@@ -983,6 +1007,14 @@
     }
    ],
    "sources": [
+    {
+     "label": "Sun Sentinel, on Yahoo Sports: Willis and Moore not activated (Saturday, Dec. 12)",
+     "url": "https://sports.yahoo.com/nfl/articles/dolphins-opt-against-malik-willis-211800138.html"
+    },
+    {
+     "label": "Dolphins On SI: the Dolphins' Saturday updates (Dec. 12)",
+     "url": "https://www.si.com/nfl/dolphins/onsi/breaking-down-the-dolphins-saturday-updates-for-week-14-another-week-without-malik-moore-01m9p11awqh9"
+    },
     {
      "label": "Pro Football Talk: Willis questionable to come off injured reserve",
      "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/malik-willis-listed-as-questionable-to-come-off-injured-reserve"
@@ -1071,16 +1103,28 @@
     "text": "The Bears' defense is first on third down (26.3% allowed). Miami converts 32.9% (31st) and is 2 for 21 over its last two games. Get off the field and this one ends early."
    },
    {
-    "title": "Be ready for either quarterback.",
-    "text": "Malik Willis ran for 232 yards at 6.1 a carry in eight games. He is questionable and still on injured reserve, and Jeff Hafley has not named a starter. Ollie Gordon II, who has 705 rushing yards, is doubtful. The Bears allow 5.0 yards a rush (31st). If Willis plays, the run fits matter more than they do against Kyle McCord."
+    "title": "Be ready for Kyle McCord.",
+    "text": "Malik Willis, who ran for 232 yards at 6.1 a carry in eight games, is out. Miami did not activate him Saturday. McCord has completed 54.6% of his passes, with two touchdowns and three interceptions, in four starts, all losses. Ollie Gordon II, who has 705 rushing yards, is doubtful. The Bears allow 5.0 yards a rush (31st), so the run fits still matter."
    }
   ],
   "analysis": [
    "On paper this is the biggest mismatch on the Bears' schedule. Miami is 1-11, last in the league in scoring, and just lost 41-10 in Denver. The line is 15.5 points at DraftKings, and every score prediction we read has the Bears winning.",
-   "What Miami does well lines up with what the Bears do worst. The Dolphins want to run it, though Ollie Gordon II is doubtful, and the Bears allow 5.0 yards a carry. The Dolphins take the ball away, and the Bears give it away 1.7 times a game. Malik Willis, who can run, is questionable, and Miami has not named a starter. Those are the three ways this gets closer than it should.",
+   "What Miami does well lines up with what the Bears do worst. The Dolphins want to run it, though Ollie Gordon II is doubtful, and the Bears allow 5.0 yards a carry. The Dolphins take the ball away, and the Bears give it away 1.7 times a game. Those are the two ways this gets closer than it should. A third went away Saturday: Malik Willis, who can run, is out, and Kyle McCord starts.",
    "Everything else favors the Bears. Miami cannot protect its quarterback, cannot stay on the field on third down and has lost three defensive tackles for the season. Every number here now counts both teams' Week 13 games."
   ],
   "sources": [
+   {
+    "label": "Sun-Times: Dolphins to start Kyle McCord; Stevenson not on the roster Sunday (Saturday, Dec. 12)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/12/dolphins-to-start-backup-qb-kyle-mccord-wont-have-former-bears-cb-tyrique-stevenson-on-roster-for-sunday"
+   },
+   {
+    "label": "Sun Sentinel, on Yahoo Sports: Willis not activated (Saturday, Dec. 12)",
+    "url": "https://sports.yahoo.com/nfl/articles/dolphins-opt-against-malik-willis-211800138.html"
+   },
+   {
+    "label": "Dolphins On SI: the Dolphins' Saturday updates (Dec. 12)",
+    "url": "https://www.si.com/nfl/dolphins/onsi/breaking-down-the-dolphins-saturday-updates-for-week-14-another-week-without-malik-moore-01m9p11awqh9"
+   },
    {
     "label": "ESPN: Week 14 odds for every game (DraftKings, read Dec. 11)",
     "url": "https://www.espn.com/espn/betting/story/_/id/50709288/2026-nfl-week-14-schedule-odds-point-spreads-totals"
@@ -1974,7 +2018,7 @@
  ],
  "numbers_note": "Sources: ESPN team stats, the CBS Sports box score and Bears.com.",
  "injuries": {
-  "note": "Friday, Dec. 11: the final report is out, from the Bears' Friday injury update. Kyler Gordon (shoulder) has no game status and is set to return after missing three games. Josh Blackwell (ankle) and Colston Loveland (knee) are out, and the Bears put Blackwell on injured reserve after the report came out. D'Andre Swift (knee) is questionable after three limited practices. Hayden Large (abdomen) is questionable too, but he is on injured reserve and has to be activated first. Wednesday's report was an estimate, because the Bears held a walkthrough. Caleb Williams and Darnell Wright are not on the report. We could not open the Bears' injury report page today, so the table comes from the Bears.com Friday injury update and matches five other outlets. Safety Coby Bryant is close to returning to practice; see the injured reserve list.",
+  "note": "Saturday, Dec. 12: the Bears downgraded Hayden Large (abdomen) to out and elevated tight end Qadir Ismail from the practice squad, per Pro Football Talk and the Bears' transactions page. Nothing else on the report changed. Friday, Dec. 11: the final report is out, from the Bears' Friday injury update. Kyler Gordon (shoulder) has no game status and is set to return after missing three games. Josh Blackwell (ankle) and Colston Loveland (knee) are out, and the Bears put Blackwell on injured reserve after the report came out. D'Andre Swift (knee) is questionable after three limited practices. Hayden Large (abdomen) is questionable too, but he is on injured reserve and has to be activated first. Wednesday's report was an estimate, because the Bears held a walkthrough. Caleb Williams and Darnell Wright are not on the report. We could not open the Bears' injury report page today, so the table comes from the Bears.com Friday injury update and matches five other outlets. Safety Coby Bryant is close to returning to practice; see the injured reserve list.",
   "rows": [
    {
     "player": "Josh Blackwell",
@@ -2020,14 +2064,26 @@
     "player": "Hayden Large",
     "pos": "TE",
     "injury": "Abdomen",
-    "status": "On injured reserve, designated to return. Full participant all week. The Bears have to activate him before he can play, and had not as of Friday afternoon, per Bears.com.",
+    "status": "Downgraded to out on Saturday, Dec. 12, and not activated, per Pro Football Talk. He stays on injured reserve, and his 21-day practice window closes Dec. 22. He was a full participant all week. Qadir Ismail came up from the practice squad as the third tight end behind Sam Roush and Stephen Carlson, per Bears On SI.",
     "wed": "Full (est.)",
     "thu": "Full",
     "fri": "Full",
-    "game": "Questionable"
+    "game": "Out"
    }
   ],
   "sources": [
+   {
+    "label": "Pro Football Talk: Bears elevate Qadir Ismail; Hayden Large downgraded to out (Saturday, Dec. 12)",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad"
+   },
+   {
+    "label": "Bears.com transactions, 2026 (read Saturday, Dec. 12)",
+    "url": "https://www.chicagobears.com/team/transactions/2026"
+   },
+   {
+    "label": "Bears On SI: the tight ends for Week 14 (Saturday, Dec. 12)",
+    "url": "https://www.si.com/nfl/bears/onsi/bears-confirm-tight-end-decision-roster-move-week-14-dolphins"
+   },
    {
     "label": "Bears.com: Injury Update, Kyler Gordon set to return vs. Dolphins (Friday, Dec. 11)",
     "url": "https://www.chicagobears.com/news/injury-update-kyler-gordon-set-to-return-vs-dolphins"
@@ -2181,6 +2237,14 @@
  "roster": {
   "title": "Roster moves and team news",
   "items": [
+   {
+    "text": "Saturday, Dec. 12, Bears.com: the Bears elevated tight end Qadir Ismail from the practice squad for Sunday's game. It is the only move the team's transactions page lists for the day. Hayden Large was downgraded to out and stays on injured reserve, per Pro Football Talk.",
+    "url": "https://www.chicagobears.com/team/transactions/2026"
+   },
+   {
+    "text": "Saturday, Dec. 12: the Dolphins did not finish Tyrique Stevenson's signing by the roster deadline, so he will not play against the Bears on Sunday, the Sun-Times reported.",
+    "url": "https://chicago.suntimes.com/bears/2026/12/12/dolphins-to-start-backup-qb-kyle-mccord-wont-have-former-bears-cb-tyrique-stevenson-on-roster-for-sunday"
+   },
    {
     "text": "Friday, Dec. 11, Bears.com: the Bears put cornerback Josh Blackwell (ankle) on injured reserve. He has to miss at least four games. No move to fill his roster spot had been named as of Friday afternoon, and Hayden Large had not been activated. We could not open the Bears' transactions page today. Pro Football Talk and FOX 32 also report the move.",
     "url": "https://www.chicagobears.com/news/injury-update-kyler-gordon-set-to-return-vs-dolphins"
@@ -2482,6 +2546,10 @@
    {
     "label": "ESPN: Bears transactions",
     "url": "https://www.espn.com/nfl/team/transactions/_/name/chi/chicago-bears"
+   },
+   {
+    "label": "Bears.com transactions, 2026 (read Saturday, Dec. 12)",
+    "url": "https://www.chicagobears.com/team/transactions/2026"
    }
   ]
  },
@@ -3005,6 +3073,11 @@
  "question": "Kyler Gordon is back, and Tyrique Stevenson may be on the other sideline. Which Bear has the biggest day in Miami? Reply to this email.",
  "archive": [
   [
+   "2026-12-12",
+   "Sat Dec 12: Malik Willis is out, so Miami starts Kyle McCord. Hayden Large is out too.",
+   "Week 14 at Dolphins"
+  ],
+  [
    "2026-12-11",
    "Fri Dec 11: Kyler Gordon is back Sunday. Josh Blackwell goes on injured reserve.",
    "Week 14 at Dolphins"
@@ -3071,10 +3144,25 @@
   ]
  ],
  "hq_url": "https://lakefrontgridiron.com",
- "countdown": "Dolphins in 2 days",
- "countdown_days": "2 days",
+ "countdown": "Dolphins in 1 day",
+ "countdown_days": "1 day",
  "countdown_label": "at Dolphins, Sunday Dec. 13, 1:00 PM ET",
  "quick_hits": [
+  {
+   "who": "Chicago Sun-Times",
+   "text": "The Dolphins will start Kyle McCord on Sunday, Jason Lieser reports. They did not activate Malik Willis from injured reserve. Tyrique Stevenson's signing was not finished by Saturday's deadline, so he will not play against the Bears.",
+   "url": "https://chicago.suntimes.com/bears/2026/12/12/dolphins-to-start-backup-qb-kyle-mccord-wont-have-former-bears-cb-tyrique-stevenson-on-roster-for-sunday"
+  },
+  {
+   "who": "Pro Football Talk",
+   "text": "The Bears elevated tight end Qadir Ismail from the practice squad on Saturday and downgraded Hayden Large to out. Large stays on injured reserve, and his 21-day practice window closes Dec. 22. Ismail played 18 snaps on offense against the Jaguars in his first NFL game.",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad"
+  },
+  {
+   "who": "Dolphins On SI",
+   "text": "Miami's Saturday moves: running back Carlos Washington Jr. and defensive tackle Matthew Butler came up from the practice squad, and Malik Willis and linebacker Trey Moore were downgraded to out. Alain Poupart reads the Washington move as a sign that Ollie Gordon II is unlikely to play.",
+   "url": "https://www.si.com/nfl/dolphins/onsi/breaking-down-the-dolphins-saturday-updates-for-week-14-another-week-without-malik-moore-01m9p11awqh9"
+  },
   {
    "who": "Bears.com",
    "text": "Friday's final injury report: Kyler Gordon has no game status and is set to play for the first time in four games. Colston Loveland and Josh Blackwell are out. D'Andre Swift and Hayden Large are questionable, and Large has to come off injured reserve first.",
@@ -3099,11 +3187,6 @@
    "who": "Chicago Sun-Times",
    "text": "The Bears are weighing changes on the offensive line before the playoffs, Jason Lieser reports. Ben Johnson allowed Friday that left guard Joe Thuney could move to left tackle at some point. Ozzy Trapilo may get time at left tackle Sunday, where Theo Benedet starts.",
    "url": "https://chicago.suntimes.com/bears/2026/12/11/bears-practice-report-offensive-line-changes-under-consideration-including-joe-thuney-moving-to-left-tackle"
-  },
-  {
-   "who": "Dolphins.com",
-   "text": "Miami's final report: receiver Jared Wayne is out. Running back Ollie Gordon II, right tackle Austin Jackson and linebacker Trey Moore are doubtful. Quarterback Malik Willis is questionable and still on injured reserve, and Jeff Hafley has not named a starter.",
-   "url": "https://www.miamidolphins.com/news/injury-report-week-14-dolphins-vs-bears"
   },
   {
    "who": "Miami Herald",
@@ -3179,7 +3262,7 @@
     "player": "Hayden Large",
     "pos": "TE",
     "injury": "Abdomen",
-    "back": "Designated to return on Dec. 1. He was a full participant all week and is questionable on Friday's final report. He stays on injured reserve until the Bears activate him."
+    "back": "Downgraded to out for Sunday on Saturday, Dec. 12, and not activated. He was designated to return on Dec. 1, and his 21-day practice window closes Dec. 22, per Pro Football Talk."
    },
    {
     "player": "Zavier Scott",
@@ -3231,6 +3314,10 @@
    }
   ],
   "sources": [
+   {
+    "label": "Pro Football Talk: Hayden Large out, stays on injured reserve (Saturday, Dec. 12)",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad"
+   },
    {
     "label": "Bears.com: Friday injury update, with the Blackwell move",
     "url": "https://www.chicagobears.com/news/injury-update-kyler-gordon-set-to-return-vs-dolphins"
@@ -4296,10 +4383,6 @@
    "tab": "today"
   },
   {
-   "text": "New on the site: Chris's pick. Chris writes about Cole Kmet's 40-minute interview with Hoge and Jahns, and you can vote on whether these keep coming.",
-   "tab": "today"
-  },
-  {
    "text": "What fans are saying: most laughed that Tyrique Stevenson landed in Miami, and several who watched the Vikings win came away less worried. Add your take. It is free.",
    "tab": "pulse"
   },
@@ -4308,7 +4391,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Fri Dec 11, 5:30 PM ET",
+ "updated_label": "Sat Dec 12, 5:30 PM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -5900,220 +5983,31 @@
   },
   "poster": "media/gus-2026-12-06.jpg"
  },
- "feature": {
-  "label": "Chris's pick",
-  "title": "Cole Kmet is coming home",
-  "paras": [
-   "Cole Kmet, one of the anchors of this team, hasn't played since he hurt his knee against the Patriots on Oct. 22. On Wednesday night he sat down with CHGO's Adam Hoge and Adam Jahns for about 40 minutes.",
-   "He's due back in Chicago this weekend, Hoge said, and will rehab at Halas Hall. Cole hopes to be on the sideline for the Packers on Christmas.",
-   "He knew right away his season was probably over. Surgeons gave him different plans, so he went with his gut and had surgery in Los Angeles. After the interview, Hoge said it's more than an ACL, and there's no timetable yet. Cole rehabs four or five hours a day. \"I'll never take for granted walking again,\" he said.",
-   "He's stayed close to the team from LA. Colston Loveland and some of the quarterbacks send him some of the opening plays the night before games, so he has an idea of what's coming. Ben Johnson has FaceTimed him an hour before kickoff. When Rome Odunze did Cole's touchdown celebration on Thanksgiving, Cole rewound it, and it brought tears to his eyes. Before the season he said this team could win a Super Bowl. He says it again in this interview.",
-   "Then there's the stanky leg. You think you know how Ben Johnson's dance started. You probably don't. It started at a Friday practice, and at first the players thought it was terrible. Cole tells the rest. He also explains why Darnell Wright got scared of tight ends coach Jim Dray, and how Theo Benedet ate a steak platter meant for four by himself. The interview starts four minutes into the video below.",
-   "My take: Cole misses his teammates as much as the game, and he can't wait to get back to them.",
-   "Why CHGO? Hoge and Jahns have covered the Bears for more than a decade. They got the interview a lot of us wanted to hear, and they let him talk. When I want to know what's really going on with this team, they're one of my first stops."
-  ],
-  "sources": [
-   {
-    "label": "CHGO: Cole Kmet with Adam Hoge and Adam Jahns",
-    "url": "https://www.youtube.com/watch?v=PSIBNzETNh4&t=245s"
-   },
-   {
-    "label": "ESPN via ABC7: Kmet out for the season",
-    "url": "https://abc7chicago.com/post/bears-te-cole-kmet-season-knee-injury-patriots/19973368/"
-   }
-  ],
-  "today": true,
-  "id": "pick-2026-12-10-kmet",
-  "video": {
-   "title": "Cole Kmet on Injury Recovery, Bears Culture, and the Dolphins Game",
-   "channel": "CHGO, YouTube",
-   "url": "https://www.youtube.com/watch?v=PSIBNzETNh4&t=245s",
-   "note": "The interview starts about 4 minutes in and runs about 40 minutes. Press play and it starts there."
-  }
- },
  "_new": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "on": true,
-  "since": "Wed, Dec 9",
+  "since": "Fri, Dec 11",
   "keys": [
-   "coach|1c7729a961",
-   "coach|d86b9abae5",
-   "daily_video|f7fb96b6f5",
-   "fan_pulse.bears.themes|25cb01e37d",
-   "fan_pulse.bears.themes|a2f52801fe",
-   "fan_pulse.bears.themes|df718dba22",
-   "fan_pulse.opp.themes|207e005326",
-   "fan_pulse.quote|1d9b9be3dc",
-   "fan_pulse.trend|67ab479c90",
-   "fan_pulse.trend|dc8ffb14b5",
-   "fans.posts.items|0a48d52d3f",
-   "fans.posts.items|13f1b23cef",
-   "fans.posts.items|2d2d248ed3",
-   "fans.posts.items|60fb9cb466",
-   "fans.posts.items|6c33c103bd",
-   "fans.posts.items|877f524ac7",
-   "feature|45795696af",
-   "fresh.items|02823af2ea",
-   "fresh.items|0501cd01c7",
-   "fresh.items|1fad9a84ca",
-   "fresh.items|3eab8124eb",
-   "fresh.items|5447aabd80",
-   "fresh.items|8eec16e018",
-   "fresh.items|c0a95226c4",
-   "fresh.items|f3d224ac9b",
-   "huddle.items|43c1c17c95",
-   "huddle.items|493eb83a77",
-   "huddle.items|dc4f5306b4",
-   "huddle.items|f4d2691cfc",
-   "injuries.rows|15c76ac871",
-   "injuries.rows|19f728b86f",
-   "injuries.rows|6257003362",
-   "injuries.rows|918aa8104c",
-   "injuries.rows|9bbecee15c",
-   "ir.rows|777620e6a4",
-   "ir.rows|d3aee8dd9c",
-   "next_game.analysis|8cc2c26dc5",
-   "next_game.bold|762d4364b4",
-   "next_game.bold|d5462c7361",
-   "next_game.experts.rows|01273be523",
-   "next_game.experts.rows|01e8a60d94",
-   "next_game.experts.rows|04a0d02692",
-   "next_game.experts.rows|08722a81c7",
-   "next_game.experts.rows|197d0936c9",
-   "next_game.experts.rows|1f9be80a18",
-   "next_game.experts.rows|205b0394a5",
-   "next_game.experts.rows|269d9fc939",
-   "next_game.experts.rows|28ad18929d",
-   "next_game.experts.rows|32ab15ab89",
-   "next_game.experts.rows|35724ad088",
-   "next_game.experts.rows|35c0b55797",
-   "next_game.experts.rows|3867dd7a5a",
-   "next_game.experts.rows|3caf33b8f3",
-   "next_game.experts.rows|4150ca4d24",
-   "next_game.experts.rows|44763139e0",
-   "next_game.experts.rows|459db8fe3d",
-   "next_game.experts.rows|4a37b7f4e9",
-   "next_game.experts.rows|4e708deb1f",
-   "next_game.experts.rows|504e10a86e",
-   "next_game.experts.rows|5112f5390d",
-   "next_game.experts.rows|56d5653dfc",
-   "next_game.experts.rows|56e0c0364f",
-   "next_game.experts.rows|5996a03bed",
-   "next_game.experts.rows|60a4ddb2df",
-   "next_game.experts.rows|61e4634bdc",
-   "next_game.experts.rows|62430bd0de",
-   "next_game.experts.rows|718738b18f",
-   "next_game.experts.rows|7263c9d8a5",
-   "next_game.experts.rows|73313b2f59",
-   "next_game.experts.rows|796da703aa",
-   "next_game.experts.rows|7a83f911fc",
-   "next_game.experts.rows|7d8b409b0d",
-   "next_game.experts.rows|7f16c6dcfd",
-   "next_game.experts.rows|8a282bf8d4",
-   "next_game.experts.rows|8fd7549bb0",
-   "next_game.experts.rows|96c48b9676",
-   "next_game.experts.rows|98a08112d0",
-   "next_game.experts.rows|9a5d23e789",
-   "next_game.experts.rows|9f65781c75",
-   "next_game.experts.rows|b379085cad",
-   "next_game.experts.rows|b904e3846c",
-   "next_game.experts.rows|b9b412a04c",
-   "next_game.experts.rows|c918f6415d",
-   "next_game.experts.rows|cb2403f287",
-   "next_game.experts.rows|de8a046e23",
-   "next_game.experts.rows|e2ab8ff600",
-   "next_game.experts.rows|fb02b1f237",
-   "next_game.keys|6c624c3f88",
-   "next_game.line|10837734be",
-   "next_game.line|ab51ca1572",
-   "next_game.line|c4921bb683",
-   "next_game.line|d4959f392b",
-   "next_game.opp_injuries.rows|092afde1a9",
-   "next_game.opp_injuries.rows|2637ebdf99",
-   "next_game.opp_injuries.rows|4826364faf",
-   "next_game.opp_injuries.rows|4d5d5a54ff",
-   "next_game.opp_injuries.rows|766fbd20ca",
-   "next_game.opp_injuries.rows|7c7c8a5943",
-   "next_game.opp_injuries.rows|9aef22e90f",
-   "next_game.opp_injuries.rows|ac2e922afc",
-   "next_game.opp_injuries.rows|dbf45de359",
-   "next_game.opp_injuries.rows|e6a4412823",
-   "next_game.opp_injuries.rows|ee22ad3263",
-   "next_game.opp_ir.rows|39c24ed339",
-   "next_game.opp_ir.rows|8e41459e6a",
-   "next_game.picks|318d47e6b9",
-   "next_game.picks|710040401b",
-   "next_game.picks|843ef33543",
-   "next_game.scouting|6e8e29eab4",
-   "next_game.scouting|88bca1d48a",
-   "next_game.snapshot|8d57a1ca00",
-   "next_game.snapshot|ed610e607c",
-   "next_game.watch|ca973b8e25",
-   "opinions.chicago|12c42fed08",
-   "opinions.chicago|1bde99ca6c",
-   "opinions.chicago|e50fb40d74",
-   "opinions.chicago|f285eb1a57",
-   "opinions.chicago|fdd2f2c03e",
-   "opinions.interesting|50b92bcede",
-   "opinions.interesting|89598099c0",
-   "opinions.interesting|b78ed2a94f",
-   "opinions.interesting|ea67a07494",
-   "opinions.national|03eb6b09e6",
-   "opinions.national|2c53e79e15",
-   "opinions.national|7bb834d690",
-   "opinions.national|b065c7577e",
-   "opinions.national|ce43fcfd83",
-   "opinions.shows|0d8edd0051",
-   "opinions.shows|7a64f641cb",
-   "opinions.shows|bbb6757d16",
-   "opinions.shows|d1effedd44",
-   "opinions.shows|ebf932a10e",
-   "opinions.spotlight|0bc0213a3f",
-   "opinions.summary|483f0d3b71",
-   "overview.consensus|13e6034d88",
-   "overview.consensus|3190e8a019",
-   "overview.consensus|3745201f4e",
-   "overview.consensus|410d39554e",
-   "overview.needs|16a1621a2d",
-   "overview.needs|a4990b0eef",
-   "overview.week|f87d02a53a",
-   "pressers.items|2f191d33ea",
-   "pressers.items|4872a17119",
-   "pressers.items|d08b2cbdff",
-   "quick_hits|07da4f970f",
-   "quick_hits|0b7a2bafda",
-   "quick_hits|1a217fc5f9",
-   "quick_hits|239261b490",
-   "quick_hits|584f3bfe6f",
-   "quick_hits|5db625c132",
-   "quick_hits|6c6e28c38a",
-   "quick_hits|7d1fc36c2a",
-   "quick_hits|7e4732a7d4",
-   "quick_hits|8c9e6d85f8",
-   "quick_hits|c7f7432e63",
-   "quick_hits|e0693a7d70",
-   "quick_hits|f8e976dce3",
-   "rooting.rows|132e3e2882",
-   "rooting.rows|6b12feb218",
-   "roster.items|0d8a2df649",
-   "roster.items|10bd4e7bd3",
-   "roster.items|36eaf7627d",
-   "roster.items|7aef16df8d",
-   "roster.items|c44d70594b",
-   "roster.items|e4dfe811a6",
-   "slobby|4a68fdaf54",
-   "standings.division|da7e023354",
-   "standings.nfc|9ed54210f8",
-   "trending|159d7d757c",
-   "trending|2403d6f398",
-   "trending|2dc0fcfc37",
-   "trending|6d497a627c",
-   "trending|a25a4da586",
-   "videos|3c01d03ce6",
-   "videos|d773941706",
-   "videos|dffcd76de7",
-   "week_picks|44ccc446c6",
-   "week_picks|5c844274fe"
+   "injuries.rows|279803656a",
+   "ir.rows|ec8b502191",
+   "next_game.analysis|a09747f24e",
+   "next_game.keys|eec6dc8b55",
+   "next_game.opp_injuries.rows|366b0c55cb",
+   "next_game.opp_injuries.rows|bb8f03cc8f",
+   "next_game.opp_injuries.rows|f6d0985f66",
+   "next_game.opp_ir.rows|e96e1102ef",
+   "next_game.opp_ir.rows|fcf1ee3eff",
+   "next_game.opp_leaders.rows|2f16f7cd42",
+   "next_game.opp_leaders.rows|3dd4a9b1b9",
+   "next_game.opp_leaders.rows|78910b9ce8",
+   "next_game.scouting|652434e3c4",
+   "next_game.scouting|c00d41773c",
+   "overview.week|6c2e620087",
+   "quick_hits|11490cc665",
+   "quick_hits|adb024ef0d",
+   "quick_hits|b5ae00ccf4",
+   "roster.items|079edd99e3",
+   "roster.items|4ab54477c3"
   ]
  }
 }
