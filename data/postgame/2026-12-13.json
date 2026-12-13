@@ -1,0 +1,39 @@
+{
+ "game": "Bears 29, Dolphins 23 (Sun Dec 13, 2026)",
+ "approved": {
+  "take": true,
+  "gus": false
+ },
+ "take": {
+  "id": "2026-12-13",
+  "label": "Instant take from Chris. One fan's view, not the site's.",
+  "title": "Bears 29, Dolphins 23: That was sloppy",
+  "paras": [
+   "That was sloppy. We won and I'll take it, but it felt like the Bears were already looking ahead to Buffalo. We had Miami stopped twice early, and penalties kept them alive. That turned into a touchdown, and we never really took control after that. Drops, penalties, missed tackles. Some will say the coaches kept the game plan simple so Buffalo has nothing new on film. Maybe. But the execution wasn't there. The injuries worry me more than the score. Miami is always a team the Bears have to watch. Hopefully this is the wake-up call, because if we play like that in the next four games, we are not winning the division.",
+   "No need to panic. Everyone has bad games, and good teams find ways to win them. The Bears do that. They win those games, and they usually bounce back. Now it's off to Buffalo. Josh Allen has 16 touchdowns and 12 interceptions, his worst ratio since his rookie year, so he needs a get-right game, and the Bears are the underdog for the first time in a while. We better strap 'em up and get ready."
+  ],
+  "today": true,
+  "sources": [
+   {
+    "label": "AP: Williams' highlight-reel TD pass helps Bears hold off Dolphins",
+    "url": "https://www.tsn.ca/nfl/article/williams-highlight-reel-td-pass-helps-bears-hold-off-dolphins-to-extend-win-streak-to-eight/"
+   },
+   {
+    "label": "NBC Chicago: Bears escape Miami with 29-23 win",
+    "url": "https://www.nbcchicago.com/news/local/chicago-bears-extend-winning-streak-escape-miami-with-29-23-win-over-dolphins/4028977/"
+   },
+   {
+    "label": "NFL.com: Josh Allen 2026 game log",
+    "url": "https://www.nfl.com/players/josh-allen/stats/logs/2026/"
+   },
+   {
+    "label": "NFL.com: Josh Allen career stats",
+    "url": "https://www.nfl.com/players/josh-allen/stats/career"
+   },
+   {
+    "label": "Fox Sports: Bears at Bills odds",
+    "url": "https://www.foxsports.com/nfl/week-15-chicago-bears-vs-buffalo-bills-dec-19-2026-game-boxscore-11100"
+   }
+  ]
+ }
+}

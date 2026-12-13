@@ -304,7 +304,7 @@ The keys (the builder draws them; with no key nothing shows):
 
 The approved file. A chat with Chris writes data/postgame/<game date>.json with take, fan_pbp and gus, and an approved block, like {"take": true, "fan_pbp": true, "gus": false}. The postgame run reads it if it exists and copies each piece marked true into content word for word. A piece marked false or missing stays off the page. Never write or edit a take or Gus's words in a run; those come only from that file. Gus's media files sit in media/ and are pushed by the chat.
 
-When there is no file, the postgame run builds content.fan_pbp itself:
+When there is no file, or the file has no fan_pbp key (Chris may approve his take and Gus before the fan read is done), the postgame run builds content.fan_pbp itself:
 1. Moments: every score, every turnover, the big review or penalty, and the final, five to eight in all, from ESPN's scoring plays and two recaps. Each with its game clock and the plain fact.
 2. Fans at each moment, in this order: the chat replay of the Bears Now "Live Streaming Scoreboard" stream for the game if YouTube has posted it (read 30 seconds to 3 minutes after the moment; stream offset = clock time minus the stream's start time), the comments under the NFL's and the Bears' clips of that play and the game highlights, then TikTok. X is off (section 19).
 3. Write fans as two or three plain sentences in our words, at most one quote under 15 words, people described and never named, no slur, insult or crude line repeated. Add opp only where the other team's fans had something to say. mood is one or two words. Mark the three biggest swings top.
