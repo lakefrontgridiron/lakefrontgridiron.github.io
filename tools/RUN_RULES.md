@@ -415,3 +415,18 @@ Rules:
 - The ledger also feeds the Monday task "Lakefront Gridiron fan ledger weekly (Mon)", which a run never does itself.
 - Nothing changes for readers yet. No new section, no random pull on the page, and no "New on the site" teaser under section 14. New fan numbers and the random pull go on the site only when Chris says so, after the weekly checks in the ledger's WEEKLY.md pass.
 - Only Chris, in a chat, can change this section.
+
+## 29. Character videos that are not Gus: content.clips (Chris, Dec 12, 2026). Builder v11.3.
+
+Chris, Dec 12: the welcome video with Ray, Dee, Dibs and Poppy goes on the site. A chat makes these videos and Chris approves each one. Runs never make, write or edit one.
+
+- content.clips = [{id, title, note, alt, media {type "video", src "media/..."}, poster "media/...", today}]. Each item shows as a card like the Gus card: on Today, under the headline, while today is true; otherwise on the Fun tab, under Gus.
+- Carry content.clips forward word for word in every issue, refresh and game-day edition. Do not drop an item, reword it or reorder the list. The media files sit in media/ and are pushed by the chat; leave media/ alone.
+- today: a new clip stays on Today through the next emailed issue. The first site refresh after that emailed issue sets its today to false, and it moves to Fun. A clip a chat adds on a game morning (Dibs's prediction, From the Rafters) stays on Today through that day's pregame issue and kickoff update; the postgame issue sets its today to false.
+- until: a clip may carry an until line that names the issue where it leaves Today (Chris, Dec 12). When it does, that line wins: leave today true in every edition before that issue, and set today to false in the issue it names. The welcome video (id welcome-2026-12-12) stays on Today through Sunday's postgame update and moves to Fun with the Monday, Dec 14 issue.
+- No AI label on the card (section 20, v10.8). About says it once.
+- Email: the next emailed issue after a clip is added carries one "New on the site" teaser for it, under section 14. One per issue, as always.
+
+## 30. Social links on the site (Chris, Dec 12, 2026). Builder v11.4.
+
+Chris, Dec 12: the site links to the Lakefront Gridiron social accounts, without X. The builder shows six small text buttons (YouTube, Facebook, Instagram, TikTok, Threads, Bluesky) in the footer under every tab and once in About. They come from the SOCIALS list at the top of tools/bears_builder.py. A run does nothing extra and never edits that list. No platform logos. X stays off the list until Chris says the account is restored (section 19).

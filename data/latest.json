@@ -6009,5 +6009,20 @@
    "roster.items|079edd99e3",
    "roster.items|4ab54477c3"
   ]
- }
+ },
+ "clips": [
+  {
+   "id": "welcome-2026-12-12",
+   "title": "Meet Ray, Dee and Dibs",
+   "note": "Ray and Dee read the comments so you don't have to. Dibs is mostly here for the brats.",
+   "alt": "Ray and Dee at their tailgate with Dibs and Poppy on the car roof, AI characters",
+   "media": {
+    "type": "video",
+    "src": "media/welcome-2026-12-12.mp4"
+   },
+   "poster": "media/welcome-2026-12-12.jpg",
+   "today": true,
+   "until": "Monday, Dec 14 issue"
+  }
+ ]
 }
