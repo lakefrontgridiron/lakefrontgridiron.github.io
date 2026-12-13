@@ -712,17 +712,17 @@
    ]
   },
   "opp_injuries": {
-   "note": "Sunday, Dec. 13: the Dolphins' inactives are not out yet. They come out at 11:30 AM ET. Saturday, Dec. 12: the Dolphins downgraded Malik Willis and Trey Moore to out. Neither was activated from injured reserve, per the Sun Sentinel and Dolphins On SI. Kyle McCord starts at quarterback, the Sun-Times reported. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler from the practice squad. Tyrique Stevenson's signing was not finished in time, so he will not play. The Dolphins' final report, posted on Dolphins.com Friday, Dec. 11, at 3:11 PM ET. Out: Jared Wayne. Doubtful: Ollie Gordon II, Austin Jackson and Trey Moore. Questionable: Malik Willis and Dante Trader Jr. The other five have no game status. Willis and Moore are on injured reserve and have to be activated by 4:00 PM ET Saturday to play; see the injured reserve list. Friday's changes: Jackson practiced on a limited basis for the first time this week, and Zayne Anderson and Jackson Woodard were upgraded to full. Wednesday's and Thursday's practice come from the Dolphins' injury report page, and Friday's from Dolphins Wire. Tyrique Stevenson, who ESPN reported is signing with Miami, was not on the Dolphins' roster or at practice Friday, Jeff Hafley said.",
+   "note": "Sunday, Dec. 13, inactives: Ollie Gordon II, Austin Jackson and Jared Wayne are inactive, along with Marcellas Dial Jr. and Christian Haynes, per Bears On SI. Dante Trader Jr., who was questionable, is active. Saturday, Dec. 12: the Dolphins downgraded Malik Willis and Trey Moore to out. Neither was activated from injured reserve, per the Sun Sentinel and Dolphins On SI. Kyle McCord starts at quarterback, the Sun-Times reported. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler from the practice squad. Tyrique Stevenson's signing was not finished in time, so he will not play. The Dolphins' final report, posted on Dolphins.com Friday, Dec. 11, at 3:11 PM ET. Out: Jared Wayne. Doubtful: Ollie Gordon II, Austin Jackson and Trey Moore. Questionable: Malik Willis and Dante Trader Jr. The other five have no game status. Willis and Moore are on injured reserve and have to be activated by 4:00 PM ET Saturday to play; see the injured reserve list. Friday's changes: Jackson practiced on a limited basis for the first time this week, and Zayne Anderson and Jackson Woodard were upgraded to full. Wednesday's and Thursday's practice come from the Dolphins' injury report page, and Friday's from Dolphins Wire. Tyrique Stevenson, who ESPN reported is signing with Miami, was not on the Dolphins' roster or at practice Friday, Jeff Hafley said.",
    "rows": [
     {
      "player": "Ollie Gordon II",
      "pos": "RB",
      "injury": "Ankle",
-     "status": "Did not practice all week. Miami elevated running back Carlos Washington Jr. on Saturday, which Dolphins On SI reads as a sign Gordon is unlikely to play. Jaylen Wright and Kaytron Allen are expected to split the carries, per the Miami Herald and Dolphins On SI.",
+     "status": "Inactive on Sunday, per CBS Sports. He did not practice all week. Jaylen Wright, Kaytron Allen and Carlos Washington Jr. are set to share the carries, per CBS Sports.",
      "wed": "DNP",
      "thu": "DNP",
      "fri": "DNP",
-     "game": "Doubtful"
+     "game": "Inactive"
     },
     {
      "player": "Austin Jackson",
@@ -732,7 +732,7 @@
      "wed": "DNP",
      "thu": "DNP",
      "fri": "Limited",
-     "game": "Doubtful"
+     "game": "Inactive"
     },
     {
      "player": "Jared Wayne",
@@ -742,7 +742,7 @@
      "wed": "DNP",
      "thu": "DNP",
      "fri": "DNP",
-     "game": "Out"
+     "game": "Inactive"
     },
     {
      "player": "Malik Willis",
@@ -778,7 +778,7 @@
      "player": "Dante Trader Jr.",
      "pos": "S",
      "injury": "Groin, quad",
-     "status": "Limited all week.",
+     "status": "Active on Sunday, per Bears On SI. Limited all week.",
      "wed": "Limited",
      "thu": "Limited",
      "fri": "Limited",
@@ -826,6 +826,14 @@
     }
    ],
    "sources": [
+    {
+     "label": "Bears On SI, Mike Moraitis: Bears and Dolphins inactives for Week 14 (Sunday, Dec. 13, 11:34 AM ET)",
+     "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-miami-dolphins-inactives-who-in-out-week-14-game"
+    },
+    {
+     "label": "CBS Sports: Ollie Gordon inactive for Sunday's game (Sunday, Dec. 13, 11:39 AM ET)",
+     "url": "https://www.cbssports.com/fantasy/football/news/dolphins-ollie-gordon-inactive-for-sundays-game/"
+    },
     {
      "label": "Sun Sentinel, on Yahoo Sports: Willis not activated, Moore ruled out, two elevated (Saturday, Dec. 12)",
      "url": "https://sports.yahoo.com/nfl/articles/dolphins-opt-against-malik-willis-211800138.html"
@@ -2026,7 +2034,7 @@
  ],
  "numbers_note": "Sources: ESPN team stats, the CBS Sports box score and Bears.com.",
  "injuries": {
-  "note": "Sunday, Dec. 13: D'Andre Swift (knee, questionable) is not expected to play, per Adam Schefter of ESPN and Ian Rapoport of NFL Network. Kyle Monangai is in line to start. Inactives are not out yet; both teams post them at 11:30 AM ET, 90 minutes before kickoff. Saturday, Dec. 12: the Bears downgraded Hayden Large (abdomen) to out and elevated tight end Qadir Ismail from the practice squad, per Pro Football Talk and the Bears' transactions page. Nothing else on the report changed. Friday, Dec. 11: the final report is out, from the Bears' Friday injury update. Kyler Gordon (shoulder) has no game status and is set to return after missing three games. Josh Blackwell (ankle) and Colston Loveland (knee) are out, and the Bears put Blackwell on injured reserve after the report came out. D'Andre Swift (knee) is questionable after three limited practices. Hayden Large (abdomen) is questionable too, but he is on injured reserve and has to be activated first. Wednesday's report was an estimate, because the Bears held a walkthrough. Caleb Williams and Darnell Wright are not on the report. We could not open the Bears' injury report page today, so the table comes from the Bears.com Friday injury update and matches five other outlets. Safety Coby Bryant is close to returning to practice; see the injured reserve list.",
+  "note": "Sunday, Dec. 13, inactives: D'Andre Swift (knee) and Colston Loveland (knee) are inactive, along with Keyshaun Elliott, Jordan McFadden and emergency third quarterback Case Keenum, per Bears On SI. Kyler Gordon is active. Earlier Sunday, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported Swift was not expected to play. Saturday, Dec. 12: the Bears downgraded Hayden Large (abdomen) to out and elevated tight end Qadir Ismail from the practice squad, per Pro Football Talk and the Bears' transactions page. Nothing else on the report changed. Friday, Dec. 11: the final report is out, from the Bears' Friday injury update. Kyler Gordon (shoulder) has no game status and is set to return after missing three games. Josh Blackwell (ankle) and Colston Loveland (knee) are out, and the Bears put Blackwell on injured reserve after the report came out. D'Andre Swift (knee) is questionable after three limited practices. Hayden Large (abdomen) is questionable too, but he is on injured reserve and has to be activated first. Wednesday's report was an estimate, because the Bears held a walkthrough. Caleb Williams and Darnell Wright are not on the report. We could not open the Bears' injury report page today, so the table comes from the Bears.com Friday injury update and matches five other outlets. Safety Coby Bryant is close to returning to practice; see the injured reserve list.",
   "rows": [
    {
     "player": "Josh Blackwell",
@@ -2046,17 +2054,17 @@
     "wed": "DNP (est.)",
     "thu": "DNP",
     "fri": "DNP",
-    "game": "Out"
+    "game": "Inactive"
    },
    {
     "player": "D'Andre Swift",
     "pos": "RB",
     "injury": "Knee",
-    "status": "Not expected to play Sunday, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported that morning. It would be the first game he has missed this season. Kyle Monangai is in line to start, per CBS Sports. He was limited all three days. The inactives at 11:30 AM ET make it official.",
+    "status": "Inactive on Sunday, the first game he has missed this season, per Bears On SI and NBC Sports. Kyle Monangai is in line to start. He was limited all three days and was listed as questionable.",
     "wed": "Limited (est.)",
     "thu": "Limited",
     "fri": "Limited",
-    "game": "Questionable"
+    "game": "Inactive"
    },
    {
     "player": "Kyler Gordon",
@@ -2080,6 +2088,14 @@
    }
   ],
   "sources": [
+   {
+    "label": "Bears On SI, Mike Moraitis: Bears and Dolphins inactives for Week 14 (Sunday, Dec. 13, 11:34 AM ET)",
+    "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-miami-dolphins-inactives-who-in-out-week-14-game"
+   },
+   {
+    "label": "NBC Sports: D'Andre Swift officially out for Week 14 (Sunday, Dec. 13)",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/dandre-swift-knee-officially-out-for-week-14"
+   },
    {
     "label": "CBS Sports: D'Andre Swift not expected to play, per Adam Schefter (Sunday, Dec. 13)",
     "url": "https://www.cbssports.com/fantasy/football/news/bears-dandre-swift-not-expected-to-play-sunday/"
@@ -4417,7 +4433,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Sun Dec 13, 10:15 AM ET",
+ "updated_label": "Sun Dec 13, 11:54 AM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -6026,21 +6042,33 @@
  ],
  "gameday": {
   "title": "Game day: Bears at Dolphins, Sunday, 1:00 PM ET",
-  "updated": "Sun Dec 13, 10:15 AM ET",
+  "updated": "Sun Dec 13, 11:54 AM ET",
   "lines": [
    "Kickoff: 1:00 PM ET (noon in Chicago) at Hard Rock Stadium in Miami Gardens, Florida.",
    "TV: CBS, with Kevin Harlan, Trent Green and Melanie Collins.",
    "The line: Bears by 15.5, with an over/under of 40.5 points (BetMGM, per Covers, updated Saturday at 6:49 PM ET).",
    "Weather: about 82 degrees and partly cloudy at kickoff, with a 13% chance of rain and wind of 12 to 20 mph, gusting to 27, per NFLWeather.com's forecast as of Saturday evening.",
-   "D'Andre Swift (knee, questionable) is not expected to play, per Adam Schefter of ESPN and Ian Rapoport of NFL Network. Kyle Monangai is in line to start.",
-   "Inactives are not out yet. Both teams post them at 11:30 AM ET, 90 minutes before kickoff.",
-   "Already ruled out for the Bears: Colston Loveland, Josh Blackwell and Hayden Large. For the Dolphins: Malik Willis, Trey Moore and Jared Wayne. Kyle McCord starts at quarterback for Miami."
+   "Bears inactives: D'Andre Swift (knee), Colston Loveland, Keyshaun Elliott and Jordan McFadden, with Case Keenum as the emergency third quarterback, per Bears On SI. Kyle Monangai is in line to start at running back, and Kyler Gordon is active.",
+   "Dolphins inactives: Ollie Gordon II (ankle), Austin Jackson, Jared Wayne, Marcellas Dial Jr. and Christian Haynes, per Bears On SI. Safety Dante Trader Jr., who was questionable, is active. Kyle McCord starts at quarterback.",
+   "Also out, on injured reserve: Josh Blackwell and Hayden Large for the Bears, and Malik Willis and Trey Moore for the Dolphins."
   ],
   "tv": [
    "ESPN Chicago radio (1000 AM): Jeff Joniak, Tom Thayer and Jason McKie call the game. In Spanish, Latino Mix 93.5 FM with Omar Ramos."
   ],
   "shows": [],
   "sources": [
+   {
+    "label": "Bears On SI, Mike Moraitis: Bears and Dolphins inactives for Week 14 (Sunday, Dec. 13, 11:34 AM ET)",
+    "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-miami-dolphins-inactives-who-in-out-week-14-game"
+   },
+   {
+    "label": "NBC Sports: D'Andre Swift officially out for Week 14 (Sunday, Dec. 13)",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-13/dandre-swift-knee-officially-out-for-week-14"
+   },
+   {
+    "label": "CBS Sports: Ollie Gordon inactive for Sunday's game (Sunday, Dec. 13, 11:39 AM ET)",
+    "url": "https://www.cbssports.com/fantasy/football/news/dolphins-ollie-gordon-inactive-for-sundays-game/"
+   },
    {
     "label": "CBS Sports: D'Andre Swift not expected to play, per Adam Schefter (Sunday, Dec. 13)",
     "url": "https://www.cbssports.com/fantasy/football/news/bears-dandre-swift-not-expected-to-play-sunday/"
