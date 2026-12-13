@@ -3,8 +3,8 @@
  "date_label": "Sunday, December 13, 2026",
  "issue": 11,
  "week_label": "Week 14: Dolphins week",
- "headline": "It's game day in Miami, and D'Andre Swift is not expected to play.",
- "dek": "The Bears play the Dolphins at 1:00 PM ET on CBS. D'Andre Swift is expected to miss the game with a knee injury, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported Sunday morning. Kyle Monangai is in line to start. Inactives for both teams come out at 11:30 AM ET. The line is still Bears by 15.5.",
+ "headline": "It's game day in Miami, and D'Andre Swift is out.",
+ "dek": "The Bears play the Dolphins at 1:00 PM ET on CBS. D'Andre Swift is inactive with his knee injury, so Kyle Monangai is in line to start, per the Bears' inactives list. Colston Loveland is also out, and Kyler Gordon is back. The line is still Bears by 15.5.",
  "scoreboard": {
   "label": "Final at Soldier Field, Sunday",
   "us": "Bears 27",
@@ -19,13 +19,13 @@
  },
  "overview": {
   "consensus": [
-   "Game-day morning brought one change. D'Andre Swift is not expected to play, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported, so Kyle Monangai is in line to start. Kyler Gordon plays for the first time in four games. Colston Loveland, Josh Blackwell and Hayden Large are out.",
+   "Game-day morning brought one change. D'Andre Swift is inactive with his knee injury, the Bears' inactives list shows, so Kyle Monangai is in line to start. Kyler Gordon plays for the first time in four games. Colston Loveland, Josh Blackwell and Hayden Large are out.",
    "What everyone agrees on: the Bears should win. Every score prediction we read picks them, whether it came from Chicago, a national outlet or Miami, and the line is 15.5 points at DraftKings. Brad Biggs of the Tribune has it 31-10.",
    "The worry is the offensive line. Ben Johnson allowed Friday that Joe Thuney could move from left guard to left tackle at some point, the Sun-Times reported, and Ozzy Trapilo may get snaps there Sunday. Matt Rooney of Bleacher Nation wrote that Theo Benedet has been too inconsistent to count on. Miami allows 3.7 yards a carry, sixth-best in the league.",
    "The argument is how hard to push. Biggs suggests fewer snaps for Jeffery Simmons if the game is in hand. ESPN's Seth Walder predicts at least 42 points, because Ben Johnson will not ease off. And the North got tighter: the Vikings won 10-9 on Thursday night and sit half a game back."
   ],
   "week": [
-   "Sunday morning: D'Andre Swift is not expected to play because of his knee, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported. Kyle Monangai is in line to start. Saturday: the Dolphins did not activate Malik Willis or Trey Moore from injured reserve, so both are out, and Kyle McCord starts at quarterback for the fifth straight game, the Sun-Times reported. Miami did not finish Tyrique Stevenson's signing by Saturday's deadline, so he will not play against his old team. The Bears downgraded Hayden Large to out and elevated tight end Qadir Ismail from the practice squad. Large stays on injured reserve. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler. Earlier in the week: the final injury reports came out Friday. Kyler Gordon has no game status and is set to return. Josh Blackwell and Colston Loveland are out, and the Bears put Blackwell on injured reserve. D'Andre Swift is questionable. On Thursday the Bears named Caleb Williams their Walter Payton Man of the Year club winner. That evening ESPN reported that Tyrique Stevenson, waived Tuesday, is signing with the Dolphins. On Friday Jeff Hafley said Stevenson was not on Miami's roster yet. The Vikings beat the Patriots 10-9 on Thursday night.",
+   "Sunday: D'Andre Swift is inactive because of his knee, after Adam Schefter of ESPN and Ian Rapoport of NFL Network reported in the morning that he would not play. Kyle Monangai is in line to start. Saturday: the Dolphins did not activate Malik Willis or Trey Moore from injured reserve, so both are out, and Kyle McCord starts at quarterback for the fifth straight game, the Sun-Times reported. Miami did not finish Tyrique Stevenson's signing by Saturday's deadline, so he will not play against his old team. The Bears downgraded Hayden Large to out and elevated tight end Qadir Ismail from the practice squad. Large stays on injured reserve. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler. Earlier in the week: the final injury reports came out Friday. Kyler Gordon has no game status and is set to return. Josh Blackwell and Colston Loveland are out, and the Bears put Blackwell on injured reserve. D'Andre Swift is questionable. On Thursday the Bears named Caleb Williams their Walter Payton Man of the Year club winner. That evening ESPN reported that Tyrique Stevenson, waived Tuesday, is signing with the Dolphins. On Friday Jeff Hafley said Stevenson was not on Miami's roster yet. The Vikings beat the Patriots 10-9 on Thursday night.",
    "Where it leaves the Bears: 10-2, first in the NFC North by half a game over the 10-3 Vikings, and the NFC's No. 2 seed. ESPN gives them a 50% chance to win the division: 52% with a win Sunday and 33% with a loss. They cannot clinch a playoff spot this weekend, per the NFL's list of Week 14 scenarios. After Miami come the Bills, Packers, Lions and Vikings."
   ],
   "needs": [
@@ -3186,9 +3186,9 @@
  "countdown_label": "at Dolphins, Hard Rock Stadium, 1:00 PM ET",
  "quick_hits": [
   {
-   "who": "ESPN and NFL Network",
-   "text": "D'Andre Swift is not expected to play against the Dolphins because of his knee, Adam Schefter and Ian Rapoport reported Sunday morning. He was limited in practice all week and has not missed a game this season. Kyle Monangai is expected to start.",
-   "url": "https://www.cbssports.com/fantasy/football/news/bears-dandre-swift-not-expected-to-play-sunday/"
+   "who": "Bears On SI",
+   "text": "D'Andre Swift is inactive against the Dolphins because of his knee, the Bears' list shows, as Adam Schefter and Ian Rapoport reported in the morning. He was limited in practice all week and had not missed a game this season. Kyle Monangai is expected to start.",
+   "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-miami-dolphins-inactives-who-in-out-week-14-game"
   },
   {
    "who": "Chicago Sun-Times",
@@ -4433,7 +4433,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Sun Dec 13, 11:54 AM ET",
+ "updated_label": "Sun Dec 13, 12:40 PM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
