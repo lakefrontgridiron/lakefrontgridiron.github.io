@@ -1,10 +1,10 @@
 {
- "date": "2026-12-12",
- "date_label": "Saturday, December 12, 2026",
- "issue": 10,
+ "date": "2026-12-13",
+ "date_label": "Sunday, December 13, 2026",
+ "issue": 11,
  "week_label": "Week 14: Dolphins week",
- "headline": "Malik Willis is out, so Miami starts Kyle McCord. Hayden Large is out too.",
- "dek": "Saturday's moves: the Dolphins did not activate Malik Willis from injured reserve, so Kyle McCord starts a fifth straight game, the Sun-Times reported. Tyrique Stevenson's signing was not finished in time, so he will not face the Bears. The Bears ruled out Hayden Large and elevated tight end Qadir Ismail from the practice squad.",
+ "headline": "It's game day in Miami, and D'Andre Swift is not expected to play.",
+ "dek": "The Bears play the Dolphins at 1:00 PM ET on CBS. D'Andre Swift is expected to miss the game with a knee injury, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported Sunday morning. Kyle Monangai is in line to start. Inactives for both teams come out at 11:30 AM ET. The line is still Bears by 15.5.",
  "scoreboard": {
   "label": "Final at Soldier Field, Sunday",
   "us": "Bears 27",
@@ -19,13 +19,13 @@
  },
  "overview": {
   "consensus": [
-   "The talk since Thursday is about who is in and who is out. Kyler Gordon plays Sunday for the first time in four games. Josh Blackwell went on injured reserve, and Colston Loveland misses a second straight game. D'Andre Swift is questionable.",
+   "Game-day morning brought one change. D'Andre Swift is not expected to play, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported, so Kyle Monangai is in line to start. Kyler Gordon plays for the first time in four games. Colston Loveland, Josh Blackwell and Hayden Large are out.",
    "What everyone agrees on: the Bears should win. Every score prediction we read picks them, whether it came from Chicago, a national outlet or Miami, and the line is 15.5 points at DraftKings. Brad Biggs of the Tribune has it 31-10.",
    "The worry is the offensive line. Ben Johnson allowed Friday that Joe Thuney could move from left guard to left tackle at some point, the Sun-Times reported, and Ozzy Trapilo may get snaps there Sunday. Matt Rooney of Bleacher Nation wrote that Theo Benedet has been too inconsistent to count on. Miami allows 3.7 yards a carry, sixth-best in the league.",
    "The argument is how hard to push. Biggs suggests fewer snaps for Jeffery Simmons if the game is in hand. ESPN's Seth Walder predicts at least 42 points, because Ben Johnson will not ease off. And the North got tighter: the Vikings won 10-9 on Thursday night and sit half a game back."
   ],
   "week": [
-   "Saturday: the Dolphins did not activate Malik Willis or Trey Moore from injured reserve, so both are out, and Kyle McCord starts at quarterback for the fifth straight game, the Sun-Times reported. Miami did not finish Tyrique Stevenson's signing by Saturday's deadline, so he will not play against his old team. The Bears downgraded Hayden Large to out and elevated tight end Qadir Ismail from the practice squad. Large stays on injured reserve. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler. Earlier in the week: the final injury reports came out Friday. Kyler Gordon has no game status and is set to return. Josh Blackwell and Colston Loveland are out, and the Bears put Blackwell on injured reserve. D'Andre Swift is questionable. On Thursday the Bears named Caleb Williams their Walter Payton Man of the Year club winner. That evening ESPN reported that Tyrique Stevenson, waived Tuesday, is signing with the Dolphins. On Friday Jeff Hafley said Stevenson was not on Miami's roster yet. The Vikings beat the Patriots 10-9 on Thursday night.",
+   "Sunday morning: D'Andre Swift is not expected to play because of his knee, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported. Kyle Monangai is in line to start. Saturday: the Dolphins did not activate Malik Willis or Trey Moore from injured reserve, so both are out, and Kyle McCord starts at quarterback for the fifth straight game, the Sun-Times reported. Miami did not finish Tyrique Stevenson's signing by Saturday's deadline, so he will not play against his old team. The Bears downgraded Hayden Large to out and elevated tight end Qadir Ismail from the practice squad. Large stays on injured reserve. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler. Earlier in the week: the final injury reports came out Friday. Kyler Gordon has no game status and is set to return. Josh Blackwell and Colston Loveland are out, and the Bears put Blackwell on injured reserve. D'Andre Swift is questionable. On Thursday the Bears named Caleb Williams their Walter Payton Man of the Year club winner. That evening ESPN reported that Tyrique Stevenson, waived Tuesday, is signing with the Dolphins. On Friday Jeff Hafley said Stevenson was not on Miami's roster yet. The Vikings beat the Patriots 10-9 on Thursday night.",
    "Where it leaves the Bears: 10-2, first in the NFC North by half a game over the 10-3 Vikings, and the NFC's No. 2 seed. ESPN gives them a 50% chance to win the division: 52% with a win Sunday and 33% with a loss. They cannot clinch a playoff spot this weekend, per the NFL's list of Week 14 scenarios. After Miami come the Bills, Packers, Lions and Vikings."
   ],
   "needs": [
@@ -47,6 +47,10 @@
    }
   ],
   "sources": [
+   {
+    "label": "CBS Sports: D'Andre Swift not expected to play, per Adam Schefter (Sunday, Dec. 13)",
+    "url": "https://www.cbssports.com/fantasy/football/news/bears-dandre-swift-not-expected-to-play-sunday/"
+   },
    {
     "label": "Sun-Times: Dolphins to start Kyle McCord; Stevenson not on the roster Sunday (Saturday, Dec. 12)",
     "url": "https://chicago.suntimes.com/bears/2026/12/12/dolphins-to-start-backup-qb-kyle-mccord-wont-have-former-bears-cb-tyrique-stevenson-on-roster-for-sunday"
@@ -313,7 +317,7 @@
    },
    {
     "label": "Weather",
-    "value": "About 81 degrees at kickoff, a 50% chance of showers, and southeast wind near 20 mph with gusts around 32, per sports meteorologist Kevin Roth's Friday update."
+    "value": "About 82 degrees and partly cloudy at kickoff, with a 13% chance of rain and wind of 12 to 20 mph, gusting to 27, per NFLWeather.com's forecast as of Saturday evening."
    }
   ],
   "line": [
@@ -708,7 +712,7 @@
    ]
   },
   "opp_injuries": {
-   "note": "Saturday, Dec. 12: the Dolphins downgraded Malik Willis and Trey Moore to out. Neither was activated from injured reserve, per the Sun Sentinel and Dolphins On SI. Kyle McCord starts at quarterback, the Sun-Times reported. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler from the practice squad. Tyrique Stevenson's signing was not finished in time, so he will not play. The Dolphins' final report, posted on Dolphins.com Friday, Dec. 11, at 3:11 PM ET. Out: Jared Wayne. Doubtful: Ollie Gordon II, Austin Jackson and Trey Moore. Questionable: Malik Willis and Dante Trader Jr. The other five have no game status. Willis and Moore are on injured reserve and have to be activated by 4:00 PM ET Saturday to play; see the injured reserve list. Friday's changes: Jackson practiced on a limited basis for the first time this week, and Zayne Anderson and Jackson Woodard were upgraded to full. Wednesday's and Thursday's practice come from the Dolphins' injury report page, and Friday's from Dolphins Wire. Tyrique Stevenson, who ESPN reported is signing with Miami, was not on the Dolphins' roster or at practice Friday, Jeff Hafley said.",
+   "note": "Sunday, Dec. 13: the Dolphins' inactives are not out yet. They come out at 11:30 AM ET. Saturday, Dec. 12: the Dolphins downgraded Malik Willis and Trey Moore to out. Neither was activated from injured reserve, per the Sun Sentinel and Dolphins On SI. Kyle McCord starts at quarterback, the Sun-Times reported. Miami elevated running back Carlos Washington Jr. and defensive tackle Matthew Butler from the practice squad. Tyrique Stevenson's signing was not finished in time, so he will not play. The Dolphins' final report, posted on Dolphins.com Friday, Dec. 11, at 3:11 PM ET. Out: Jared Wayne. Doubtful: Ollie Gordon II, Austin Jackson and Trey Moore. Questionable: Malik Willis and Dante Trader Jr. The other five have no game status. Willis and Moore are on injured reserve and have to be activated by 4:00 PM ET Saturday to play; see the injured reserve list. Friday's changes: Jackson practiced on a limited basis for the first time this week, and Zayne Anderson and Jackson Woodard were upgraded to full. Wednesday's and Thursday's practice come from the Dolphins' injury report page, and Friday's from Dolphins Wire. Tyrique Stevenson, who ESPN reported is signing with Miami, was not on the Dolphins' roster or at practice Friday, Jeff Hafley said.",
    "rows": [
     {
      "player": "Ollie Gordon II",
@@ -1396,6 +1400,10 @@
    {
     "label": "Sports Illustrated: Bears-Dolphins odds (FanDuel), Dec. 8",
     "url": "https://www.si.com/betting/bears-vs-dolphins-prediction-odds-spread-injuries-trends-for-nfl-week-14-2026"
+   },
+   {
+    "label": "NFLWeather.com: Bears at Dolphins forecast (read Sunday, Dec. 13)",
+    "url": "https://www.nflweather.com/games/2026/week-14/bears-at-dolphins"
    }
   ],
   "experts": {
@@ -2018,7 +2026,7 @@
  ],
  "numbers_note": "Sources: ESPN team stats, the CBS Sports box score and Bears.com.",
  "injuries": {
-  "note": "Saturday, Dec. 12: the Bears downgraded Hayden Large (abdomen) to out and elevated tight end Qadir Ismail from the practice squad, per Pro Football Talk and the Bears' transactions page. Nothing else on the report changed. Friday, Dec. 11: the final report is out, from the Bears' Friday injury update. Kyler Gordon (shoulder) has no game status and is set to return after missing three games. Josh Blackwell (ankle) and Colston Loveland (knee) are out, and the Bears put Blackwell on injured reserve after the report came out. D'Andre Swift (knee) is questionable after three limited practices. Hayden Large (abdomen) is questionable too, but he is on injured reserve and has to be activated first. Wednesday's report was an estimate, because the Bears held a walkthrough. Caleb Williams and Darnell Wright are not on the report. We could not open the Bears' injury report page today, so the table comes from the Bears.com Friday injury update and matches five other outlets. Safety Coby Bryant is close to returning to practice; see the injured reserve list.",
+  "note": "Sunday, Dec. 13: D'Andre Swift (knee, questionable) is not expected to play, per Adam Schefter of ESPN and Ian Rapoport of NFL Network. Kyle Monangai is in line to start. Inactives are not out yet; both teams post them at 11:30 AM ET, 90 minutes before kickoff. Saturday, Dec. 12: the Bears downgraded Hayden Large (abdomen) to out and elevated tight end Qadir Ismail from the practice squad, per Pro Football Talk and the Bears' transactions page. Nothing else on the report changed. Friday, Dec. 11: the final report is out, from the Bears' Friday injury update. Kyler Gordon (shoulder) has no game status and is set to return after missing three games. Josh Blackwell (ankle) and Colston Loveland (knee) are out, and the Bears put Blackwell on injured reserve after the report came out. D'Andre Swift (knee) is questionable after three limited practices. Hayden Large (abdomen) is questionable too, but he is on injured reserve and has to be activated first. Wednesday's report was an estimate, because the Bears held a walkthrough. Caleb Williams and Darnell Wright are not on the report. We could not open the Bears' injury report page today, so the table comes from the Bears.com Friday injury update and matches five other outlets. Safety Coby Bryant is close to returning to practice; see the injured reserve list.",
   "rows": [
    {
     "player": "Josh Blackwell",
@@ -2044,7 +2052,7 @@
     "player": "D'Andre Swift",
     "pos": "RB",
     "injury": "Knee",
-    "status": "Limited all three days. The Sun-Times says he seems likely to play. If he cannot, Kyle Monangai leads the backfield, with Salvon Ahmed and Roschon Johnson behind him, per Bears On SI.",
+    "status": "Not expected to play Sunday, Adam Schefter of ESPN and Ian Rapoport of NFL Network reported that morning. It would be the first game he has missed this season. Kyle Monangai is in line to start, per CBS Sports. He was limited all three days. The inactives at 11:30 AM ET make it official.",
     "wed": "Limited (est.)",
     "thu": "Limited",
     "fri": "Limited",
@@ -2072,6 +2080,14 @@
    }
   ],
   "sources": [
+   {
+    "label": "CBS Sports: D'Andre Swift not expected to play, per Adam Schefter (Sunday, Dec. 13)",
+    "url": "https://www.cbssports.com/fantasy/football/news/bears-dandre-swift-not-expected-to-play-sunday/"
+   },
+   {
+    "label": "ESPN story on 94.1 ESPN Radio: Swift likely out (Sunday, Dec. 13)",
+    "url": "https://www.espnradio941.com/2026/12/13/sources-bears-swift-likely-out-vs-dolphins-monangai-expected-to-start/"
+   },
    {
     "label": "Pro Football Talk: Bears elevate Qadir Ismail; Hayden Large downgraded to out (Saturday, Dec. 12)",
     "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-elevate-te-qadir-ismail-from-the-practice-squad"
@@ -3070,8 +3086,13 @@
    "link_text": "Sun Sentinel, on Yahoo Sports"
   }
  ],
- "question": "Kyler Gordon is back, and Tyrique Stevenson may be on the other sideline. Which Bear has the biggest day in Miami? Reply to this email.",
+ "question": "It's game day. With D'Andre Swift expected to sit, how many yards does Kyle Monangai run for in Miami? Reply to this email.",
  "archive": [
+  [
+   "2026-12-13",
+   "Sun Dec 13: It's game day in Miami, and D'Andre Swift is not expected to play.",
+   "Week 14 at Dolphins"
+  ],
   [
    "2026-12-12",
    "Sat Dec 12: Malik Willis is out, so Miami starts Kyle McCord. Hayden Large is out too.",
@@ -3144,10 +3165,15 @@
   ]
  ],
  "hq_url": "https://lakefrontgridiron.com",
- "countdown": "Dolphins in 1 day",
- "countdown_days": "1 day",
- "countdown_label": "at Dolphins, Sunday Dec. 13, 1:00 PM ET",
+ "countdown": "Dolphins today, 1:00 PM ET",
+ "countdown_days": "Today",
+ "countdown_label": "at Dolphins, Hard Rock Stadium, 1:00 PM ET",
  "quick_hits": [
+  {
+   "who": "ESPN and NFL Network",
+   "text": "D'Andre Swift is not expected to play against the Dolphins because of his knee, Adam Schefter and Ian Rapoport reported Sunday morning. He was limited in practice all week and has not missed a game this season. Kyle Monangai is expected to start.",
+   "url": "https://www.cbssports.com/fantasy/football/news/bears-dandre-swift-not-expected-to-play-sunday/"
+  },
   {
    "who": "Chicago Sun-Times",
    "text": "The Dolphins will start Kyle McCord on Sunday, Jason Lieser reports. They did not activate Malik Willis from injured reserve. Tyrique Stevenson's signing was not finished by Saturday's deadline, so he will not play against the Bears.",
@@ -4371,27 +4397,27 @@
  ],
  "teasers": [
   {
-   "text": "Final injury report: Kyler Gordon plays, Colston Loveland and Josh Blackwell are out, and D'Andre Swift is questionable. Miami lists Malik Willis as questionable and still has no starter at quarterback.",
+   "text": "D'Andre Swift is not expected to play today, Adam Schefter and Ian Rapoport reported. Kyle Monangai is in line to start. Inactives for both teams come out at 11:30 AM ET.",
    "tab": "injuries"
   },
   {
-   "text": "All 51 score predictions we read have the Bears winning. The average: Bears 34, Dolphins 13.",
-   "tab": "next-game"
-  },
-  {
-   "text": "The Vikings beat the Patriots 10-9 on Thursday night, so the Bears lead the North by half a game. The rooting guide has the three games that matter Sunday.",
+   "text": "New on the site: meet Ray, Dee and Dibs. Their short welcome video is on Today, right under the headline.",
    "tab": "today"
   },
   {
-   "text": "What fans are saying: most laughed that Tyrique Stevenson landed in Miami, and several who watched the Vikings win came away less worried. Add your take. It is free.",
-   "tab": "pulse"
+   "text": "Miami is about 82 degrees and windy, with gusts near 27 mph. The Bears are still favored by 15.5 points.",
+   "tab": "next-game"
   },
   {
-   "text": "Last call for score guesses. The Huddle has four so far, from 24-13 to 37-6. Send yours before Sunday.",
+   "text": "The rooting guide: three other games move the Bears' seed and division lead today. Pull for the Titans, Rams and Bills.",
+   "tab": "today"
+  },
+  {
+   "text": "Text or email Chris your live reactions during the game. The best ones go up in The Huddle after it.",
    "tab": "huddle"
   }
  ],
- "updated_label": "Sat Dec 12, 5:30 PM ET",
+ "updated_label": "Sun Dec 13, 10:15 AM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -5191,6 +5217,23 @@
  },
  "week_picks": [
   {
+   "title": "Dave Wannstedt wasn't shocked by Tyrique Stevenson's departure, previews Bears-Dolphins game",
+   "channel": "104.3 The Score, YouTube",
+   "url": "https://www.youtube.com/watch?v=vdhjuQTUbjc",
+   "note": "Friday's pick. 16 minutes. 22,000 views, read Friday at about 5:15 PM ET. Posted Thursday evening.",
+   "why": "Dave Wannstedt was the head coach of both teams, the Bears from 1993 to 1998 and the Dolphins from 2000 to 2004. On the Spiegel & Holmes Show he reacts to the Bears waiving Tyrique Stevenson and previews Sunday's game, per the description. It was one of the two most viewed new Bears videos from the channels we follow.",
+   "picked": "2026-12-11",
+   "crowd": {
+    "n": 13,
+    "line": "Not many comments here. Most are not worried about a 1-11 team, and one points out that Ben Johnson once worked for the Dolphins, so he will have the Bears ready. A couple joked about throwing deep if Tyrique Stevenson plays for Miami.",
+    "show_line": "1 liked hearing the coach talk about his two former teams. 1 thought he sounded off.",
+    "bears_pos": 6,
+    "bears_neg": 0,
+    "show_pos": 1,
+    "show_neg": 1
+   }
+  },
+  {
    "title": "Cole Kmet on Injury Recovery, Bears Culture, and the Dolphins Game",
    "channel": "CHGO, YouTube",
    "url": "https://www.youtube.com/watch?v=PSIBNzETNh4&t=245s",
@@ -5956,23 +5999,6 @@
    }
   ]
  },
- "daily_video": {
-  "title": "Dave Wannstedt wasn't shocked by Tyrique Stevenson's departure, previews Bears-Dolphins game",
-  "channel": "104.3 The Score, YouTube",
-  "url": "https://www.youtube.com/watch?v=vdhjuQTUbjc",
-  "note": "16 minutes. 22,000 views, read Friday at about 5:15 PM ET. Posted Thursday evening.",
-  "why": "Dave Wannstedt was the head coach of both teams, the Bears from 1993 to 1998 and the Dolphins from 2000 to 2004. On the Spiegel & Holmes Show he reacts to the Bears waiving Tyrique Stevenson and previews Sunday's game, per the description. It was one of the two most viewed new Bears videos from the channels we follow.",
-  "picked": "2026-12-11",
-  "crowd": {
-   "n": 13,
-   "line": "Not many comments here. Most are not worried about a 1-11 team, and one points out that Ben Johnson once worked for the Dolphins, so he will have the Bears ready. A couple joked about throwing deep if Tyrique Stevenson plays for Miami.",
-   "show_line": "1 liked hearing the coach talk about his two former teams. 1 thought he sounded off.",
-   "bears_pos": 6,
-   "bears_neg": 0,
-   "show_pos": 1,
-   "show_neg": 1
-  }
- },
  "gus": {
   "title": "The Last Honk: Gus on Bears 27, Jaguars 9",
   "note": "Gus the goose was born in the South Lot. After every Bears game he tells you how he feels, and how he feels is what the fans felt.",
@@ -5982,33 +6008,6 @@
    "src": "media/gus-2026-12-06.mp4"
   },
   "poster": "media/gus-2026-12-06.jpg"
- },
- "_new": {
-  "date": "2026-12-12",
-  "on": true,
-  "since": "Fri, Dec 11",
-  "keys": [
-   "injuries.rows|279803656a",
-   "ir.rows|ec8b502191",
-   "next_game.analysis|a09747f24e",
-   "next_game.keys|eec6dc8b55",
-   "next_game.opp_injuries.rows|366b0c55cb",
-   "next_game.opp_injuries.rows|bb8f03cc8f",
-   "next_game.opp_injuries.rows|f6d0985f66",
-   "next_game.opp_ir.rows|e96e1102ef",
-   "next_game.opp_ir.rows|fcf1ee3eff",
-   "next_game.opp_leaders.rows|2f16f7cd42",
-   "next_game.opp_leaders.rows|3dd4a9b1b9",
-   "next_game.opp_leaders.rows|78910b9ce8",
-   "next_game.scouting|652434e3c4",
-   "next_game.scouting|c00d41773c",
-   "overview.week|6c2e620087",
-   "quick_hits|11490cc665",
-   "quick_hits|adb024ef0d",
-   "quick_hits|b5ae00ccf4",
-   "roster.items|079edd99e3",
-   "roster.items|4ab54477c3"
-  ]
  },
  "clips": [
   {
@@ -6024,5 +6023,76 @@
    "today": true,
    "until": "Monday, Dec 14 issue"
   }
- ]
+ ],
+ "gameday": {
+  "title": "Game day: Bears at Dolphins, Sunday, 1:00 PM ET",
+  "updated": "Sun Dec 13, 10:15 AM ET",
+  "lines": [
+   "Kickoff: 1:00 PM ET (noon in Chicago) at Hard Rock Stadium in Miami Gardens, Florida.",
+   "TV: CBS, with Kevin Harlan, Trent Green and Melanie Collins.",
+   "The line: Bears by 15.5, with an over/under of 40.5 points (BetMGM, per Covers, updated Saturday at 6:49 PM ET).",
+   "Weather: about 82 degrees and partly cloudy at kickoff, with a 13% chance of rain and wind of 12 to 20 mph, gusting to 27, per NFLWeather.com's forecast as of Saturday evening.",
+   "D'Andre Swift (knee, questionable) is not expected to play, per Adam Schefter of ESPN and Ian Rapoport of NFL Network. Kyle Monangai is in line to start.",
+   "Inactives are not out yet. Both teams post them at 11:30 AM ET, 90 minutes before kickoff.",
+   "Already ruled out for the Bears: Colston Loveland, Josh Blackwell and Hayden Large. For the Dolphins: Malik Willis, Trey Moore and Jared Wayne. Kyle McCord starts at quarterback for Miami."
+  ],
+  "tv": [
+   "ESPN Chicago radio (1000 AM): Jeff Joniak, Tom Thayer and Jason McKie call the game. In Spanish, Latino Mix 93.5 FM with Omar Ramos."
+  ],
+  "shows": [],
+  "sources": [
+   {
+    "label": "CBS Sports: D'Andre Swift not expected to play, per Adam Schefter (Sunday, Dec. 13)",
+    "url": "https://www.cbssports.com/fantasy/football/news/bears-dandre-swift-not-expected-to-play-sunday/"
+   },
+   {
+    "label": "ESPN story on 94.1 ESPN Radio: Swift likely out, Monangai expected to start (Sunday, Dec. 13)",
+    "url": "https://www.espnradio941.com/2026/12/13/sources-bears-swift-likely-out-vs-dolphins-monangai-expected-to-start/"
+   },
+   {
+    "label": "Covers: Bears at Dolphins odds (updated Saturday, Dec. 12)",
+    "url": "https://www.covers.com/nfl/bears-vs-dolphins-picks-odds-dec-13-2026"
+   },
+   {
+    "label": "NFLWeather.com: Bears at Dolphins forecast",
+    "url": "https://www.nflweather.com/games/2026/week-14/bears-at-dolphins"
+   },
+   {
+    "label": "Bears.com: how to watch",
+    "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-miami-dolphins-2026-week-14-listen-stream-tv-radio-football-online-nfl"
+   }
+  ]
+ },
+ "_new": {
+  "date": "2026-12-13",
+  "on": true,
+  "since": "Fri, Dec 11",
+  "keys": [
+   "injuries.rows|279803656a",
+   "injuries.rows|5d56538133",
+   "ir.rows|ec8b502191",
+   "next_game.analysis|a09747f24e",
+   "next_game.keys|eec6dc8b55",
+   "next_game.opp_injuries.rows|366b0c55cb",
+   "next_game.opp_injuries.rows|bb8f03cc8f",
+   "next_game.opp_injuries.rows|f6d0985f66",
+   "next_game.opp_ir.rows|e96e1102ef",
+   "next_game.opp_ir.rows|fcf1ee3eff",
+   "next_game.opp_leaders.rows|2f16f7cd42",
+   "next_game.opp_leaders.rows|3dd4a9b1b9",
+   "next_game.opp_leaders.rows|78910b9ce8",
+   "next_game.scouting|652434e3c4",
+   "next_game.scouting|c00d41773c",
+   "next_game.watch|d2bb89954a",
+   "overview.consensus|02a9cacc8d",
+   "overview.week|b64ae87ff4",
+   "quick_hits|11490cc665",
+   "quick_hits|38121d7259",
+   "quick_hits|adb024ef0d",
+   "quick_hits|b5ae00ccf4",
+   "roster.items|079edd99e3",
+   "roster.items|4ab54477c3",
+   "week_picks|878a88dcfa"
+  ]
+ }
 }
