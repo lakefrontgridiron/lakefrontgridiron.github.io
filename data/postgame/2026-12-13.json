@@ -2,7 +2,7 @@
  "game": "Bears 29, Dolphins 23 (Sun Dec 13, 2026)",
  "approved": {
   "take": true,
-  "gus": false
+  "gus": true
  },
  "take": {
   "id": "2026-12-13",
@@ -35,5 +35,16 @@
     "url": "https://www.foxsports.com/nfl/week-15-chicago-bears-vs-buffalo-bills-dec-19-2026-game-boxscore-11100"
    }
   ]
+ },
+ "gus": {
+  "title": "The Last Honk: Gus on Bears 29, Dolphins 23",
+  "note": "Gus the goose was born in the South Lot. After every Bears game he tells you how he feels, and how he feels is what the fans felt.",
+  "today": true,
+  "media": {
+   "type": "video",
+   "src": "media/gus-2026-12-13.mp4"
+  },
+  "poster": "media/gus-2026-12-13.jpg",
+  "until": "Tue Dec 15 refresh"
  }
 }

@@ -4433,7 +4433,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Sun Dec 13, 6:45 PM ET",
+ "updated_label": "Sun Dec 13, 7:50 PM ET",
  "kickoff_iso": "2026-12-13T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -6016,14 +6016,15 @@
   ]
  },
  "gus": {
-  "title": "The Last Honk: Gus on Bears 27, Jaguars 9",
+  "title": "The Last Honk: Gus on Bears 29, Dolphins 23",
   "note": "Gus the goose was born in the South Lot. After every Bears game he tells you how he feels, and how he feels is what the fans felt.",
-  "today": false,
+  "today": true,
   "media": {
    "type": "video",
-   "src": "media/gus-2026-12-06.mp4"
+   "src": "media/gus-2026-12-13.mp4"
   },
-  "poster": "media/gus-2026-12-06.jpg"
+  "poster": "media/gus-2026-12-13.jpg",
+  "until": "Tue Dec 15 refresh"
  },
  "clips": [
   {
@@ -6038,6 +6039,18 @@
    "poster": "media/welcome-2026-12-12.jpg",
    "today": true,
    "until": "Monday, Dec 14 issue"
+  },
+  {
+   "title": "The Last Honk: Gus on Bears 27, Jaguars 9",
+   "note": "Gus the goose was born in the South Lot. After every Bears game he tells you how he feels, and how he feels is what the fans felt.",
+   "today": false,
+   "media": {
+    "type": "video",
+    "src": "media/gus-2026-12-06.mp4"
+   },
+   "poster": "media/gus-2026-12-06.jpg",
+   "id": "gus-2026-12-06",
+   "alt": "Gus the goose, an AI character"
   }
  ],
  "gameday": {
