@@ -4302,5 +4302,78 @@
   "on": false,
   "since": "",
   "keys": []
+ },
+ "fan_pbp": {
+  "title": "Fan play-by-play: Bears 29, Dolphins 23",
+  "note": "The game the way fans lived it. What fans posted in the minutes after each big play, from about 870 live chat messages in the Bears Now scoreboard stream replay and 78 comments under the NFL's and the Bears' highlights. People are described, never named. It is the fans' view, not a poll and not ours.",
+  "today": true,
+  "moments": [
+   {
+    "clock": "1st, 4:45",
+    "play": "Caleb Williams hits Kalif Raymond deep for a 30-yard touchdown. Bears 10, Dolphins 3.",
+    "fans": "The chat filled with Bear Down. One fan asked how a 1-11 team left Raymond that open. A few minutes earlier, fans thought another tight end had been hurt and were asking who was left.",
+    "mood": "Rolling"
+   },
+   {
+    "clock": "2nd, 12:34",
+    "play": "Kyle Monangai runs it in from 1 yard. Cairo Santos misses the extra point. Bears 16, Dolphins 3.",
+    "fans": "The kick got more talk than the touchdown. Some said Santos can't miss like that in the playoffs. Others pushed back: if the game is on the line, they still want him kicking.",
+    "mood": "Grumbling"
+   },
+   {
+    "clock": "2nd, 3:50",
+    "play": "Jaylen Wright runs in from 6 yards. Bears 16, Dolphins 10.",
+    "fans": "The chat was about one flag. Fans said a taunting call on Malik Muhammad II wiped out a third-down stop and kept the drive going. Many blamed the refs. Others said a 10-2 team should not be taunting a 1-11 team.",
+    "mood": "Steamed"
+   },
+   {
+    "clock": "3rd, 12:52",
+    "play": "A short Williams pass that a Miami defender gets a hand on ends up with Luther Burden III. He takes it 58 yards for a touchdown. Bears 26, Dolphins 13.",
+    "fans": "Game ball for Luther, the chat said, and some called it the play of the year. Under the highlights, fans said Burden took the ball right out of a defender's hands. A few noticed Williams did not look happy on the sideline.",
+    "mood": "Thrilled",
+    "top": true
+   },
+   {
+    "clock": "3rd, 8:54",
+    "play": "Kyle McCord finds Caleb Douglas for a 17-yard touchdown. Bears 26, Dolphins 20. McCord finished with 315 passing yards.",
+    "fans": "This was the low point. The chat filled with trap game and embarrassing, and fans said the Bears could not beat the worst team in football. They blamed missed tackles, the secondary and the refs. A few told everyone to relax, since no team plays well every week.",
+    "mood": "Panic",
+    "top": true
+   },
+   {
+    "clock": "4th, 1:16",
+    "play": "Daniel Carlson's 26-yard field goal makes it 29-23. Miami tries an onside kick and the Bears recover. Williams kneels it out.",
+    "fans": "Fans begged the hands team to get it, then typed that's game. The line posted most after was some version of ugly, but a win is a win. Others said the Bears lose without Burden's catch. Fans worried most about the injuries, and some said this win cost too many players.",
+    "opp": "The Dolphins fans who posted under the highlights were proud of the fight, and of the throwback uniforms.",
+    "mood": "Relieved",
+    "top": true
+   }
+  ],
+  "sources": [
+   {
+    "label": "Bears Now: Bears vs. Dolphins live streaming scoreboard (chat replay)",
+    "url": "https://www.youtube.com/watch?v=NkmStm_c8O8"
+   },
+   {
+    "label": "NFL: Bears vs. Dolphins game highlights (comments)",
+    "url": "https://www.youtube.com/watch?v=zYtbvkhUhps"
+   },
+   {
+    "label": "Chicago Bears: highlights vs. Miami (comments)",
+    "url": "https://www.youtube.com/watch?v=LVLFMhvVrhc"
+   },
+   {
+    "label": "Bears.com box score, Bears at Dolphins",
+    "url": "https://www.chicagobears.com/game-day/2026/reg-week14/bears-at-dolphins/box-score"
+   },
+   {
+    "label": "CBS Sports: scoring summary and team stats",
+    "url": "https://www.cbssports.com/nfl/gametracker/recap/NFL_20261213_CHI@MIA/"
+   },
+   {
+    "label": "ESPN recap: Bears 29, Dolphins 23",
+    "url": "https://www.espn.com/nfl/recap/_/gameId/401873111"
+   }
+  ]
  }
 }
