@@ -827,7 +827,7 @@
  },
  "coach": [
   {
-   "text": "Monday: he went through the tape from Miami with reporters. The press conference is on the Bears' YouTube channel and runs about 10 minutes.",
+   "text": "Monday: he went through the tape from Miami with reporters, by video from Halas Hall. The press conference is on the Bears' YouTube channel and runs about 10 minutes.",
    "url": "https://www.youtube.com/watch?v=PrFtbtIxI_g",
    "link_text": "Watch (YouTube)"
   },
@@ -3093,19 +3093,22 @@
   ],
   "how_to": "+850 means a $100 bet wins $850. A minus number, like -185, means you bet $185 to win $100. The percent is the same thing written as a chance out of 100."
  },
- "trending_note": "The most watched Bears videos since Sunday's game from the channels and outlets we trust, after the NFL's own highlights, which are in Rewatch the game above. Views read Monday, Dec. 14, about 5:15 PM ET.",
+ "trending_note": "The most watched Bears videos since Sunday's game from the channels and outlets we trust, after Today's video and the NFL's own highlights, which are in Rewatch the game above. Views read Monday, Dec. 14, about 5:15 PM ET.",
  "trending": [
-  {
-   "title": "Caleb Williams & Ben Johnson discuss Bears' close win vs Dolphins and challenging upcoming schedule",
-   "channel": "NFL on FOX, YouTube",
-   "url": "https://www.youtube.com/watch?v=OHqoOvv4s3o",
-   "note": "162,417 views. 11 minutes, posted Sunday after the game."
-  },
   {
    "title": "INSIDE THE LOCKER ROOM: Bears SURVIVE against Dolphins in Miami",
    "channel": "CHGO Sports, YouTube",
    "url": "https://www.youtube.com/watch?v=rGxWGKfFLjA",
-   "note": "71,407 views. 12 minutes, posted Sunday night."
+   "note": "71,407 views. 12 minutes, posted Sunday night.",
+   "crowd": {
+    "n": 20,
+    "line": "Loved Luther Burden III's steal and rookie Dillon Thieneman. Angry at the officiating. They noticed the coach was not pleased.",
+    "show_line": "1 fan liked seeing a favorite player interviewed. The rest were about the game.",
+    "bears_pos": 9,
+    "bears_neg": 3,
+    "show_pos": 1,
+    "show_neg": 0
+   }
   },
   {
    "title": "BEARS POSTGAME: Caleb Williams & Ben Johnson Survive UGLY Win Over Miami!",
@@ -3124,6 +3127,21 @@
    "channel": "Just Another Year Chicago: Bears, YouTube",
    "url": "https://www.youtube.com/watch?v=XL-GN1fQ63g",
    "note": "About 38,000 views. 10 minutes, posted Sunday night. The title is the channel's."
+  },
+  {
+   "title": "JUST IN: Devin Bush OUT FOR SEASON With Torn ACL | Chicago Bears News",
+   "channel": "Bears Now by Chat Sports, YouTube",
+   "url": "https://www.youtube.com/watch?v=MPOuLCcpQz0",
+   "note": "About 15,000 views. 13 minutes, posted Monday. The title is the channel's.",
+   "crowd": {
+    "n": 20,
+    "line": "Sympathy for Devin Bush first, then worry. Several say it is D'Marco Jackson's time, and some doubt Bush will be ready when next season starts.",
+    "show_line": "No comments about the show itself among the 20 read.",
+    "bears_pos": 1,
+    "bears_neg": 8,
+    "show_pos": 0,
+    "show_neg": 0
+   }
   }
  ],
  "shorts": [
@@ -3199,7 +3217,7 @@
    "tab": "stats"
   }
  ],
- "updated_label": "Mon Dec 14, 5:26 PM ET",
+ "updated_label": "Mon Dec 14, 5:55 PM ET",
  "kickoff_iso": "2026-12-19T20:20:00-05:00",
  "leaders": {
   "rows": [
@@ -3588,215 +3606,113 @@
  },
  "fans": {
   "title": "Fan reactions",
-  "note": "These are still from the Dec. 6 win over the Jaguars and the week after it. We could not read the fan clips and comments on Sunday night or on Monday. For the Miami game, see the fan play-by-play above. New reactions go up with the next update.",
+  "note": "Reactions to the Dec. 13 win in Miami and the fans' week since. The Bears fan sections are updated through the week.",
   "celebrate": {
    "title": "Bears fans celebrating",
-   "note": "Most viewed first. YouTube counts were read Tuesday, Dec. 8, and the newest clip's on Wednesday. TikTok counts were read Sunday night.",
+   "note": "From YouTube, most viewed first. Views read Monday, Dec. 14. Each clip is described by its own title. TikTok, Instagram and Facebook were not read.",
    "items": [
     {
-     "title": "10-2 and we're just getting started",
-     "channel": "Chicago Bears, YouTube",
-     "url": "https://www.youtube.com/watch?v=KSro6TagN4w",
-     "note": "About 420,000 views, read Tuesday. The Bears' locker room clip. About 2 minutes."
+     "title": "INSIDE THE LOCKER ROOM: Bears SURVIVE against Dolphins in Miami",
+     "channel": "CHGO Sports, YouTube",
+     "url": "https://www.youtube.com/watch?v=rGxWGKfFLjA",
+     "note": "71,407 views. 12 minutes."
     },
     {
-     "title": "Ben Johnson's fired-up locker room speech, with the stanky leg at the end",
-     "channel": "Jeff Skversky, YouTube",
-     "url": "https://www.youtube.com/watch?v=_DvHxsGBp2U",
-     "note": "About 212,000 views, read Tuesday. 2 minutes. The description credits the Bears for the footage."
+     "title": "Bears vs. Dolphins Week 14 Livestream | Scoreboard, Commentary, Reactions & More!",
+     "channel": "Just Another Year Chicago: Bears, YouTube",
+     "url": "https://www.youtube.com/watch?v=1Z727IYbf3E",
+     "note": "28,909 views. The replay of the channel's live stream during the game, 3 hours 35 minutes."
     },
     {
-     "title": "we turned this game around babyyy",
-     "channel": "TikTok",
-     "url": "https://www.tiktok.com/@cwilliamstrack/video/7716326220962549022",
-     "note": "About 161,000 plays and 26,700 likes on TikTok, read Sunday night. The caption on screen: your boyfriend is a Chicago Bears fan, week 13. Posted Sunday evening."
+     "title": "Chicago Bears vs Dolphins LIVE! Watch Along, Play-by-Play & Reactions",
+     "channel": "MikeOnTheBench, YouTube",
+     "url": "https://www.youtube.com/watch?v=HGowK3tq91U",
+     "note": "11,544 views. A fan's watch-along, 3 hours 32 minutes."
     },
     {
-     "title": "7 in a rowwwwwww",
-     "channel": "Chicago Bears, TikTok",
-     "url": "https://www.tiktok.com/@chicagobears/video/7716318391027453197",
-     "note": "About 154,000 plays and 38,000 likes on TikTok, read Sunday night. The Bears' own clip, posted Sunday evening."
-    },
-    {
-     "title": "Bears postgame locker room after 27-9 victory over Jaguars",
-     "channel": "Chicago Bears, YouTube",
-     "url": "https://www.youtube.com/watch?v=ZX5kvXvZJtc",
-     "note": "About 86,000 views, read Tuesday. 14 minutes."
-    },
-    {
-     "title": "Rain or shine, Bears fans are the best",
-     "channel": "Chicago Bears, YouTube Short",
-     "url": "https://www.youtube.com/shorts/5e8o-qqozVE",
-     "note": "About 33,000 views, read Wednesday. The Bears' own clip, tagged for the rain and the fans. 48 seconds, posted Monday."
+     "title": "BEARS 11-2, 8 STRAIGHT | Escape in Miami + Around the NFL",
+     "channel": "Talk Yo Chi, YouTube",
+     "url": "https://www.youtube.com/watch?v=ev0cO0SNTJM",
+     "note": "About 3,600 views. A live fan show after the game, 2 hours 50 minutes."
     }
    ]
   },
   "posts": {
    "title": "What fans are saying",
-   "note": "From YouTube, newest first. The first three were read Friday, Dec. 11, the next three Thursday, Dec. 10, and the last two Wednesday, Dec. 9. A YouTube link opens the video, and the comment is under it.",
+   "note": "From the comments on YouTube, read Monday, Dec. 14, newest first. A YouTube link opens the video, and the comment is under it.",
    "items": [
     {
-     "who": "A Bears fan in the comments on Just Another Year Chicago",
-     "text": "After the Vikings' 10-9 win: \"Watching Minnesota last night I realized!!! We have nothing to worry about\"",
-     "url": "https://www.youtube.com/watch?v=e_ZSV-6CU9U",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on the Gronk & Jules Show",
-     "text": "On Rome Odunze's interview: \"ALL ROADS LEAD TO ROME\"",
-     "url": "https://www.youtube.com/watch?v=7uZFk7vVh9Q",
+     "who": "A Bears fan in the comments on Ben Johnson's Monday press conference",
+     "text": "On the four games left: \"Now the season really begins.\"",
+     "url": "https://www.youtube.com/watch?v=PrFtbtIxI_g",
      "link_text": "See it on YouTube"
     },
     {
      "who": "A Bears fan in the comments on Bears Now",
-     "text": "On the tight end's future: \"Cole needs to be a Bear his whole career.\"",
-     "url": "https://www.youtube.com/watch?v=9saGFCWW0ws",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on CHGO's Cole Kmet interview",
-     "text": "On the tight end, out since October: \"Cole is the definition of a Chicago Bear.\"",
-     "url": "https://www.youtube.com/watch?v=PSIBNzETNh4",
+     "text": "On the Devin Bush news: \"Why can't we have nice things?!?!?\"",
+     "url": "https://www.youtube.com/watch?v=MPOuLCcpQz0",
      "link_text": "See it on YouTube"
     },
     {
      "who": "A Bears fan in the comments on Just Another Year Chicago",
-     "text": "On Kyler Gordon and Coby Bryant: \"getting healthy just in time for a SUPER BOWL RUN\"",
-     "url": "https://www.youtube.com/watch?v=5Hvn8pExjMU",
+     "text": "On the injuries and the streak: \"We cannot catch a break this season but we again somehow find a way.\"",
+     "url": "https://www.youtube.com/watch?v=aKJNeWNfBkc",
      "link_text": "See it on YouTube"
     },
     {
-     "who": "A Bears fan in the comments on the Bears' Man of the Year video",
-     "text": "On Caleb Williams' nomination: \"Bring home the Walter Payton award back to Chicago!\"",
-     "url": "https://www.youtube.com/watch?v=oCIOLtWjixg",
+     "who": "A Bears fan in the comments on 104.3 The Score",
+     "text": "On the ugly win: \"im more concerned by the injuries than the performance.\"",
+     "url": "https://www.youtube.com/watch?v=fKY0st85958",
      "link_text": "See it on YouTube"
     },
     {
-     "who": "A Bears fan in the comments on Ben Johnson's Wednesday press conference",
-     "text": "On the head coach's new look: \"PLAYOFF BEARD ACTIVATED\"",
-     "url": "https://www.youtube.com/watch?v=m-r1pfFl17c",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on CHGO",
-     "text": "On the rookie who took the cornerback job: \"Malik Muhammad snatched up his spot and never looked back.\"",
-     "url": "https://www.youtube.com/watch?v=cfVjsuI9yPw",
+     "who": "A Bears fan in the comments on CHGO's locker room video",
+     "text": "Said Luther Burden III snatched the ball like it was \"the last Italian beef in the city limits.\"",
+     "url": "https://www.youtube.com/watch?v=rGxWGKfFLjA",
      "link_text": "See it on YouTube"
     }
    ]
   },
   "sources": [
    {
-    "label": "Just Another Year Chicago: the Vikings and Lions (YouTube)",
-    "url": "https://www.youtube.com/watch?v=e_ZSV-6CU9U"
+    "label": "NFL on FOX: Williams and Johnson's postgame press conference (comments)",
+    "url": "https://www.youtube.com/watch?v=OHqoOvv4s3o"
    },
    {
-    "label": "The Gronk & Jules Show: Rome Odunze (YouTube)",
-    "url": "https://www.youtube.com/watch?v=7uZFk7vVh9Q"
+    "label": "CHGO: inside the locker room in Miami (comments)",
+    "url": "https://www.youtube.com/watch?v=rGxWGKfFLjA"
    },
    {
-    "label": "Bears Now: Zavion Thomas and Cole Kmet (YouTube)",
-    "url": "https://www.youtube.com/watch?v=9saGFCWW0ws"
+    "label": "104.3 The Score: Olin Kreutz (comments)",
+    "url": "https://www.youtube.com/watch?v=fKY0st85958"
    },
    {
-    "label": "CHGO: Cole Kmet with Hoge and Jahns (YouTube comments, Dec 10)",
-    "url": "https://www.youtube.com/watch?v=PSIBNzETNh4"
+    "label": "Bears Now: Devin Bush out for the season (comments)",
+    "url": "https://www.youtube.com/watch?v=MPOuLCcpQz0"
    },
    {
-    "label": "Just Another Year Chicago: Coby Bryant and Kyler Gordon (YouTube comments, Dec 10)",
-    "url": "https://www.youtube.com/watch?v=5Hvn8pExjMU"
+    "label": "Just Another Year Chicago: roster news (comments)",
+    "url": "https://www.youtube.com/watch?v=aKJNeWNfBkc"
    },
    {
-    "label": "Chicago Bears: Walter Payton Man of the Year video (YouTube comments, Dec 10)",
-    "url": "https://www.youtube.com/watch?v=oCIOLtWjixg"
+    "label": "Chicago Bears: Ben Johnson's Monday press conference (comments)",
+    "url": "https://www.youtube.com/watch?v=PrFtbtIxI_g"
    },
    {
-    "label": "Chicago Bears: Ben Johnson's Wednesday press conference (comments)",
-    "url": "https://www.youtube.com/watch?v=m-r1pfFl17c"
+    "label": "Just Another Year Chicago: Week 14 livestream",
+    "url": "https://www.youtube.com/watch?v=1Z727IYbf3E"
    },
    {
-    "label": "CHGO: Bears emergency podcast on Tyrique Stevenson (comments)",
-    "url": "https://www.youtube.com/watch?v=cfVjsuI9yPw"
+    "label": "MikeOnTheBench: watch-along",
+    "url": "https://www.youtube.com/watch?v=HGowK3tq91U"
    },
    {
-    "label": "Bears Now: Austin Booker extension (comments)",
-    "url": "https://www.youtube.com/watch?v=DE8sXENb2Fk"
+    "label": "Talk Yo Chi: after the game",
+    "url": "https://www.youtube.com/watch?v=ev0cO0SNTJM"
    },
    {
-    "label": "Chicago Bears on YouTube: Rain or shine, Bears fans are the best",
-    "url": "https://www.youtube.com/shorts/5e8o-qqozVE"
-   },
-   {
-    "label": "Bears Now: playoff picture (comments)",
-    "url": "https://www.youtube.com/watch?v=lTMS6ZPNkhs"
-   },
-   {
-    "label": "Just Another Year Chicago: Booker and Thieneman (comments)",
-    "url": "https://www.youtube.com/watch?v=JpPtDcM2two"
-   },
-   {
-    "label": "104.3 The Score: Brad Biggs on the Dolphins game (comments)",
-    "url": "https://www.youtube.com/watch?v=ckrHaO2bY8U"
-   },
-   {
-    "label": "NFL on NBC: Pro Football Talk on the Bears (comments)",
-    "url": "https://www.youtube.com/watch?v=GZJoL_KFh5A"
-   },
-   {
-    "label": "Bears Now: overreactions (comments)",
-    "url": "https://www.youtube.com/watch?v=E9JlbNFpysI"
-   },
-   {
-    "label": "Jeff Skversky: Ben Johnson's locker room speech (comments)",
-    "url": "https://www.youtube.com/watch?v=_DvHxsGBp2U"
-   },
-   {
-    "label": "ESPN Chicago: Ben Johnson Coaches Show (comments)",
-    "url": "https://www.youtube.com/watch?v=RYZ1hzuwY1E"
-   },
-   {
-    "label": "YouTube search: Bears and Jaguars reactions, read Dec 6",
-    "url": "https://www.youtube.com/results?search_query=bears+jaguars+reaction"
-   },
-   {
-    "label": "YouTube search: Bears fans react to the Jaguars game, read Dec 6",
-    "url": "https://www.youtube.com/results?search_query=bears+fans+react+jaguars"
-   },
-   {
-    "label": "Chicago Bears on YouTube, Shorts",
-    "url": "https://www.youtube.com/@ChicagoBears/shorts"
-   },
-   {
-    "label": "TikTok search: Bears and Jaguars, read Dec 6",
-    "url": "https://www.tiktok.com/search/video?q=bears%20jaguars"
-   },
-   {
-    "label": "TikTok search: Chicago Bears fans, read Dec 6",
-    "url": "https://www.tiktok.com/search/video?q=chicago%20bears%20fans"
-   },
-   {
-    "label": "Chicago Bears on Instagram",
-    "url": "https://www.instagram.com/chicagobears/"
-   },
-   {
-    "label": "NFL: Jaguars vs. Bears game highlights (comments)",
-    "url": "https://www.youtube.com/watch?v=JeCHKnM9n0k"
-   },
-   {
-    "label": "Chicago Bears: highlights vs. the Jaguars (comments)",
-    "url": "https://www.youtube.com/watch?v=bf27HK4bSjQ"
-   },
-   {
-    "label": "Just Another Year Chicago: postgame (comments)",
-    "url": "https://www.youtube.com/watch?v=ud3ILjIlvlg"
-   },
-   {
-    "label": "FOX 32 Chicago: After The Whistle (comments)",
-    "url": "https://www.youtube.com/watch?v=2xDhnZQsdIs"
-   },
-   {
-    "label": "Mattydubs: how the game ended (comments)",
-    "url": "https://www.youtube.com/watch?v=600I4fzqFpI"
+    "label": "YouTube search: Bears fans react to the Dolphins game, read Dec. 14",
+    "url": "https://www.youtube.com/results?search_query=bears+fans+react+dolphins"
    }
   ]
  },
@@ -3835,19 +3751,13 @@
  },
  "qb": {
   "title": "Caleb Williams on film",
-  "note": "Film breakdowns of the Jaguars game, most watched first. Views read Monday, Dec. 14. The first breakdowns of the Miami game go in with the next update.",
+  "note": "Film breakdowns of the Miami game, most watched first. Views read Monday, Dec. 14. Chase Daniel's breakdown was not up yet.",
   "items": [
    {
-    "title": "NOBODY Realizes What Caleb Williams Is Becoming… | Bears QB Film Breakdown",
-    "channel": "Chase Daniel",
-    "url": "https://www.youtube.com/watch?v=iD-tHE4fgqE",
-    "note": "16 minutes, 71,904 views. Posted last Wednesday. The former NFL quarterback goes through the All-22 film, per the description."
-   },
-   {
-    "title": "This Is What Makes Caleb Williams DIFFERENT | Week 13 Film Analysis",
+    "title": "Everyone's Talking About the WRONG Caleb Williams Touchdown | Week 14 Film Analysis",
     "channel": "All Things QB, hosted by Tim Jenkins",
-    "url": "https://www.youtube.com/watch?v=XqsbBls0x1A",
-    "note": "33 minutes, 33,489 views."
+    "url": "https://www.youtube.com/watch?v=SJJs3lkv-lM",
+    "note": "29 minutes, 5,645 views. Posted Monday."
    }
   ]
  },
@@ -3894,17 +3804,45 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 150 Bears fan comments under the postgame videos and 560 Bears fan messages in the live chat during the game, read through Sunday at 10 PM ET. Bills fans have not been read yet, and nothing was read on Monday. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 269 Bears fan comments and 15 Bills fan comments under this week's videos, plus 560 Bears fan messages in the live chat during Sunday's game, read through Monday at 5:55 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "A win is a win, but let us never speak of this game again.",
-   "who": "A Bears fan in the comments under Ben Johnson's press conference",
-   "url": "https://www.youtube.com/watch?v=sek0xFBDN1c",
+   "text": "Don't apologize for wins. We have lost many after playing well.",
+   "who": "A Bears fan in the comments under the postgame press conference on NFL on FOX",
+   "url": "https://www.youtube.com/watch?v=OHqoOvv4s3o",
    "link_text": "See it on YouTube"
   },
   "bears": {
    "title": "What Bears fans are saying",
-   "mood": "After the game (Sunday): Glad to be 11-2, not happy about how. The crowd called it ugly, blamed the refs and is worried about the injuries before a short week at Buffalo.",
+   "mood": "Monday: Sad about Devin Bush and worried about the injuries, but steadier than Sunday. More of the crowd made peace with the ugly win, and they liked that the coach and quarterback did not.",
    "themes": [
+    {
+     "title": "Devin Bush will be missed",
+     "text": "The news on Bush drew sympathy first. Fans typed his number, 12, and wished him well, and some doubt he will be ready when next season starts. Then came the football question. Several said it is D'Marco Jackson's time, and others asked how expectations can stay the same with this many players hurt.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=MPOuLCcpQz0",
+       "text": "Bears Now on the Bush news (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=fKY0st85958",
+       "text": "Olin Kreutz on 104.3 The Score (comments)"
+      }
+     ]
+    },
+    {
+     "title": "They liked that nobody was satisfied",
+     "text": "The most liked comments under the postgame press conference praised the coach and quarterback for treating the win like a loss. Fans said they saw no locker-room victory video this week, and several expect a hard week of practice.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=OHqoOvv4s3o",
+       "text": "The postgame press conference on NFL on FOX (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=rGxWGKfFLjA",
+       "text": "CHGO in the locker room (comments)"
+      }
+     ]
+    },
     {
      "title": "Ugly, but a win is a win",
      "text": "Ugly was the word most of the crowd used, and a win is a win was the most common way they made peace with it. Many said it felt like a loss. Some noticed Ben Johnson did not look happy, and that there was no Good, Better, Best video from the locker room.",
@@ -3916,20 +3854,6 @@
       {
        "url": "https://www.youtube.com/watch?v=zYtbvkhUhps",
        "text": "NFL highlights (comments)"
-      }
-     ]
-    },
-    {
-     "title": "The injuries are the real worry",
-     "text": "Devin Bush and Cam Lewis were the names fans brought up most, and many asked which injury hurts most with Buffalo up next on a short week. A few said injuries happen and the next man will be ready.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=ViCetFex0oY",
-       "text": "Bears Now on the injuries (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=sek0xFBDN1c",
-       "text": "Ben Johnson's press conference (comments)"
       }
      ]
     },
@@ -3946,27 +3870,48 @@
        "text": "Bears highlights (comments)"
       }
      ]
-    },
-    {
-     "title": "Burden saved it, and the defense needs work",
-     "text": "Luther Burden got the game ball from the crowd, and several said the Bears lose without his catch. The defense took most of the blame: missed tackles, a shaky secondary and too little pressure on Kyle McCord, who threw for 315 yards. Some want more from Dennis Allen and a steadier run game from Ben Johnson.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=NkmStm_c8O8",
-       "text": "Bears Now live chat replay"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=zYtbvkhUhps",
-       "text": "NFL highlights (comments)"
-      }
-     ]
     }
    ]
   },
   "opp": {
    "title": "Bulletin board material: what Bills fans are saying",
-   "mood": "Not read yet. We could not read the comments on Monday. Bills fans go in with the next update.",
-   "themes": []
+   "mood": "Thrilled with Josh Allen after the comeback in Green Bay, and uneasy about a defense that gave up 37. One fan is already looking past the Bears to Denver on Christmas.",
+   "themes": [
+    {
+     "title": "Allen is back, but show it against the Bears",
+     "text": "Bills fans loved the comeback. One wrote that if Allen plays like that against the Bears, he will say Allen is back. Another predicted a 38-27 Bills win and said Allen would teach Caleb Williams a lesson.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Aar5GSY_JZk",
+       "text": "Shout! Buffalo Bills Podcast, postgame (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=1cEC310Q-18",
+       "text": "The Tracy Take: Bears at Bills prediction (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Their own defense worries them",
+     "text": "The most liked comment said Buffalo has to score 30 to 40 points to win a game. Others said the defense only looked good against backup quarterbacks and that the coaches adjust too late.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Aar5GSY_JZk",
+       "text": "Shout! Buffalo Bills Podcast, postgame (comments)"
+      }
+     ]
+    },
+    {
+     "title": "One eye on Christmas",
+     "text": "One Bills fan skipped the Bears and looked ahead to the Broncos on Christmas, which could decide the AFC's top seed. Another commenter picked Buffalo because the Bears are hurt and the game is in Orchard Park.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=1cEC310Q-18",
+       "text": "The Tracy Take: Bears at Bills prediction (comments)"
+      }
+     ]
+    }
+   ]
   },
   "trend_title": "The week so far",
   "trend_note": "One row for each day we read the comments this game week. The bar is the share that were positive.",
@@ -3978,44 +3923,84 @@
     "pos": 37,
     "neg": 82,
     "mixed": 31
+   },
+   {
+    "day": "Mon, Dec 14",
+    "line": "Steadier than Sunday. The crowd is sad about Devin Bush and worried about the injuries, but more of them made peace with the win and liked that the coach was not satisfied.",
+    "n": 119,
+    "pos": 43,
+    "neg": 35,
+    "mixed": 41
    }
   ],
   "words": [
    {
-    "w": "the refs",
-    "n": 82
+    "w": "injuries",
+    "n": 97
    },
    {
-    "w": "injuries",
-    "n": 58
+    "w": "the refs",
+    "n": 93
    },
    {
     "w": "Caleb Williams",
-    "n": 36
+    "n": 43
    },
    {
     "w": "Luther Burden III",
-    "n": 27
+    "n": 29
    },
    {
     "w": "a win is a win",
-    "n": 23
+    "n": 29
    },
    {
     "w": "Bills",
-    "n": 22
+    "n": 29
    },
    {
     "w": "Ben Johnson",
-    "n": 17
+    "n": 27
    },
    {
     "w": "Super Bowl",
-    "n": 16
+    "n": 19
    }
   ],
-  "words_note": "Counted across the 1,080 comments and live chat messages read so far this game week, which started with Sunday's game.",
+  "words_note": "Counted across the 1,199 comments and live chat messages read so far this game week, which started with Sunday's game.",
   "sources": [
+   {
+    "label": "NFL on FOX: Williams and Johnson's postgame press conference (comments)",
+    "url": "https://www.youtube.com/watch?v=OHqoOvv4s3o"
+   },
+   {
+    "label": "CHGO: inside the locker room in Miami (comments)",
+    "url": "https://www.youtube.com/watch?v=rGxWGKfFLjA"
+   },
+   {
+    "label": "104.3 The Score: Olin Kreutz (comments)",
+    "url": "https://www.youtube.com/watch?v=fKY0st85958"
+   },
+   {
+    "label": "Bears Now: Devin Bush out for the season (comments)",
+    "url": "https://www.youtube.com/watch?v=MPOuLCcpQz0"
+   },
+   {
+    "label": "Just Another Year Chicago: roster news (comments)",
+    "url": "https://www.youtube.com/watch?v=aKJNeWNfBkc"
+   },
+   {
+    "label": "Chicago Bears: Ben Johnson's Monday press conference (comments)",
+    "url": "https://www.youtube.com/watch?v=PrFtbtIxI_g"
+   },
+   {
+    "label": "Shout! Buffalo Bills Podcast: postgame from Lambeau (comments)",
+    "url": "https://www.youtube.com/watch?v=Aar5GSY_JZk"
+   },
+   {
+    "label": "The Tracy Take: Bears at Bills prediction (comments)",
+    "url": "https://www.youtube.com/watch?v=1cEC310Q-18"
+   },
    {
     "label": "Bears Now: live streaming scoreboard (chat replay)",
     "url": "https://www.youtube.com/watch?v=NkmStm_c8O8"
@@ -4213,7 +4198,16 @@
     "title": "BIG Bears Roster News | Signing a New TE After Stephen Carlson Injury Update + More Roster Updates",
     "channel": "Just Another Year Chicago: Bears, YouTube",
     "url": "https://www.youtube.com/watch?v=aKJNeWNfBkc",
-    "note": "15,854 views. 10 minutes, posted Monday. The title is the channel's."
+    "note": "15,854 views. 10 minutes, posted Monday. The title is the channel's.",
+    "crowd": {
+     "n": 20,
+     "line": "Glad for the win and the roster moves, down about the injuries. A couple hope Hayden Large is activated for Buffalo.",
+     "show_line": "1 fan praised the channel's live show Sunday. Many comments are the short cheers the host asks for.",
+     "bears_pos": 4,
+     "bears_neg": 1,
+     "show_pos": 1,
+     "show_neg": 0
+    }
    },
    {
     "title": "Chicago Bears Hit With An AVALANCHE Of Injury News",
@@ -4235,29 +4229,60 @@
    }
   ]
  },
+ "daily_video": {
+  "title": "Caleb Williams & Ben Johnson discuss Bears' close win vs Dolphins and challenging upcoming schedule",
+  "channel": "FOX Sports: NFL on FOX, YouTube",
+  "url": "https://www.youtube.com/watch?v=OHqoOvv4s3o",
+  "note": "11 minutes. 162,417 views when read Monday at 5:15 PM ET. Posted Sunday after the game.",
+  "why": "The most watched video since the game that is about the Bears from start to finish. It is Caleb Williams and Ben Johnson at the podium after the win, on the close score and the four games ahead.",
+  "picked": "2026-12-14",
+  "crowd": {
+   "n": 48,
+   "line": "Most are fine with an ugly win and like that the coach and quarterback were not. The injuries and the offensive line kept coming up.",
+   "show_line": "Almost nothing about the video itself: 1 fan complained that the reporters' questions cannot be heard.",
+   "bears_pos": 16,
+   "bears_neg": 10,
+   "show_pos": 0,
+   "show_neg": 1
+  }
+ },
  "_new": {
   "date": "2026-12-14",
   "on": true,
   "since": "Sun, Dec 13",
   "keys": [
+   "coach|067ab0dd59",
    "coach|815bff8496",
-   "coach|d1f50b1ac5",
+   "daily_video|24cab28159",
    "fan_pbp.moments|4809b9cace",
    "fan_pbp.moments|55f2a9ee7d",
    "fan_pbp.moments|63003ad733",
    "fan_pbp.moments|93b21af5b8",
    "fan_pbp.moments|d7ceaef8c0",
    "fan_pbp.moments|eb34a2a382",
-   "fan_pulse.bears.themes|0561f3cddb",
+   "fan_pulse.bears.themes|0c24a6b4c2",
    "fan_pulse.bears.themes|7b1817d388",
-   "fan_pulse.bears.themes|8ee3e36157",
+   "fan_pulse.bears.themes|ad1d8b5878",
    "fan_pulse.bears.themes|f186637ff3",
-   "fan_pulse.quote|bd3703ab14",
+   "fan_pulse.opp.themes|04568600c3",
+   "fan_pulse.opp.themes|06a01ce4b0",
+   "fan_pulse.opp.themes|6b057c57ec",
+   "fan_pulse.quote|ba15826738",
    "fan_pulse.trend|eac5f166da",
+   "fan_pulse.trend|fb8bf435a0",
+   "fans.celebrate.items|2c931f6235",
+   "fans.celebrate.items|46f5c1a537",
+   "fans.celebrate.items|4d41e76abe",
+   "fans.celebrate.items|ce30dd6fe7",
+   "fans.posts.items|18c8cd7fa3",
+   "fans.posts.items|5866d41d13",
+   "fans.posts.items|88fe695f57",
+   "fans.posts.items|95a28aa1a7",
+   "fans.posts.items|f1d64ffdc2",
+   "fresh.items|1d68676185",
    "fresh.items|292b8819a4",
    "fresh.items|38e0d46f72",
    "fresh.items|b9ffc5ea87",
-   "fresh.items|e2307bd516",
    "fresh.items|f6c773024c",
    "fresh.items|f83e5b8b54",
    "fun|589adbacc5",
@@ -4317,6 +4342,7 @@
    "overview.needs|a0c8fc3c8c",
    "overview.week|23397dd07a",
    "pressers.items|41e2b6f37f",
+   "qb.items|362d77eac7",
    "quick_hits|1a3cb315e1",
    "quick_hits|29f16b39ae",
    "quick_hits|6ab61cc932",
@@ -4339,11 +4365,11 @@
    "standings.if_today|7c4c14d9ca",
    "stats.extras|791c2781fb",
    "stats.ranks|28cec9c3c7",
-   "trending|34ae88d0e6",
+   "trending|03abae67c9",
    "trending|3bffb315c3",
    "trending|411f40dca7",
-   "trending|423a106e89",
    "trending|6e99b65ccd",
+   "trending|efd50ae50e",
    "videos|3ece78b30c",
    "videos|45793968ec",
    "videos|6aae29e494"
