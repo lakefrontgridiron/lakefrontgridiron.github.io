@@ -1,10 +1,10 @@
 {
- "date": "2026-12-15",
- "date_label": "Tuesday, December 15, 2026",
- "issue": 13,
+ "date": "2026-12-16",
+ "date_label": "Wednesday, December 16, 2026",
+ "issue": 14,
  "week_label": "Week 15: Bills week",
- "headline": "Colston Loveland is not expected to practice this week. Bush and Carlson go on injured reserve.",
- "dek": "Ben Johnson said Tuesday that tight end Colston Loveland is not expected to practice before Saturday night's game in Buffalo, per FOX 32. The Bears put Devin Bush and Stephen Carlson on injured reserve and signed linebacker Buddy Johnson to the roster. Safety Coby Bryant's practice window is opening, ESPN Chicago's David Kaplan reported. In Buffalo, the Bills put cornerback Dee Alford on injured reserve.",
+ "headline": "Coby Bryant is back at practice. Austin Booker missed again.",
+ "dek": "Safety Coby Bryant practiced Wednesday for the first time since August, on a limited basis, after the Bears opened his window to come off injured reserve, Shaw Local reports. Austin Booker, Ozzy Trapilo, Clark Phillips III, Cam Lewis and Colston Loveland did not practice. D'Andre Swift was a full participant. In Buffalo, defensive lineman Greg Gaines joined the injury report, limited with a calf injury.",
  "scoreboard": {
   "label": "Final at Hard Rock Stadium, Sunday",
   "us": "Bears 29",
@@ -994,14 +994,14 @@
  ],
  "numbers_note": "Sources: the CBS Sports and Bears.com box scores, Bears.com's By the Numbers, ESPN, the AP, the Sun-Times and Shaw Local.",
  "injuries": {
-  "note": "Bills week is a short one. The game is Saturday night, so the first practice report was due Tuesday. It was not on Bears.com when we looked at 5:15 PM ET, so no one has a practice status or a game status yet. Tuesday's news: the Bears put linebacker Devin Bush and tight end Stephen Carlson on injured reserve, so both moved to the injured reserve table below. Ben Johnson said tight end Colston Loveland is not expected to practice this week, per FOX 32. The Bears are opening safety Coby Bryant's practice window, ESPN Chicago's David Kaplan reported. The team had not announced that when we read it. Safety Cam Lewis has a sprained right ankle and is week to week, per ESPN's Jeremy Fowler. We read nothing new Tuesday on defensive end Austin Booker (oblique), cornerback Clark Phillips III (knee) or running back D'Andre Swift (knee).",
+  "note": "Bills week is a short one, with the game Saturday night. Tuesday's report was an estimate, since the Bears held a walkthrough. Wednesday was the first real practice. The Wed column below is Wednesday's practice, per Shaw Local. Thursday is the last practice, and game statuses come out after it. Not on Wednesday's report: D'Marco Jackson and Kyle Monangai.",
   "rows": [
    {
     "player": "Cam Lewis",
     "pos": "S",
     "injury": "Right ankle sprain",
-    "status": "Reported: A sprained right ankle, and he is week to week, per ESPN's Jeremy Fowler. He was hurt in the second quarter Sunday and wore a walking boot afterward.",
-    "wed": "-",
+    "status": "Did not practice Wednesday. Week to week with a sprained right ankle, per ESPN's Jeremy Fowler.",
+    "wed": "DNP",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
@@ -1010,8 +1010,18 @@
     "player": "Austin Booker",
     "pos": "DE",
     "injury": "Oblique",
-    "status": "Reported: Left in the fourth quarter Sunday and was listed as questionable to return.",
-    "wed": "-",
+    "status": "Did not practice Wednesday, his second straight day on the report, per Shaw Local and the Tribune's Brad Biggs. He was hurt Sunday.",
+    "wed": "DNP",
+    "thu": "-",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Ozzy Trapilo",
+    "pos": "LT",
+    "injury": "Foot",
+    "status": "Did not practice Wednesday, per Shaw Local. He was hurt Sunday.",
+    "wed": "DNP",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
@@ -1020,18 +1030,8 @@
     "player": "Clark Phillips III",
     "pos": "CB",
     "injury": "Knee",
-    "status": "Reported: Hobbled off with 1:29 left Sunday, per Bleacher Nation.",
-    "wed": "-",
-    "thu": "-",
-    "fri": "-",
-    "game": "Not out yet"
-   },
-   {
-    "player": "D'Marco Jackson",
-    "pos": "LB",
-    "injury": "Head",
-    "status": "Reported: Left Sunday with a head injury, per Bleacher Nation. No other outlet we read had it.",
-    "wed": "-",
+    "status": "Did not practice Wednesday, per Shaw Local. He was hurt Sunday.",
+    "wed": "DNP",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
@@ -1040,8 +1040,8 @@
     "player": "D'Andre Swift",
     "pos": "RB",
     "injury": "Knee",
-    "status": "Reported: Inactive Sunday, the first game he has missed this season. A Sun-Times headline said he may return Saturday.",
-    "wed": "-",
+    "status": "Full practice Wednesday, his first full practice in a week, per Shaw Local. He missed Sunday's win.",
+    "wed": "Full",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
@@ -1050,18 +1050,8 @@
     "player": "Colston Loveland",
     "pos": "TE",
     "injury": "Knee, sprained MCL",
-    "status": "Reported: Not expected to practice this week, Ben Johnson said Tuesday, per FOX 32. He has missed two straight games with a sprained MCL, per ESPN, and has not practiced since he was hurt on Thanksgiving.",
-    "wed": "-",
-    "thu": "-",
-    "fri": "-",
-    "game": "Not out yet"
-   },
-   {
-    "player": "Kyle Monangai",
-    "pos": "RB",
-    "injury": "Toe",
-    "status": "Reported: Said he is playing through turf toe from Week 4, per the Sun-Times. He carried 21 times Sunday.",
-    "wed": "-",
+    "status": "Did not practice Wednesday. Ben Johnson said Tuesday he is not expected to practice this week, per FOX 32.",
+    "wed": "DNP",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
@@ -1070,14 +1060,32 @@
     "player": "Hayden Large",
     "pos": "TE",
     "injury": "Abdomen",
-    "status": "Reported: Still on injured reserve. This is the last week of his 21-day practice window. The Bears have to activate him by Dec. 22 or he stays on injured reserve for the season, per Bears On SI.",
-    "wed": "-",
+    "status": "Full practice Wednesday, per Shaw Local. Still on injured reserve; the Bears have to activate him by Dec. 22 or he stays there for the season, per Bears On SI.",
+    "wed": "Full",
+    "thu": "-",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Coby Bryant",
+    "pos": "S",
+    "injury": "Knee",
+    "status": "Limited Wednesday in his first practice since August, after the Bears opened his 21-day window to come off injured reserve, per Shaw Local. He reportedly intercepted a pass, per Windy City Gridiron.",
+    "wed": "Limited",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
    }
   ],
   "sources": [
+   {
+    "label": "Shaw Local: Wednesday's injury report (Dec. 16)",
+    "url": "https://www.shawlocal.com/bears/2026/12/16/chicago-bears-injury-report-dandre-swift-fully-returns-to-practice-ahead-of-bills-game/"
+   },
+   {
+    "label": "Windy City Gridiron: Coby Bryant returns to practice",
+    "url": "https://www.windycitygridiron.com/chicago-bears-injuries/130023/bears-vs-bills-injury-report-coby-bryant-returns-to-practice"
+   },
    {
     "label": "Bears.com: roster moves, Dec. 15 (Bush and Carlson to injured reserve)",
     "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-2026-december-15"
@@ -2032,8 +2040,13 @@
    "link_text": "Bills.com"
   }
  ],
- "question": "With Devin Bush out, what worries you most about Buffalo: Josh Allen's legs, James Cook or the Bears' injuries? Reply to this email.",
+ "question": "Coby Bryant practiced for the first time since August. Should the Bears play him Saturday, or wait for the playoffs? Reply to this email.",
  "archive": [
+  [
+   "2026-12-16",
+   "Wed Dec 16: Coby Bryant is back at practice. Austin Booker missed again.",
+   "Week 15 at Bills"
+  ],
   [
    "2026-12-15",
    "Tue Dec 15: Colston Loveland is not expected to practice this week. Bush and Carlson go on injured reserve.",
@@ -2125,6 +2138,26 @@
  "countdown_days": "4 days",
  "countdown_label": "at Bills, Saturday Dec. 19, 8:20 PM ET",
  "quick_hits": [
+  {
+   "who": "Shaw Local",
+   "text": "Dennis Allen said Coby Bryant's return will be gradual, and praised him as a leader who plays the game the right way.",
+   "url": "https://www.shawlocal.com/bears/2026/12/16/what-chicago-bears-coordinators-said-wednesday-ahead-of-playing-the-bills/"
+  },
+  {
+   "who": "Shaw Local",
+   "text": "Press Taylor said Caleb Williams's completion rate has dipped as pressure and coverage have taken plays away, and he wants Williams to stay on his reads.",
+   "url": "https://www.shawlocal.com/bears/2026/12/16/what-chicago-bears-coordinators-said-wednesday-ahead-of-playing-the-bills/"
+  },
+  {
+   "who": "Shaw Local",
+   "text": "Special teams coordinator Richard Hightower said the Bears keep a file on every stadium, wind included, and have been asking around about Highmark Stadium, where they have never played.",
+   "url": "https://www.shawlocal.com/bears/2026/12/16/what-chicago-bears-coordinators-said-wednesday-ahead-of-playing-the-bills/"
+  },
+  {
+   "who": "Buffalo Rumblings",
+   "text": "The Bills added defensive lineman Greg Gaines to their injury report, limited with a calf injury. Greg Rousseau was limited for a second day.",
+   "url": "https://www.buffalorumblings.com/buffalo-bills-injuries/147860/bills-bears-each-add-a-defender-to-wednesdays-injury-report"
+  },
   {
    "who": "Bears.com",
    "text": "Tuesday's roster moves: linebacker Devin Bush and tight end Stephen Carlson went on injured reserve, and linebacker Buddy Johnson signed to the active roster.",
@@ -3375,31 +3408,23 @@
  ],
  "teasers": [
   {
-   "text": "Devin Bush has a torn ACL and is out for the season, ESPN reports. Stephen Carlson tore his ACL too, and Cam Lewis is week to week.",
+   "text": "D'Andre Swift was a full go Wednesday. Booker, Trapilo, Phillips, Lewis and Loveland all sat out. The full report is on the Injuries tab.",
    "tab": "injuries"
   },
   {
-   "text": "The Bills came back from 17 down to beat the Packers 40-37. The fuller scouting report on Buffalo is on the Game tab.",
+   "text": "Coby Bryant's first practice since August was a limited one, and he reportedly picked off a pass.",
+   "tab": "injuries"
+  },
+  {
+   "text": "Dennis Allen says Bryant's return will be gradual. The Bears are also studying the wind at Highmark Stadium, where they have never played.",
+   "tab": "opinions"
+  },
+  {
+   "text": "The Bills' injury report stayed short. Greg Gaines was the one new name.",
    "tab": "next-game"
-  },
-  {
-   "text": "The fan play-by-play from Miami is up: the game told through what fans said after each big play. Read it, then send your own take. It's free.",
-   "tab": "pulse"
-  },
-  {
-   "text": "Around the North: the Packers' loss was the one result that helped, and the Bears can clinch a playoff spot this weekend.",
-   "tab": "standings"
-  },
-  {
-   "text": "Ben Johnson went through the Miami tape with reporters on Monday. His press conference is up.",
-   "tab": "pressers"
-  },
-  {
-   "text": "Caleb Williams reached 10,000 passing yards faster than any Bears quarterback before him. That number and more are on the Stats tab.",
-   "tab": "stats"
   }
  ],
- "updated_label": "Tue Dec 15, 5:18 PM ET",
+ "updated_label": "Wed Dec 16, 8:15 PM ET",
  "kickoff_iso": "2026-12-19T20:20:00-05:00",
  "leaders": {
   "rows": [
@@ -4507,7 +4532,7 @@
   }
  },
  "_new": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "on": true,
   "since": "Mon, Dec 14",
   "keys": [
@@ -4526,7 +4551,14 @@
    "fresh.items|2e30325981",
    "fresh.items|8ae05b76c3",
    "fresh.items|beab1fc21f",
-   "injuries.rows|9f009af49b",
+   "injuries.rows|0ae6751dbd",
+   "injuries.rows|59eaffb62a",
+   "injuries.rows|5e359c8c23",
+   "injuries.rows|6b917ba770",
+   "injuries.rows|9fc71193ce",
+   "injuries.rows|d5b4fafbd6",
+   "injuries.rows|d8eb5caf17",
+   "injuries.rows|e4045b7059",
    "ir.rows|0dda1bfb9c",
    "ir.rows|3f21e69cb0",
    "ir.rows|97956dc450",
@@ -4541,6 +4573,10 @@
    "overview.week|67662ccf80",
    "pressers.items|ce41a8e9ca",
    "quick_hits|48d61e172e",
+   "quick_hits|5332978f77",
+   "quick_hits|5fd0462806",
+   "quick_hits|609414db05",
+   "quick_hits|64581d1545",
    "quick_hits|914c6da39d",
    "quick_hits|a655e333ad",
    "quick_hits|bf735a6b85",
