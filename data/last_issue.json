@@ -1,10 +1,10 @@
 {
- "date": "2026-12-18",
- "date_label": "Friday, December 18, 2026",
- "issue": 15,
+ "date": "2026-12-19",
+ "date_label": "Saturday, December 19, 2026",
+ "issue": 16,
  "week_label": "Week 15: Bills week",
- "headline": "Four Bears are out in Buffalo. Austin Booker is a game-time decision.",
- "dek": "Thursday's final report rules out Colston Loveland, Ozzy Trapilo, Cam Lewis and Clark Phillips III. Booker was limited Thursday and is questionable, and Ben Johnson says the call will go up to the deadline. D'Andre Swift practiced in full all week and plays. For the Bills, sack leader Greg Rousseau is questionable. A win or a tie Saturday night puts the Bears in the playoffs.",
+ "headline": "It's game day in Buffalo, and the line has moved to Bills by 3.5.",
+ "dek": "Kickoff is 8:20 PM ET on CBS. Austin Booker is still a game-time decision, it should be about 30 degrees with a light wind, and most of the fans we heard from want no part of easing off for a better playoff matchup.",
  "scoreboard": {
   "label": "Final at Hard Rock Stadium, Sunday",
   "us": "Bears 29",
@@ -14,18 +14,18 @@
   "seed": "No. 2 (a game and a half behind the 49ers)",
   "streak": "8 straight wins",
   "next": {
-   "text": "At the Bills, Saturday Dec. 19, 8:20 PM ET on CBS. Buffalo is 11-2 and the AFC's top seed. The Bills are 3-point favorites at FanDuel on Friday. A Bears win or tie clinches a playoff spot."
+   "text": "At the Bills tonight, 8:20 PM ET on CBS. Buffalo is 11-2 and the AFC's top seed. The Bills are 3.5-point favorites at FanDuel on Saturday. A Bears win or tie clinches a playoff spot."
   }
  },
  "overview": {
   "consensus": [
-   "The final injury report is the news. Colston Loveland, Ozzy Trapilo, Cam Lewis and Clark Phillips III are out for Saturday night, Bears.com reported Thursday. Austin Booker is questionable with an oblique injury after one limited practice. D'Andre Swift practiced in full all week and returns.",
-   "What everyone agrees on: points, and a close game. The score predictions we read average out to Bills 31, Bears 29, and the over/under of 56.5 is the highest of the week, per Yahoo Sports. Ben Johnson told reporters he sees a little of the Bears in how the Bills are built, and he expects it to come down to the end.",
-   "The worry is the run defense. James Cook has 1,326 rushing yards and a rushing touchdown in 12 straight games, and the Bears allow 4.8 yards a carry, which ranks 30th. Devin Bush is on injured reserve, and now the Bears may be without Booker, who has five sacks.",
-   "The argument is who wins. Bears On SI counted 46 national pickers and found 24 on the Bears and 22 on the Bills. The Chicago writers lean the other way: three of five at the Sun-Times and two of three at the Tribune picked Buffalo."
+   "It's game day, and the line moved overnight. The Bills are 3.5-point favorites at FanDuel on Saturday morning, up from 3 on Friday, and the Bears are +150 to win outright, per VegasInsider.",
+   "The injury news has not changed since Thursday. Colston Loveland, Ozzy Trapilo, Cam Lewis and Clark Phillips III are out, and Austin Booker is a game-time decision. Inactives come out at 6:50 PM ET.",
+   "What everyone agrees on: points, and a close game. The over/under sits at 55.5 to 56.5, and most score predictions we read have both teams in the high 20s or more.",
+   "The argument is who wins. Windy City Gridiron's staff picks the Bears five of seven, while most Chicago newspaper writers took the Bills. The fans we heard from mostly want the win and the top seed, and want nothing to do with easing off for a better playoff matchup."
   ],
   "week": [
-   "Since Wednesday evening: the final injury reports came out for both teams. Four Bears are out and three are questionable, Booker among them. For Buffalo, Greg Rousseau is questionable and tight end Keleki Latu is out. The 49ers beat the Chargers 31-21 on Thursday night to get to 13-1. Ben Johnson said he is frustrated with the Bears' screen passes. The Bears put playoff tickets on sale, and the line moved to Bills by 3.",
+   "Since Friday evening: the line moved to Bills by 3.5 at FanDuel. Windy City Gridiron's seven writers posted their picks, five for the Bears. The forecast held at about 30 degrees with a light wind. FOX 32 posted video from the team's charter flight to Buffalo, and no player's status changed.",
    "Where it leaves the Bears: 11-2, first in the NFC North by one game over the Lions and Vikings, and the NFC's No. 2 seed, now a game and a half behind the 49ers. A win or a tie Saturday clinches a playoff spot, and so does a Packers loss or tie against Miami on Sunday, per Bears.com. It would be the Bears' second straight playoff trip, which has not happened since 2005 and 2006, per the AP. The Lions and Vikings play each other Sunday night."
   ],
   "needs": [
@@ -47,6 +47,18 @@
    }
   ],
   "sources": [
+   {
+    "label": "VegasInsider: Week 15 odds (read Saturday, Dec. 19)",
+    "url": "https://www.vegasinsider.com/nfl/odds/las-vegas/"
+   },
+   {
+    "label": "Windy City Gridiron: staff picks (Saturday, Dec. 19)",
+    "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
+   },
+   {
+    "label": "FOX 32: inside the Bears' charter flight to Buffalo",
+    "url": "https://www.youtube.com/watch?v=JfTBIDPM4MY"
+   },
    {
     "label": "Bears.com: four players out for Saturday night (Thursday, Dec. 17)",
     "url": "https://chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo"
@@ -135,7 +147,7 @@
   "snapshot": [
    {
     "label": "When",
-    "value": "Saturday Dec. 19, 8:20 PM ET, Highmark Stadium"
+    "value": "Tonight, Saturday Dec. 19, 8:20 PM ET, Highmark Stadium"
    },
    {
     "label": "Bills",
@@ -147,13 +159,13 @@
    },
    {
     "label": "Line",
-    "value": "Bills by 3 (FanDuel and DraftKings on Friday, Dec. 18, per VegasInsider)"
+    "value": "Bills by 3.5 at FanDuel, by 3 at DraftKings (Saturday morning, per VegasInsider)"
    }
   ],
   "watch": [
    {
     "label": "Kickoff",
-    "value": "Saturday Dec. 19, 8:20 PM ET (7:20 PM in Chicago)"
+    "value": "Tonight, Saturday Dec. 19, 8:20 PM ET (7:20 PM in Chicago)"
    },
    {
     "label": "TV",
@@ -173,21 +185,21 @@
    },
    {
     "label": "Weather",
-    "value": "About 30 degrees at kickoff, with a southwest wind near 6 mph and wind chills in the 20s. A few flurries are possible, with no accumulating snow expected, per the Democrat and Chronicle, which cites AccuWeather and the National Weather Service. NFLWeather.com has it a little colder, at 26. Read Friday, Dec. 18."
+    "value": "About 30 degrees at kickoff, with a light south-southwest wind near 5 mph. WeatherQB has it feeling like 25 and NFLWeather.com like 21, both with a low chance of snow. Read Saturday morning, Dec. 19. One betting site, Sports Betting Dime, calls for gusty wind and snow squalls; the weather sites do not."
    }
   ],
   "line": [
    {
     "label": "Spread",
-    "value": "Bills by 3 at FanDuel, DraftKings, BetMGM and Caesars on Friday, Dec. 18, per VegasInsider. It was 2.5 on Tuesday."
+    "value": "Bills by 3.5 at FanDuel, BetMGM and Caesars on Saturday morning, and by 3 at DraftKings, per VegasInsider. It was 3 on Friday and 2.5 on Tuesday."
    },
    {
     "label": "Moneyline",
-    "value": "Bills -156, Bears +132 at FanDuel on Friday. DraftKings had Bills -160, Bears +135. On Tuesday FanDuel had Bills -142, Bears +120."
+    "value": "Bills -178, Bears +150 at FanDuel on Saturday. DraftKings had Bills -174, Bears +146. On Friday FanDuel had Bills -156, Bears +132."
    },
    {
     "label": "Over/under",
-    "value": "56.5 points at FanDuel and DraftKings on Friday, the same as Tuesday, per VegasInsider. It is the highest total of the week, per Yahoo Sports."
+    "value": "55.5 points at FanDuel and 56.5 at DraftKings on Saturday, per VegasInsider. It was 56.5 at both on Friday."
    }
   ],
   "picks": [
@@ -584,7 +596,7 @@
    ]
   },
   "opp_injuries": {
-   "note": "Buffalo's final report came out Thursday. Two players have a game status: Greg Rousseau is questionable and Keleki Latu is out. The Bills practiced Tuesday, Wednesday and Thursday. The Wed and Thu columns are those two practices, and there was no Friday practice. On Tuesday, Rousseau was limited, Latu sat out and T.J. Sanders was full. Connor McGovern, Christian Benford and Amani Hooker, who were banged up in Green Bay, were never on this week's report. Thursday's move: Buffalo signed safety Dell Pettus to the practice squad, per Bills.com. We found no practice squad elevations as of Friday afternoon.",
+   "note": "Buffalo's final report came out Thursday. Two players have a game status: Greg Rousseau is questionable and Keleki Latu is out. The Bills practiced Tuesday, Wednesday and Thursday. The Wed and Thu columns are those two practices, and there was no Friday practice. On Tuesday, Rousseau was limited, Latu sat out and T.J. Sanders was full. Connor McGovern, Christian Benford and Amani Hooker, who were banged up in Green Bay, were never on this week's report. Thursday's move: Buffalo signed safety Dell Pettus to the practice squad, per Bills.com. Bills.com showed no practice squad elevations when we looked Saturday morning. Inactives come out at 6:50 PM ET.",
    "rows": [
     {
      "player": "Greg Rousseau",
@@ -830,6 +842,14 @@
   ],
   "sources": [
    {
+    "label": "VegasInsider: Week 15 odds (read Saturday, Dec. 19)",
+    "url": "https://www.vegasinsider.com/nfl/odds/las-vegas/"
+   },
+   {
+    "label": "WeatherQB: Bears at Bills forecast",
+    "url": "https://weatherqb.com/nfl/game/bears-at-bills-dec-19/"
+   },
+   {
     "label": "Democrat and Chronicle, on Yahoo Sports: the weather",
     "url": "https://sports.yahoo.com/general/articles/bills-vs-bears-tailgating-weather-093140691.html"
    },
@@ -1031,7 +1051,7 @@
    }
   ],
   "experts": {
-   "note": "Score predictions read Thursday, Dec. 17, and Friday, Dec. 18, from Chicago and Buffalo newspapers, the beat sites and the national outlets. Chicago writers come first. Panels that picked a winner with no score are in the list below.",
+   "note": "Score predictions read Thursday, Dec. 17, through Saturday morning, Dec. 19, from Chicago and Buffalo newspapers, the beat sites and the national outlets. Chicago writers come first. Panels that picked a winner with no score are in the list below.",
    "rows": [
     {
      "who": "Patrick Finley",
@@ -1099,6 +1119,62 @@
      "opp": 30,
      "url": "https://sports.yahoo.com/nfl/articles/5-things-watch-chicago-bears-120000716.html",
      "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Josh Sunderbruch",
+     "outlet": "Windy City Gridiron",
+     "winner": "Bears",
+     "bears": 32,
+     "opp": 31,
+     "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
+    },
+    {
+     "who": "Jacob Infante",
+     "outlet": "Windy City Gridiron",
+     "winner": "Bears",
+     "bears": 30,
+     "opp": 28,
+     "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
+    },
+    {
+     "who": "Sam Householder",
+     "outlet": "Windy City Gridiron",
+     "winner": "Bills",
+     "bears": 35,
+     "opp": 38,
+     "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
+    },
+    {
+     "who": "Jeff Berckes",
+     "outlet": "Windy City Gridiron",
+     "winner": "Bears",
+     "bears": 44,
+     "opp": 38,
+     "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
+    },
+    {
+     "who": "Gary Baugher Jr.",
+     "outlet": "Windy City Gridiron",
+     "winner": "Bears",
+     "bears": 30,
+     "opp": 28,
+     "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
+    },
+    {
+     "who": "TJ Starman",
+     "outlet": "Windy City Gridiron",
+     "winner": "Bills",
+     "bears": 30,
+     "opp": 34,
+     "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
+    },
+    {
+     "who": "Donald Gooch",
+     "outlet": "Windy City Gridiron",
+     "winner": "Bears",
+     "bears": 38,
+     "opp": 30,
+     "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
     },
     {
      "who": "Gene Chamberlain",
@@ -1330,6 +1406,10 @@
     {
      "label": "RotoWire: Week 15 predictions",
      "url": "https://www.rotowire.com/football/article/nfl-week-15-picks-against-the-spread-predictions-152034"
+    },
+    {
+     "label": "Windy City Gridiron: staff picks and predictions (Saturday, Dec. 19)",
+     "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
     }
    ]
   }
@@ -1449,7 +1529,7 @@
  ],
  "numbers_note": "Sources: the CBS Sports and Bears.com box scores, Bears.com's By the Numbers, ESPN, the AP, the Sun-Times and Shaw Local.",
  "injuries": {
-  "note": "The final report came out Thursday, because the game is Saturday night. Four Bears are out and three are questionable. The Bears held a walkthrough Tuesday, so that day's report was an estimate, then practiced Wednesday and Thursday. The Wed and Thu columns are those two practices, and there was no Friday practice. On Tuesday's estimate, Lewis, Loveland, Phillips, Trapilo and Booker were listed as not practicing, and Swift and Large as full. Not on the report: D'Marco Jackson and Kyle Monangai. The table on Bears.com, Bears Wire and Athlon Sports agree on every line. The Bears had not announced any practice squad elevations when we looked Friday afternoon.",
+  "note": "The final report came out Thursday, because the game is Saturday night. Four Bears are out and three are questionable. The Bears held a walkthrough Tuesday, so that day's report was an estimate, then practiced Wednesday and Thursday. The Wed and Thu columns are those two practices, and there was no Friday practice. On Tuesday's estimate, Lewis, Loveland, Phillips, Trapilo and Booker were listed as not practicing, and Swift and Large as full. Not on the report: D'Marco Jackson and Kyle Monangai. The table on Bears.com, Bears Wire and Athlon Sports agree on every line. The Bears had not posted any practice squad elevations on their transactions page when we looked Saturday morning. Game day, Saturday morning: nothing changed on the report, and inactives come out at 6:50 PM ET.",
   "rows": [
    {
     "player": "Cam Lewis",
@@ -1671,7 +1751,7 @@
   "title": "Roster moves and team news",
   "items": [
    {
-    "text": "Friday, Dec. 18: no roster move dated Thursday or Friday was on the Bears' transactions page when it was read Friday afternoon. Hayden Large had not been activated, and no practice squad elevations were listed. Those moves usually post late Friday or Saturday.",
+    "text": "Saturday, Dec. 19: still no roster move dated Thursday through Saturday on the Bears' transactions page when it was read Saturday morning. Hayden Large had not been activated, and no practice squad elevations were listed.",
     "url": "https://www.chicagobears.com/team/transactions/"
    },
    {
@@ -2070,13 +2150,13 @@
   "summary": {
    "agree": "It will be close, and there will be points. Most score predictions have both teams in the high 20s or more, and Marv Levy told the Sun-Times it could be a Super Bowl preview.",
    "worry": "The Bears' run defense against James Cook without Devin Bush, the pressure on Caleb Williams, and an injury list that now has four players out and Austin Booker in doubt.",
-   "argument": "Who wins. Bears On SI counted the national pickers at 24 for the Bears and 22 for the Bills. Chicago's own writers lean to Buffalo."
+   "argument": "Who wins. The national pickers split almost evenly, by Bears On SI's count. Chicago's newspaper writers lean to Buffalo, and Windy City Gridiron's staff picks the Bears, five of seven."
   },
   "spotlight": {
-   "who": "Jason Lieser, Chicago Sun-Times",
-   "text": "Lieser picks the Bears, 40-37. He also says they have been flat since Thanksgiving and need another thriller to get their confidence back.",
-   "why": "It is a Chicago beat writer picking the upset while admitting the team has not looked right. Most of his colleagues took the Bills.",
-   "url": "https://chicago.suntimes.com/bears/2026/12/17/bears-bills-picks-predictions-saturday-night-point-spread-win-lose-buffalo-chicago-nfl"
+   "who": "Windy City Gridiron's staff",
+   "text": "Five of seven writers at the Bears fan site pick the Bears. Jeff Berckes has it 44-38 and says to expect points on a short week and a big stage. Sam Householder picks the Bills, 38-35, and thinks the Bears will miss Devin Bush against Josh Allen.",
+   "why": "Most of the city's newspaper writers took Buffalo. The fan site's writers mostly did not.",
+   "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
   },
   "interesting": [
    {
@@ -2153,8 +2233,8 @@
   "shows": [
    {
     "who": "Take The North, 104.3 The Score",
-    "text": "Episode 570: the Bears get out of Miami with a 29-23 win. 29 minutes, posted Sunday night.",
-    "url": "https://www.youtube.com/watch?v=ElPZdCqDBYU",
+    "text": "Episode 572: the Bears head to Buffalo for a potential Super Bowl preview. 39 minutes, posted Friday.",
+    "url": "https://www.youtube.com/watch?v=GPAZUT1JXLE",
     "link_text": "Watch (YouTube)"
    }
   ]
@@ -2288,7 +2368,7 @@
     "Down 1"
    ]
   ],
-  "after": "CBS Sports' Pete Prisco kept the Bears second and wrote that the offense needs to get back on track. Sports Illustrated's Conor Orr dropped them to third and noted that the Bears' defense has not drawn a holding call since Week 7. USA Today's Nate Davis kept them second and said they have the league's toughest remaining schedule. The Athletic dropped them to third and pointed to the pressure on Caleb Williams, per Bears Wire. Tom Brady ranks only ten teams and names each list for the week just played, so his Week 14 list sits in the Week 15 column. It has the 49ers first, the Bears second and the Bills third. His Week 13 list had the Bears as 1A and the 49ers as 1B. The video below is still his Week 13 list. We could not read YouTube on Friday to check the new one.",
+  "after": "CBS Sports' Pete Prisco kept the Bears second and wrote that the offense needs to get back on track. Sports Illustrated's Conor Orr dropped them to third and noted that the Bears' defense has not drawn a holding call since Week 7. USA Today's Nate Davis kept them second and said they have the league's toughest remaining schedule. The Athletic dropped them to third and pointed to the pressure on Caleb Williams, per Bears Wire. Tom Brady ranks only ten teams and names each list for the week just played, so his Week 14 list sits in the Week 15 column. It has the 49ers first, the Bears second and the Bills third. His Week 13 list had the Bears as 1A and the 49ers as 1B. The video below is his Week 14 list.",
   "sources": [
    {
     "label": "Sports Illustrated: Conor Orr's Week 15 power rankings",
@@ -2405,10 +2485,10 @@
   ],
   "video": {
    "heading": "Watch: Tom Brady's power rankings",
-   "title": "Tom Brady's Week 13 NFL Power Rankings",
+   "title": "Tom Brady's Week 14 NFL Power Rankings",
    "channel": "FOX Sports",
-   "url": "https://www.youtube.com/watch?v=aj6c43Bpjfw",
-   "note": "His top ten going into Week 14, with the Bears and 49ers sharing No. 1. 10 minutes, 686,984 views on Dec. 14."
+   "url": "https://www.youtube.com/watch?v=Nde8niSd6pI",
+   "note": "His top ten going into Week 15, posted Wednesday. 11 minutes, 553,627 views on Dec. 19."
   }
  },
  "nerd": {
@@ -2573,8 +2653,13 @@
    "link_text": "Bills.com"
   }
  ],
- "question": "Bears at Bills, Saturday night. What is your final score, and who gets the game ball? Reply to this email.",
+ "question": "Who makes the biggest play tonight in Buffalo? Reply to this email with your pick, and send Chris your live reactions during the game.",
  "archive": [
+  [
+   "2026-12-19",
+   "Sat Dec 19: It's game day in Buffalo, and the line has moved to Bills by 3.5.",
+   "Week 15 at Bills"
+  ],
   [
    "2026-12-18",
    "Fri Dec 18: Four Bears are out in Buffalo. Austin Booker is a game-time decision.",
@@ -2672,10 +2757,30 @@
   ]
  ],
  "hq_url": "https://lakefrontgridiron.com",
- "countdown": "Bills tomorrow night",
- "countdown_days": "1 day",
- "countdown_label": "at Bills, Saturday Dec. 19, 8:20 PM ET",
+ "countdown": "Bills tonight, 8:20 PM ET",
+ "countdown_days": "Today",
+ "countdown_label": "at Bills, Highmark Stadium, 8:20 PM ET",
  "quick_hits": [
+  {
+   "who": "VegasInsider",
+   "text": "The line moved overnight: Bills by 3.5 at FanDuel on Saturday morning, up from 3 on Friday. DraftKings is still at 3. The Bears are +150 to win outright at FanDuel.",
+   "url": "https://www.vegasinsider.com/nfl/odds/las-vegas/"
+  },
+  {
+   "who": "Windy City Gridiron",
+   "text": "Five of the fan site's seven writers pick the Bears. Donald Gooch has it 38-30, and expects Jeffery Simmons to sack Josh Allen twice.",
+   "url": "https://www.windycitygridiron.com/chicago-bears-analysis/130192/chicago-bears-v-buffalo-bills-picks-and-predictions"
+  },
+  {
+   "who": "WeatherQB",
+   "text": "The kickoff forecast in Orchard Park: about 30 degrees, a light wind near 5 mph and a low chance of snow, updated Saturday morning.",
+   "url": "https://weatherqb.com/nfl/game/bears-at-bills-dec-19/"
+  },
+  {
+   "who": "FOX 32",
+   "text": "A short video from the Bears' charter flight to Buffalo on Friday. 3 minutes.",
+   "url": "https://www.youtube.com/watch?v=JfTBIDPM4MY"
+  },
   {
    "who": "Bears.com",
    "text": "Four Bears are out for Saturday night: Colston Loveland (knee), Ozzy Trapilo (foot), Cam Lewis (ankle) and Clark Phillips III (knee). Austin Booker, Coby Bryant and Hayden Large are questionable.",
@@ -2707,11 +2812,6 @@
    "url": "https://www.si.com/nfl/bills/onsi/injury-report-week-15-final-bills-bears-dj-moore-added-greg-rousseau-questionable"
   },
   {
-   "who": "VegasInsider",
-   "text": "The line on Friday: Bills by 3 at FanDuel and DraftKings, up from 2.5 on Tuesday. The over/under is still 56.5.",
-   "url": "https://www.vegasinsider.com/nfl/matchups/bears-vs-bills/"
-  },
-  {
    "who": "Bears.com",
    "text": "Tickets for possible playoff games at Soldier Field went on sale Thursday through Ticketmaster. Fans get a full refund for any game that is not played in Chicago.",
    "url": "https://www.chicagobears.com/news/chicago-bears-announce-ticketing-information-for-potential-home-playoff-games-2026"
@@ -2720,11 +2820,6 @@
    "who": "Bears.com",
    "text": "Saturday is the first game since 1948 in which the Bears and their opponent are both at least nine games over .500, Larry Mayer writes. The Bears' eight straight wins are their longest run since 2005.",
    "url": "https://www.chicagobears.com/news/game-preview-bears-at-bills-2026-week-15"
-  },
-  {
-   "who": "Democrat and Chronicle",
-   "text": "The forecast for Orchard Park: about 30 degrees at kickoff with a light southwest wind and wind chills in the 20s. A few flurries are possible, with no accumulating snow expected.",
-   "url": "https://sports.yahoo.com/general/articles/bills-vs-bears-tailgating-weather-093140691.html"
   },
   {
    "who": "Chicago Sun-Times",
@@ -2745,21 +2840,6 @@
    "who": "Shaw Local",
    "text": "Special teams coordinator Richard Hightower said the Bears keep a file on every stadium, wind included, and have been asking around about Highmark Stadium, where they have never played.",
    "url": "https://www.shawlocal.com/bears/2026/12/16/what-chicago-bears-coordinators-said-wednesday-ahead-of-playing-the-bills/"
-  },
-  {
-   "who": "Bears.com",
-   "text": "Tuesday's roster moves: linebacker Devin Bush and tight end Stephen Carlson went on injured reserve, and linebacker Buddy Johnson signed to the active roster.",
-   "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-2026-december-15"
-  },
-  {
-   "who": "Pro Football Talk",
-   "text": "The Bills put cornerback Dee Alford on injured reserve Tuesday. Edge rusher Greg Rousseau, who missed the Packers game with a knee injury, was set to take part in Tuesday's walkthrough.",
-   "url": "https://sports.yahoo.com/nfl/articles/greg-rousseau-part-bills-walkthrough-201038300.html"
-  },
-  {
-   "who": "NFL.com",
-   "text": "NFL.com dropped the Bears from second to third in its Week 15 power rankings and moved the Bills up to second. ProFootballTalk kept the Bears second.",
-   "url": "https://www.nfl.com/news/nfl-power-rankings-week-15-2026-nfl-season"
   }
  ],
  "ir": {
@@ -3871,56 +3951,47 @@
   ],
   "how_to": "+850 means a $100 bet wins $850. A minus number, like -185, means you bet $185 to win $100. The percent is the same thing written as a chance out of 100."
  },
- "trending_note": "The most watched Bears videos since Sunday's game from the channels and outlets we trust, after Today's video and the NFL's own highlights, which are in Rewatch the game above. Views read Tuesday, Dec. 15, about 5:10 PM ET. We could not read YouTube on Friday, Dec. 18, so this list and the view counts are still Tuesday's.",
+ "trending_note": "The most watched Bears videos since Sunday's game from the channels and outlets we trust, read Saturday morning. The NFL's own highlights and preview open on YouTube and are not listed here.",
  "trending": [
   {
    "title": "Caleb Williams making too many mental mistakes? Packers or Rams be more disappointed this season?",
    "channel": "First Things First, YouTube",
    "url": "https://www.youtube.com/watch?v=dGgyamaNInw",
-   "note": "245,251 views. 17 minutes, posted Monday. The crew looks at Caleb Williams' touchdown pass in Miami, then turns to the Packers and Rams, per the video's description."
+   "note": "279,754 views. 17 minutes, posted Monday. The crew looks at Caleb Williams' touchdown pass in Miami, then turns to the Packers and Rams, per the video's description."
   },
   {
-   "title": "INSIDE THE LOCKER ROOM: Bears SURVIVE against Dolphins in Miami",
-   "channel": "CHGO Sports, YouTube",
-   "url": "https://www.youtube.com/watch?v=rGxWGKfFLjA",
-   "note": "78,841 views. 12 minutes, posted Sunday night.",
+   "title": "A.J. Brown to miss rest of season, Have more faith in Caleb Williams or Josh Allen?",
+   "channel": "First Things First, YouTube",
+   "url": "https://www.youtube.com/watch?v=EMM_DT2WS6E",
+   "note": "234,022 views. 36 minutes, posted Wednesday."
+  },
+  {
+   "title": "Stephen A. deems Caleb Williams the greatest QB in Bears franchise history",
+   "channel": "First Take, ESPN on YouTube",
+   "url": "https://www.youtube.com/watch?v=ZtIJlD8wvKQ",
+   "note": "176,408 views. 17 minutes, posted Thursday.",
    "crowd": {
-    "n": 20,
-    "line": "Loved Luther Burden III's steal and rookie Dillon Thieneman. Angry at the officiating. They noticed the coach was not pleased.",
-    "show_line": "1 fan liked seeing a favorite player interviewed. The rest were about the game.",
-    "bears_pos": 9,
-    "bears_neg": 3,
-    "show_pos": 1,
-    "show_neg": 0
+    "n": 60,
+    "line": "Mostly backing Caleb Williams in big moments, with plenty of score picks for the Bears. The worries: the refs, the injuries and Josh Allen.",
+    "show_line": "Split: 4 liked the segment, 3 did not.",
+    "bears_pos": 28,
+    "bears_neg": 7,
+    "show_pos": 4,
+    "show_neg": 3,
+    "pushback": "Some said greatest in franchise history is too much too soon, and one pointed to Sid Luckman."
    }
   },
   {
-   "title": "BEARS POSTGAME: Caleb Williams & Ben Johnson Survive UGLY Win Over Miami!",
-   "channel": "CHGO Bears, YouTube",
-   "url": "https://www.youtube.com/watch?v=Kfl3Se_oBdE",
-   "note": "65,864 views. The replay of CHGO's live postgame show, 1 hour 48 minutes."
+   "title": "Bears vs Bills Week 15 | Gruden's Preview",
+   "channel": "Jon Gruden, YouTube",
+   "url": "https://www.youtube.com/watch?v=jdrePJt0D-g",
+   "note": "133,927 views. 65 minutes, posted Thursday night."
   },
   {
-   "title": "Stephen A. puts on his 'BLASPHEMOUS' hat during this Caleb Williams-Josh Allen debate | First Take",
-   "channel": "NFL on ESPN, YouTube",
-   "url": "https://www.youtube.com/watch?v=H5aKV5mlXEc",
-   "note": "59,772 views. 15 minutes, posted Tuesday. The first five and a half minutes are on Caleb Williams and Josh Allen, per the video's chapters. The rest is on other subjects.",
-   "crowd": {
-    "n": 40,
-    "line": "The Bears fans here liked what they heard and want Saturday to come. Most of the football talk was about Josh Allen and Patrick Mahomes.",
-    "pushback": "A few said Allen has not played well enough lately to rank ahead of Caleb Williams. A Bills fan answered that Buffalo is coming.",
-    "show_line": "More jokes than football: 6 were tired of the show or of the hat it was selling, and 2 wanted the hat.",
-    "bears_pos": 5,
-    "bears_neg": 0,
-    "show_pos": 2,
-    "show_neg": 6
-   }
-  },
-  {
-   "title": "NEW BEARS INJURY UPDATES: NFL Playoff Picture Updates After Chicago Bears Win vs. Dolphins",
-   "channel": "Bears Now by Chat Sports, YouTube",
-   "url": "https://www.youtube.com/watch?v=ViCetFex0oY",
-   "note": "45,549 views. 12 minutes, posted Sunday night, before Monday's news on Devin Bush. The title is the channel's."
+   "title": "Will Caleb Williams or Josh Allen emerge victorious in the Bears vs. Bills matchup?",
+   "channel": "First Take, ESPN on YouTube",
+   "url": "https://www.youtube.com/watch?v=04pPMI0Ha9s",
+   "note": "129,188 views. 14 minutes, posted Wednesday."
   }
  ],
  "shorts": [
@@ -3972,31 +4043,27 @@
  ],
  "teasers": [
   {
-   "text": "D'Andre Swift is back after a full week of practice, and Elijah Hicks starts at safety for Cam Lewis. Both teams' final injury reports are on the Injuries tab.",
-   "tab": "injuries"
-  },
-  {
-   "text": "17 of the 29 score predictions we read pick the Bills, and the average is Bills 31, Bears 29. Every pick is in one table on the Game tab.",
-   "tab": "next-game"
-  },
-  {
-   "text": "Win or tie in Buffalo and the Bears are in the playoffs. A Packers loss or tie against Miami on Sunday does it too.",
+   "text": "Game day: kickoff is 8:20 PM ET on CBS, and it should be about 30 degrees with a light wind. Every pregame and postgame show is at the top of Today.",
    "tab": "today"
   },
   {
-   "text": "Ben Johnson is frustrated with the screen game. \"You tell them 99 times,\" he said Thursday, per the Sun-Times.",
-   "tab": "opinions"
-  },
-  {
-   "text": "The Bills are 3-point favorites, and it should be about 30 degrees at kickoff with a light wind. Buffalo's sack leader, Greg Rousseau, is questionable.",
+   "text": "19 of the 36 score predictions we read pick the Bills, and the average is Bills 31, Bears 30. Every pick is in one table on the Game tab.",
    "tab": "next-game"
   },
   {
-   "text": "Last call for score guesses. Send yours to the Huddle before Saturday night, and add your take to Fan Pulse while you are there. It's free.",
-   "tab": "huddle"
+   "text": "The line moved overnight: the Bills are 3.5-point favorites at FanDuel, up from 3 on Friday.",
+   "tab": "next-game"
+  },
+  {
+   "text": "Austin Booker is still a game-time decision. Inactives come out at 6:50 PM ET, and the site will have them before kickoff.",
+   "tab": "injuries"
+  },
+  {
+   "text": "The crowd says no easing off: most fans we heard from want the win and the top seed, not a softer playoff path. Add your take to Fan Pulse. It's free.",
+   "tab": "pulse"
   }
  ],
- "updated_label": "Fri Dec 18, 5:18 PM ET",
+ "updated_label": "Sat Dec 19, 10:10 AM ET",
  "kickoff_iso": "2026-12-19T20:20:00-05:00",
  "leaders": {
   "rows": [
@@ -4100,7 +4167,7 @@
  ],
  "rooting": {
   "title": "Rooting guide",
-  "note": "The Week 15 games that move the Bears' division lead, seed or playoff spot. Thursday's game is final and went the wrong way. Win chances are ESPN's, read Friday, Dec. 18.",
+  "note": "The Week 15 games that move the Bears' division lead, seed or playoff spot. Thursday's game is final and went the wrong way. Win chances are ESPN's, read Friday, Dec. 18. Checked again Saturday morning: nothing new.",
   "rows": [
    {
     "game": "49ers at Chargers",
@@ -4142,20 +4209,24 @@
  },
  "slobby": {
   "title": "Slobby's corner",
-  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Monday he posted three videos: Every NFL Team Reacts to Week 14, which runs 3 minutes, a 1-minute reaction to Green Bay's loss to Buffalo, and a 14-minute video, Every NFC North Team Reacts to Week 14.",
-  "url": "https://www.youtube.com/watch?v=G9TKZ3KeAAY",
+  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Friday he posted Every NFL Team Previews Week 15, which runs 3 minutes. Earlier this week: Every NFL Team Reacts to Week 14, a reaction to Green Bay's loss to Buffalo, and Every NFC North Team Reacts to Week 14.",
+  "url": "https://www.youtube.com/watch?v=uUWSl8xvlX4",
   "link_text": "Watch the video",
   "buttons": [
    {
-    "text": "New: Every NFL Team Reacts to Week 14 (3 min)",
+    "text": "New: Every NFL Team Previews Week 15 (3 min)",
+    "url": "https://www.youtube.com/watch?v=uUWSl8xvlX4"
+   },
+   {
+    "text": "Every NFL Team Reacts to Week 14 (3 min)",
     "url": "https://www.youtube.com/watch?v=goztX3gurP8"
    },
    {
-    "text": "New: Reaction to Green Bay's MELTDOWN Against Buffalo (1 min)",
+    "text": "Reaction to Green Bay's MELTDOWN Against Buffalo (1 min)",
     "url": "https://www.youtube.com/watch?v=FY2XQi8sp14"
    },
    {
-    "text": "New: Every NFC North Team Reacts to Week 14 (14 min)",
+    "text": "Every NFC North Team Reacts to Week 14 (14 min)",
     "url": "https://www.youtube.com/watch?v=G9TKZ3KeAAY"
    },
    {
@@ -4413,6 +4484,18 @@
    "note": "From the comments on YouTube, read Monday, Dec. 14, and Tuesday, Dec. 15, newest first. A YouTube link opens the video, and the comment is under it.",
    "items": [
     {
+     "who": "A Bears fan in the comments on Bears Now",
+     "text": "On the idea of easing off for a better playoff matchup: \"Sandbagging is for Nascar, not The Bears.\"",
+     "url": "https://www.youtube.com/watch?v=apqxKDhRqsg&lc=UgzGM5xYz25cvzeHXKR4AaABAg",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "A Bears fan in the comments under the Bears' 1920 Football Drive",
+     "text": "Told to stay humble, this fan said they have loved the Bears at 3-14 and love them at 11-2.",
+     "url": "https://www.youtube.com/watch?v=06Yf_LmsBFA&lc=UgzIOtTPypBIy2tnpVF4AaABAg",
+     "link_text": "See it on YouTube"
+    },
+    {
      "who": "A Bears fan in the comments on Ben Johnson's Tuesday press conference",
      "text": "On the coach's look this week: \"da stache... da beard... we're winning it all\"",
      "url": "https://www.youtube.com/watch?v=U9Tm1oP2Fo0",
@@ -4428,18 +4511,6 @@
      "who": "A Bears fan in the comments on Ben Johnson's Monday press conference",
      "text": "On the four games left: \"Now the season really begins.\"",
      "url": "https://www.youtube.com/watch?v=PrFtbtIxI_g",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on Bears Now",
-     "text": "On the Devin Bush news: \"Why can't we have nice things?!?!?\"",
-     "url": "https://www.youtube.com/watch?v=MPOuLCcpQz0",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on CHGO's locker room video",
-     "text": "Said Luther Burden III snatched the ball like it was \"the last Italian beef in the city limits.\"",
-     "url": "https://www.youtube.com/watch?v=rGxWGKfFLjA",
      "link_text": "See it on YouTube"
     }
    ]
@@ -4497,49 +4568,63 @@
  },
  "pressers": {
   "title": "Press conferences",
-  "note": "Coaches and players at the podium this game week, from the Bears' official channel, newest first. Several go up each week after practice. We could not read YouTube on Friday, Dec. 18, so the two newest link to Bears.com and the view counts are from Tuesday, Dec. 15.",
+  "note": "Coaches and players at the podium this game week, from the Bears' official channel, newest first. Several go up each week after practice. Views read Saturday, Dec. 19.",
   "items": [
    {
     "day": "Thursday, Dec 17: after practice",
     "title": "Ben Johnson on the showdown with the Bills: these are the games that get you going",
     "channel": "Chicago Bears",
-    "url": "https://www.chicagobears.com/video/ben-johnson-on-showdown-with-bills-these-are-the-games-that-get-you-going",
-    "note": "Head coach. The link goes to the video on Bears.com."
+    "url": "https://www.youtube.com/watch?v=5-ZQ0MYSHrw",
+    "note": "Head coach. 12 minutes, 83,712 views."
    },
    {
     "day": "Wednesday, Dec 16: after practice",
     "title": "Coby Bryant is grateful to be back on the practice field",
     "channel": "Chicago Bears",
-    "url": "https://www.chicagobears.com/video/coby-bryant-grateful-to-be-back-on-practice-field-press-conference",
-    "note": "Safety. The link goes to the video on Bears.com."
+    "url": "https://www.youtube.com/watch?v=DQq_rQyoqz8",
+    "note": "Safety. 9 minutes, 80,173 views."
+   },
+   {
+    "day": "Wednesday, Dec 16: after practice",
+    "title": "Dennis Allen, Press Taylor and Richard Hightower on getting ready for the Bills",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=Uus57RbbWwE",
+    "note": "The defensive, offensive and special teams coordinators. 33 minutes, 41,917 views."
    },
    {
     "day": "Tuesday, Dec 15: at Halas Hall",
     "title": "Ben Johnson says the matchup with the Bills will be a big challenge",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=U9Tm1oP2Fo0",
-    "note": "Head coach. 10 minutes, 9,489 views in its first two hours."
+    "note": "Head coach. 10 minutes, 89,219 views."
+   },
+   {
+    "day": "Tuesday, Dec 15: at Halas Hall",
+    "title": "Caleb Williams on focusing on the moment",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=8Btz6UoZzL8",
+    "note": "Quarterback. 11 minutes, 49,088 views."
    },
    {
     "day": "Monday, Dec 14: the day after the Dolphins game",
     "title": "Ben Johnson reviews the tape from the win in Miami",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=PrFtbtIxI_g",
-    "note": "Head coach. 10 minutes, 118,544 views."
+    "note": "Head coach. 10 minutes, about 126,000 views."
    },
    {
     "day": "Sunday, Dec 13: after the Dolphins game",
     "title": "Ben Johnson believes the Bears' best football is ahead after the win in Miami",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=sek0xFBDN1c",
-    "note": "Head coach. 5 minutes, 73,624 views."
+    "note": "Head coach. 5 minutes, about 74,000 views."
    },
    {
     "day": "Sunday, Dec 13: after the Dolphins game",
     "title": "Caleb Williams on the Week 14 win in Miami: \"We found a way to win\"",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=GyBaaw80QjU",
-    "note": "Quarterback. 6 minutes, 42,979 views."
+    "note": "Quarterback. 6 minutes, about 44,000 views."
    }
   ],
   "sources": [
@@ -4643,28 +4728,38 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 421 Bears fan comments and 55 Bills fan comments under this week's videos, plus 560 Bears fan messages in the live chat during Sunday's game, read through Tuesday at 5:10 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 943 Bears fan comments and 99 Bills fan comments under this week's videos, plus 560 Bears fan messages in the live chat during Sunday's game, read through Saturday at 10:00 AM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "Who's hungry for some bison burgers?",
-   "who": "A Bears fan in the comments under Ben Johnson's Tuesday press conference",
-   "url": "https://www.youtube.com/watch?v=U9Tm1oP2Fo0",
+   "text": "Caleb's IQ goes up as the pressure goes up",
+   "who": "A Bears fan in the comments on ESPN's First Take clip",
+   "url": "https://www.youtube.com/watch?v=ZtIJlD8wvKQ&lc=Ugx3qXv8l8w6R_ZNnh54AaABAg",
    "link_text": "See it on YouTube"
   },
   "bears": {
    "title": "What Bears fans are saying",
-   "mood": "Tuesday: Steadier again. Most of the fans we heard from trust Ben Johnson and say next man up. The worriers think the injuries and the refs will cost the Bears in Buffalo, and many expect a shootout.",
+   "mood": "Saturday: Fired up and proud. Most of the fans we heard from want the win and the top seed, not an easier playoff path. The worriers point to the injuries, the refs and Josh Allen.",
    "themes": [
     {
-     "title": "Next man up",
-     "text": "Fans sent get-well wishes to Devin Bush and Stephen Carlson, then turned to who plays now. Several said D'Marco Jackson has earned the job, and others trust Ryan Poles and Ben Johnson to keep finding players. A few want the Bears to sign a veteran free agent. A smaller group thinks the depth has worn too thin to beat the best teams.",
+     "title": "No easing off for a softer path",
+     "text": "Asked whether the Bears should ease off to pick a softer playoff opponent, nearly everyone under the video said no. Win the division, chase the top seed, and beat whoever is next. A few said the No. 2 seed is the cleaner path.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=W9x1lgtYjLg",
-       "text": "Just Another Year Chicago on the moves (comments)"
+       "url": "https://www.youtube.com/watch?v=apqxKDhRqsg",
+       "text": "Bears Now (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Coby and Booker, both please",
+     "text": "The loudest talk of the week was Coby Bryant and Austin Booker coming back. Most fans want both on the field Saturday. A few said not to rush Bryant and to save him for the Packers on Christmas.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=1RuFSc3OL04",
+       "text": "Just Another Year Chicago on Booker and Bryant (comments)"
       },
       {
-       "url": "https://www.youtube.com/watch?v=Q-TVUWIMDZI",
-       "text": "Brad Biggs on 104.3 The Score (comments)"
+       "url": "https://www.youtube.com/watch?v=UdngFBtu250",
+       "text": "Just Another Year Chicago on Bryant's return (comments)"
       }
      ]
     },
@@ -4679,20 +4774,6 @@
       {
        "url": "https://www.youtube.com/watch?v=3KLzeXjhwZw",
        "text": "The Coaches Show on ESPN Chicago (comments)"
-      }
-     ]
-    },
-    {
-     "title": "A shootout in Buffalo, and a split on the seed",
-     "text": "Fans on both sides expect points. One Bears fan called it 38-35, and others said the Bears will need 40. The crowd is split on what a loss would mean. Some see a 1-3 finish and a wild card, and a few would rather have the fifth or sixth seed than the second.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=cJMa_MUgMSE",
-       "text": "Bears Now on the clinching scenarios (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=U9Tm1oP2Fo0",
-       "text": "Ben Johnson's Tuesday press conference (comments)"
       }
      ]
     },
@@ -4714,7 +4795,7 @@
   },
   "opp": {
    "title": "Bulletin board material: what Bills fans are saying",
-   "mood": "Sure that Josh Allen is at his best in a shootout, and still uneasy about their own defense. One fan says a healthy Greg Rousseau would mean a long day for the Bears.",
+   "mood": "Confident about Josh Allen, worried about their own defense and slow starts. Several Bears fans showed up to wish them a clean, healthy game.",
    "themes": [
     {
      "title": "Allen is back, but show it against the Bears",
@@ -4741,16 +4822,16 @@
      ]
     },
     {
-     "title": "Let Allen run",
-     "text": "Bills fans think Allen plays his best when Buffalo is behind and he is free to run. Several said the coaches hold him back until the team trails. One fan added a warning for his own side: take no one for granted and win the last four. Another said that if Greg Rousseau is back, it will be a long day for the Bears.",
+     "title": "Fix the slow starts",
+     "text": "Under the Bills' own previews, fans asked the team to stop taking the ball first and to start fast, because the Bears close games well. Others said Josh Allen is back to his best just in time.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=aLhcmkfQkfo",
-       "text": "Locked On Bills: the Josh Allen paradox (comments)"
+       "url": "https://www.youtube.com/watch?v=5gqJ4LGuepo",
+       "text": "Bills preview with Greg Cosell (comments)"
       },
       {
-       "url": "https://www.youtube.com/watch?v=1cEC310Q-18",
-       "text": "The Tracy Take: Bears at Bills prediction (comments)"
+       "url": "https://www.youtube.com/watch?v=2NOB5PWKOjU",
+       "text": "Bills By The Numbers (comments)"
       }
      ]
     }
@@ -4782,44 +4863,132 @@
     "pos": 78,
     "neg": 41,
     "mixed": 33
+   },
+   {
+    "day": "Fri, Dec 18",
+    "line": "The loudest day of the week. Most comments cheered Coby Bryant and Austin Booker coming back, many of them under videos that asked fans to name the two. The worry left is the injuries and the refs.",
+    "n": 263,
+    "pos": 232,
+    "neg": 9,
+    "mixed": 22
+   },
+   {
+    "day": "Sat, Dec 19",
+    "line": "Game-day pride. Most comments backed Caleb Williams and said no to easing off for a better seed, and many cheered under a video that asked fans to comment. The worry left is the injuries and the refs.",
+    "n": 259,
+    "pos": 195,
+    "neg": 32,
+    "mixed": 32
    }
   ],
   "words": [
    {
     "w": "injuries",
+    "n": 164
+   },
+   {
+    "w": "Coby Bryant",
     "n": 127
    },
    {
     "w": "the refs",
-    "n": 102
-   },
-   {
-    "w": "Caleb Williams",
-    "n": 51
+    "n": 126
    },
    {
     "w": "Bills",
-    "n": 47
+    "n": 114
+   },
+   {
+    "w": "Caleb Williams",
+    "n": 87
    },
    {
     "w": "Ben Johnson",
-    "n": 45
+    "n": 73
    },
    {
-    "w": "Luther Burden III",
-    "n": 30
-   },
-   {
-    "w": "a win is a win",
-    "n": 29
+    "w": "Austin Booker",
+    "n": 69
    },
    {
     "w": "Super Bowl",
-    "n": 23
+    "n": 34
    }
   ],
-  "words_note": "Counted across the 1,514 comments and live chat messages read so far this game week, which started with Sunday's game.",
+  "words_note": "Counted across the 2,438 comments and live chat messages read so far this game week, which started with Sunday's game.",
   "sources": [
+   {
+    "label": "Chicago Bears: 1920 Football Drive (comments)",
+    "url": "https://www.youtube.com/watch?v=06Yf_LmsBFA"
+   },
+   {
+    "label": "Bears Now: Nick Wright take (comments)",
+    "url": "https://www.youtube.com/watch?v=apqxKDhRqsg"
+   },
+   {
+    "label": "Bears Now: final injury news (comments)",
+    "url": "https://www.youtube.com/watch?v=9Lg-g3jApsM"
+   },
+   {
+    "label": "Just Another Year Chicago: three new starters (comments)",
+    "url": "https://www.youtube.com/watch?v=kOJaev5Mbdc"
+   },
+   {
+    "label": "ESPN: First Take on Caleb Williams (comments)",
+    "url": "https://www.youtube.com/watch?v=ZtIJlD8wvKQ"
+   },
+   {
+    "label": "ESPN Chicago: Courtney Cronin on stopping Josh Allen (comments)",
+    "url": "https://www.youtube.com/watch?v=AO-LpyYDI7w"
+   },
+   {
+    "label": "104.3 The Score: Olin Kreutz (comments)",
+    "url": "https://www.youtube.com/watch?v=1zCO8EqVsxM"
+   },
+   {
+    "label": "NFC North Roundtable: Week 15 preview (comments)",
+    "url": "https://www.youtube.com/watch?v=fnJWwGTkcsU"
+   },
+   {
+    "label": "First Things First: two Friday shows (comments)",
+    "url": "https://www.youtube.com/watch?v=_QfoAxjtdmI"
+   },
+   {
+    "label": "Dan Mitchell: Bills news before the Bears game (comments)",
+    "url": "https://www.youtube.com/watch?v=O7lUXgcYH_U"
+   },
+   {
+    "label": "Buffalo Bills: Bills By The Numbers (comments)",
+    "url": "https://www.youtube.com/watch?v=2NOB5PWKOjU"
+   },
+   {
+    "label": "Buffalo Bills: Greg Cosell preview (comments)",
+    "url": "https://www.youtube.com/watch?v=5gqJ4LGuepo"
+   },
+   {
+    "label": "Chicago Bears: Ben Johnson on the Bills showdown (comments)",
+    "url": "https://www.youtube.com/watch?v=5-ZQ0MYSHrw"
+   },
+   {
+    "label": "Chicago Bears: Bears-Bills hype trailer (comments)",
+    "url": "https://www.youtube.com/watch?v=QBN7gUlIuZo"
+   },
+   {
+    "label": "Just Another Year Chicago: Booker and Bryant (comments)",
+    "url": "https://www.youtube.com/watch?v=1RuFSc3OL04"
+   },
+   {
+    "label": "Just Another Year Chicago: Bryant returns (comments)",
+    "url": "https://www.youtube.com/watch?v=UdngFBtu250"
+   },
+   {
+    "label": "104.3 The Score: Dave Wannstedt on Bears-Bills (comments)",
+    "url": "https://www.youtube.com/watch?v=Xb8MKaEKP9w"
+   },
+   {
+    "label": "NFL: Bears vs. Bills game preview (comments)",
+    "url": "https://www.youtube.com/watch?v=R7RTp4kDBBQ"
+   },
    {
     "label": "Chicago Bears: Ben Johnson's Tuesday press conference (comments)",
     "url": "https://www.youtube.com/watch?v=U9Tm1oP2Fo0"
@@ -5045,168 +5214,235 @@
    }
   ]
  },
- "fresh": [],
+ "fresh": {
+  "title": "Fresh from your channels",
+  "note": "The newest Bears video from each channel you follow, and for the official channel its newest video that is not a press conference. Views read Saturday, Dec. 19, about 10 AM ET.",
+  "items": [
+   {
+    "title": "1920 Football Drive: Finding ways to win | Weeks 11-14",
+    "channel": "Chicago Bears, YouTube",
+    "url": "https://www.youtube.com/watch?v=06Yf_LmsBFA",
+    "note": "28 minutes, 62,115 views. Posted Friday.",
+    "crowd": {
+     "n": 40,
+     "line": "Pure joy. Fans called this team special and loved the late-game Caleb Williams to Rome Odunze moments, and the section on longtime groundskeeper Ken Mrock.",
+     "show_line": "Liked it: 8 praised the episode, none knocked it.",
+     "bears_pos": 29,
+     "bears_neg": 0,
+     "show_pos": 8,
+     "show_neg": 0
+    }
+   },
+   {
+    "title": "Former Chicago Bears Reveal the Blueprint to Defeating Josh Allen & the Bills",
+    "channel": "CHGO Bears, YouTube",
+    "url": "https://www.youtube.com/watch?v=n34V4iC_N6w",
+    "note": "13 minutes, 3,347 views. Posted Friday."
+   },
+   {
+    "title": "Justin Herbert was 'LET DOWN' by Chargers in loss to 49ers, Will the Bears beat the Bills?",
+    "channel": "First Things First, YouTube",
+    "url": "https://www.youtube.com/watch?v=_QfoAxjtdmI",
+    "note": "19 minutes, 59,074 views. Posted Friday evening.",
+    "crowd": {
+     "n": 59,
+     "line": "Little Bears talk here. The comments were mostly about the show.",
+     "show_line": "Split: 7 were happy to see a guest back, 4 were tired of a long argument about another team's quarterback.",
+     "bears_pos": 0,
+     "bears_neg": 0,
+     "show_pos": 7,
+     "show_neg": 4
+    }
+   },
+   {
+    "title": "Bears vs Bills Preview & Predictions | Week 15 Showdown",
+    "channel": "NFC North Roundtable, YouTube",
+    "url": "https://www.youtube.com/watch?v=zZGnkuvHVUk",
+    "note": "6 minutes, 1,021 views. Posted Friday."
+   },
+   {
+    "title": "NEW Bears Roster Updates | 3 New Starters vs. Buffalo Bills From Latest Injury Report",
+    "channel": "Just Another Year Chicago: Bears, YouTube",
+    "url": "https://www.youtube.com/watch?v=kOJaev5Mbdc",
+    "note": "10 minutes, 24,278 views. Posted Friday.",
+    "crowd": {
+     "n": 58,
+     "line": "Almost all cheers, many of them answering the video's call to comment. Fans backed Daniel Hardy, Shemar Turner and Elijah Hicks to fill in for the injured.",
+     "show_line": "Warm: 4 thanked the host or liked his shirt, none knocked it.",
+     "bears_pos": 55,
+     "bears_neg": 0,
+     "show_pos": 4,
+     "show_neg": 0
+    }
+   },
+   {
+    "title": "REACTION: Nick Wright Is DEAD WRONG About This Chicago Bears Take",
+    "channel": "Bears Now, YouTube",
+    "url": "https://www.youtube.com/watch?v=apqxKDhRqsg",
+    "note": "15 minutes, 47,592 views. Posted Friday.",
+    "crowd": {
+     "n": 59,
+     "line": "Most said no to easing off for a better playoff matchup. The common line: to be the best, beat the best, and win the division.",
+     "show_line": "Little talk about the show itself: 2 liked it, none knocked it. Many comments went after the national host whose take the video answers.",
+     "bears_pos": 27,
+     "bears_neg": 2,
+     "show_pos": 2,
+     "show_neg": 0,
+     "pushback": "A few said the No. 2 seed is the cleaner path, since it keeps the 49ers away until the NFC title game."
+    }
+   },
+   {
+    "title": "Can the Bears STOP Josh Allen? + HUGE Injury Updates w/Courtney Cronin",
+    "channel": "ESPN Chicago, YouTube",
+    "url": "https://www.youtube.com/watch?v=AO-LpyYDI7w",
+    "note": "33 minutes, 10,058 views. Posted Friday."
+   },
+   {
+    "title": "Olin Kreutz: Bears quarterback Caleb Williams has that 'refuse to lose' trait",
+    "channel": "104.3 The Score, YouTube",
+    "url": "https://www.youtube.com/watch?v=1zCO8EqVsxM",
+    "note": "20 minutes, 14,558 views. Posted Friday."
+   }
+  ]
+ },
+ "gameday": {
+  "title": "Game day: Bears at Bills, Saturday, 8:20 PM ET",
+  "updated": "Sat Dec 19, 10:10 AM ET",
+  "lines": [
+   "Kickoff: 8:20 PM ET (7:20 PM in Chicago) at Highmark Stadium in Orchard Park, New York.",
+   "TV: CBS, with Jim Nantz, J.J. Watt and Tracy Wolfson. It streams on Paramount+, and on NFL+ in the Chicago area.",
+   "The line: Bills by 3.5 at FanDuel and by 3 at DraftKings, with an over/under of 55.5 to 56.5 points, per VegasInsider on Saturday morning. The Bears are +150 to win outright at FanDuel.",
+   "Weather: about 30 degrees at kickoff with a light south-southwest wind near 5 mph, feeling like the low to mid 20s, and only a small chance of snow, per WeatherQB and NFLWeather.com on Saturday morning.",
+   "Austin Booker (oblique) is questionable and a game-time decision, Ben Johnson said Thursday. Coby Bryant (knee) is questionable too.",
+   "Inactives are not out yet. Both teams post them at 6:50 PM ET, 90 minutes before kickoff.",
+   "Already ruled out for the Bears: Colston Loveland, Ozzy Trapilo, Cam Lewis and Clark Phillips III. For the Bills: tight end Keleki Latu. Buffalo sack leader Greg Rousseau is questionable.",
+   "Neither team had posted a practice squad elevation on its transactions page when we looked Saturday morning."
+  ],
+  "tv": [
+   "Bears Gameday Live: FOX 32 Chicago, at 1:30 PM Chicago time.",
+   "ESPN Chicago radio (1000 AM): the pregame show starts at 4 PM Chicago time. Jeff Joniak, Tom Thayer and Jason McKie call the game. In Spanish, Latino Mix 93.5 FM with Omar Ramos.",
+   "Bears Postgame Live: Marquee Sports Network right after the game, and on ChicagoBears.com and the Bears app."
+  ],
+  "shows": [
+   {
+    "when": "Before the game",
+    "title": "Chicago Bears Pregame | ESPN Chicago LIVE!",
+    "channel": "ESPN Chicago, YouTube",
+    "url": "https://www.youtube.com/watch?v=Et7A4g5jqjE",
+    "note": "ESPN Chicago's live Bears pregame stream. Starts at 10:00 AM ET."
+   },
+   {
+    "when": "Before the game",
+    "title": "BEARS PREGAME: Caleb Williams Faces Josh Allen in Potential Super Bowl Preview vs Bills",
+    "channel": "CHGO Bears, YouTube",
+    "url": "https://www.youtube.com/watch?v=SLlHwnAoUj0",
+    "note": "Starts at 7:15 PM ET."
+   },
+   {
+    "when": "After the game",
+    "title": "BEARS POSTGAME: Chicago Bears vs Buffalo Bills on Saturday Night Football",
+    "channel": "CHGO Bears, YouTube",
+    "url": "https://www.youtube.com/watch?v=exdTgeaq0Sc",
+    "note": "Starts at 11:25 PM ET."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Bears.com: how to watch, listen to and stream Bears-Bills",
+    "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-buffalo-bills-2026-week-15-listen-stream-tv-radio-football-online-nfl"
+   },
+   {
+    "label": "VegasInsider: Week 15 odds (read Saturday, Dec. 19)",
+    "url": "https://www.vegasinsider.com/nfl/odds/las-vegas/"
+   },
+   {
+    "label": "WeatherQB: Bears at Bills forecast (updated Saturday, 8:35 AM ET)",
+    "url": "https://weatherqb.com/nfl/game/bears-at-bills-dec-19/"
+   },
+   {
+    "label": "NFLWeather.com: Bears at Bills forecast",
+    "url": "https://www.nflweather.com/games/2026/week-15/bears-at-bills"
+   },
+   {
+    "label": "FOX 32: Booker a game-time decision (Thursday, Dec. 17)",
+    "url": "https://www.fox32chicago.com/sports/bears-designate-austin-booker-game-time-decision-amidst-rash-injuries"
+   },
+   {
+    "label": "Bears.com: four players out (Thursday, Dec. 17)",
+    "url": "https://www.chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo"
+   },
+   {
+    "label": "Bears.com: transactions",
+    "url": "https://www.chicagobears.com/team/transactions/"
+   },
+   {
+    "label": "Bills.com: transactions",
+    "url": "https://www.buffalobills.com/team/transactions/"
+   },
+   {
+    "label": "YouTube: CHGO live streams",
+    "url": "https://www.youtube.com/@CHGOSports/streams"
+   },
+   {
+    "label": "YouTube: ESPN Chicago live streams",
+    "url": "https://www.youtube.com/@ESPN1000Chicago/streams"
+   }
+  ]
+ },
  "_new": {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "on": true,
-  "since": "Wed, Dec 16",
+  "since": "Fri, Dec 18",
   "keys": [
-   "coach|1edf8bc060",
-   "coach|62ca455d7b",
-   "coach|76850dcc57",
-   "coach|8f6cf358ae",
-   "coach|d17d42ef9e",
-   "injuries.rows|08e6f4b13d",
-   "injuries.rows|21c7a1df7a",
-   "injuries.rows|263e25e60c",
-   "injuries.rows|27192ff195",
-   "injuries.rows|3e4d8b511d",
-   "injuries.rows|40b99030ee",
-   "injuries.rows|ce8ac74cac",
-   "injuries.rows|d0a493c288",
-   "ir.rows|a27e71542a",
-   "ir.rows|aa046e97b6",
-   "leaders.rows|23ab147d5c",
-   "leaders.rows|98433516ae",
-   "next_game.analysis|3983aacca5",
-   "next_game.bold|2fd12bdc74",
-   "next_game.bold|763f07cf85",
-   "next_game.bold|8925eb3206",
-   "next_game.experts.rows|05993aea63",
-   "next_game.experts.rows|078716a6a0",
-   "next_game.experts.rows|1d4b67e005",
-   "next_game.experts.rows|1d67bef181",
-   "next_game.experts.rows|20c262cefd",
-   "next_game.experts.rows|2127beeb01",
-   "next_game.experts.rows|32b1cba823",
-   "next_game.experts.rows|3db330e6da",
-   "next_game.experts.rows|3eff89e739",
-   "next_game.experts.rows|4c82ef5399",
-   "next_game.experts.rows|4ee73fe284",
-   "next_game.experts.rows|51f1fdef10",
-   "next_game.experts.rows|5f4d1c09b2",
-   "next_game.experts.rows|75354c3b64",
-   "next_game.experts.rows|77c79ed3f3",
-   "next_game.experts.rows|9f1a196c19",
-   "next_game.experts.rows|a2978cdffc",
-   "next_game.experts.rows|a86d672bbf",
-   "next_game.experts.rows|a8779bb5f5",
-   "next_game.experts.rows|bed6c84219",
-   "next_game.experts.rows|cfbaffa990",
-   "next_game.experts.rows|d6fb703104",
-   "next_game.experts.rows|d9831cbce7",
-   "next_game.experts.rows|da093f4de5",
-   "next_game.experts.rows|da221cd9b6",
-   "next_game.experts.rows|dbce02c912",
-   "next_game.experts.rows|e370846828",
-   "next_game.experts.rows|f15da9b055",
-   "next_game.experts.rows|fd7b9487c1",
-   "next_game.keys|0d6c1f12cd",
-   "next_game.keys|0f8fb0e818",
-   "next_game.keys|e305bd9d34",
-   "next_game.line|27b62fba45",
-   "next_game.line|37b54af708",
-   "next_game.line|d78ed3ab9a",
-   "next_game.opp_injuries.rows|4ccda1e23c",
-   "next_game.opp_injuries.rows|5e0483f286",
-   "next_game.opp_injuries.rows|8940252d35",
-   "next_game.opp_injuries.rows|9ce9473372",
-   "next_game.opp_injuries.rows|ad72d68554",
-   "next_game.opp_injuries.rows|ade75639fe",
-   "next_game.opp_injuries.rows|ee4f23c544",
-   "next_game.opp_ir.rows|45b438dd2d",
-   "next_game.opp_ir.rows|dd31e10e68",
-   "next_game.opp_leaders.rows|0a29ae95e6",
-   "next_game.opp_leaders.rows|160c8865a9",
-   "next_game.opp_leaders.rows|8073788a74",
-   "next_game.opp_leaders.rows|8ca9ea62b3",
-   "next_game.opp_leaders.rows|aa6ea363df",
-   "next_game.opp_leaders.rows|af15aaae41",
-   "next_game.opp_leaders.rows|d6f33696e2",
-   "next_game.opp_stats|51373ad9b4",
-   "next_game.picks|2975530838",
-   "next_game.picks|54c9cfe817",
-   "next_game.picks|8685f93d75",
-   "next_game.picks|9eb2c20c76",
-   "next_game.picks|aa1db36802",
-   "next_game.picks|c4434ed97c",
-   "next_game.scouting|5152ee5777",
-   "next_game.scouting|59b7875c36",
-   "next_game.scouting|a187040f8c",
-   "next_game.scouting|b4e5e68e6e",
-   "next_game.snapshot|b41e7f29c8",
-   "next_game.snapshot|c97d8edf52",
-   "next_game.strengths|3fefd32054",
-   "next_game.strengths|aa9fd1f851",
-   "next_game.watch|9809b4bb00",
-   "next_game.watch|ed8e203f91",
-   "next_game.weaknesses|ef310d1f02",
-   "next_game.weaknesses|f9dd3fa60f",
-   "odds.afc|32c75b8dbc",
-   "odds.bears|28999bfd35",
-   "odds.divisions|bcc2ed36d7",
-   "odds.nfc|bc231ad012",
-   "odds.sb|6712e17dcc",
-   "opinions.chicago|4f35730cc8",
-   "opinions.chicago|694a523506",
-   "opinions.chicago|80f895342f",
-   "opinions.chicago|bd806fc752",
-   "opinions.chicago|d69d5929e2",
-   "opinions.interesting|1d9ebb71d5",
-   "opinions.interesting|2103b8ac3b",
-   "opinions.interesting|831f2ac5eb",
-   "opinions.interesting|a9b13b0f58",
-   "opinions.national|0e4c38cf93",
-   "opinions.national|a606d6b4b0",
-   "opinions.national|d7f04ca361",
-   "opinions.national|e5bdd0b26e",
-   "opinions.national|ecc12e4031",
-   "opinions.spotlight|34691e03f8",
-   "opinions.summary|5c4a5da57e",
-   "overview.consensus|7970d41790",
-   "overview.consensus|849f60f656",
-   "overview.consensus|9c8ed86ebb",
-   "overview.consensus|dc26bc240a",
-   "overview.needs|683263bd41",
-   "overview.needs|98bf3f7976",
-   "overview.needs|ab3f213f40",
-   "overview.needs|b8b45535fc",
-   "overview.week|81735c41e3",
-   "photos.items|c3693bdd0d",
-   "pressers.items|849df9d807",
-   "pressers.items|c09e9ccec5",
-   "quick_hits|117e42b7c3",
-   "quick_hits|1bb0a2b0f0",
-   "quick_hits|38c494864e",
-   "quick_hits|52a1caeab8",
-   "quick_hits|7eb4876e51",
-   "quick_hits|97360aab7a",
-   "quick_hits|a3aa824a0c",
-   "quick_hits|d90e2c3839",
-   "quick_hits|dc58051929",
-   "quick_hits|e12a045710",
-   "rankings.rows|3ab2fc16e1",
-   "rankings.rows|9c17995263",
-   "rankings.rows|a9fad8f9cd",
-   "rankings.rows|ac399f5617",
-   "rankings.rows|bb2c25e6c9",
-   "rankings.rows|d30e2a54f3",
-   "rooting.rows|04c3f86c2f",
-   "rooting.rows|1bfa050b56",
-   "rooting.rows|6b0debc4d4",
-   "roster.items|01cc62b31c",
-   "roster.items|075f66afae",
-   "roster.items|279becbf38",
-   "roster.items|29ae3f0297",
-   "roster.items|4aafe050fe",
-   "roster.items|ad25ff4b25",
-   "roster.items|c0f9ce40b9",
-   "roster.items|c4324c5ca8",
-   "roster.items|efdc9da7c7",
-   "roster.items|f1c9d53cb8",
-   "standings.nfc|7b6e566ae7",
-   "stats.ranks|0594076d22",
-   "week_picks|b86a395a16"
+   "fan_pulse.bears.themes|073e46c9f5",
+   "fan_pulse.bears.themes|c8caa3ca51",
+   "fan_pulse.opp.themes|50afd54e28",
+   "fan_pulse.quote|d4a76f0bd9",
+   "fan_pulse.trend|2b1436d898",
+   "fan_pulse.trend|c205a2b190",
+   "fans.posts.items|194cf11516",
+   "fans.posts.items|d0494623a5",
+   "fresh.items|258a1c0f09",
+   "fresh.items|40df6b127f",
+   "fresh.items|51cc258f9c",
+   "fresh.items|58743a47c0",
+   "fresh.items|a1d6858411",
+   "fresh.items|ad88efcf32",
+   "fresh.items|d206583e8e",
+   "fresh.items|ed56d0fe86",
+   "next_game.experts.rows|3d6e6723c8",
+   "next_game.experts.rows|4e02316c94",
+   "next_game.experts.rows|5f5ae40838",
+   "next_game.experts.rows|775f1053e7",
+   "next_game.experts.rows|9a92397301",
+   "next_game.experts.rows|9d969933b2",
+   "next_game.experts.rows|f776f1c28d",
+   "next_game.line|76ce34efac",
+   "next_game.line|8ca52086a7",
+   "next_game.line|9321ee82c0",
+   "next_game.snapshot|1f5269a56d",
+   "next_game.snapshot|318259932f",
+   "next_game.watch|298dbec1df",
+   "next_game.watch|350e190e5a",
+   "opinions.shows|e158e1e192",
+   "opinions.spotlight|77ec360bcd",
+   "opinions.summary|053b63986e",
+   "overview.consensus|3de6e68f0f",
+   "overview.consensus|644348a2be",
+   "overview.consensus|86dc3fe65b",
+   "overview.consensus|cef6992f82",
+   "overview.week|89f4498d97",
+   "pressers.items|48f4356aef",
+   "pressers.items|79c1db5c28",
+   "quick_hits|3b7206af95",
+   "quick_hits|6c4da0e53e",
+   "quick_hits|6d1c8fd321",
+   "quick_hits|97398810e2",
+   "slobby|bea918988a",
+   "trending|54fb51efcb",
+   "trending|936938e6f4",
+   "trending|c7432c5d17",
+   "trending|f87954f08b"
   ]
  }
 }
