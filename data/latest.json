@@ -3996,7 +3996,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Fri Dec 18, 5:18 PM ET",
+ "updated_label": "Fri Dec 18, 7:30 PM ET",
  "kickoff_iso": "2026-12-19T20:20:00-05:00",
  "leaders": {
   "rows": [
@@ -4643,28 +4643,28 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 421 Bears fan comments and 55 Bills fan comments under this week's videos, plus 560 Bears fan messages in the live chat during Sunday's game, read through Tuesday at 5:10 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 684 Bears fan comments and 76 Bills fan comments under this week's videos, plus 560 Bears fan messages in the live chat during Sunday's game, read through Friday at 7:10 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "Who's hungry for some bison burgers?",
-   "who": "A Bears fan in the comments under Ben Johnson's Tuesday press conference",
-   "url": "https://www.youtube.com/watch?v=U9Tm1oP2Fo0",
+   "text": "Need a GOOD BETTER BEST this weekend!",
+   "who": "A Bears fan in the comments under the Bears' hype trailer",
+   "url": "https://www.youtube.com/watch?v=QBN7gUlIuZo",
    "link_text": "See it on YouTube"
   },
   "bears": {
    "title": "What Bears fans are saying",
-   "mood": "Tuesday: Steadier again. Most of the fans we heard from trust Ben Johnson and say next man up. The worriers think the injuries and the refs will cost the Bears in Buffalo, and many expect a shootout.",
+   "mood": "Friday: Fired up. Most of the fans we heard from want Coby Bryant and Austin Booker back on Saturday and love Ben Johnson's fire for this game. The worriers point to the injuries and the refs.",
    "themes": [
     {
-     "title": "Next man up",
-     "text": "Fans sent get-well wishes to Devin Bush and Stephen Carlson, then turned to who plays now. Several said D'Marco Jackson has earned the job, and others trust Ryan Poles and Ben Johnson to keep finding players. A few want the Bears to sign a veteran free agent. A smaller group thinks the depth has worn too thin to beat the best teams.",
+     "title": "Coby and Booker, both please",
+     "text": "The loudest talk of the week was Coby Bryant and Austin Booker coming back. Most fans want both on the field Saturday. A few said not to rush Bryant and to save him for the Packers on Christmas.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=W9x1lgtYjLg",
-       "text": "Just Another Year Chicago on the moves (comments)"
+       "url": "https://www.youtube.com/watch?v=1RuFSc3OL04",
+       "text": "Just Another Year Chicago on Booker and Bryant (comments)"
       },
       {
-       "url": "https://www.youtube.com/watch?v=Q-TVUWIMDZI",
-       "text": "Brad Biggs on 104.3 The Score (comments)"
+       "url": "https://www.youtube.com/watch?v=UdngFBtu250",
+       "text": "Just Another Year Chicago on Bryant's return (comments)"
       }
      ]
     },
@@ -4714,7 +4714,7 @@
   },
   "opp": {
    "title": "Bulletin board material: what Bills fans are saying",
-   "mood": "Sure that Josh Allen is at his best in a shootout, and still uneasy about their own defense. One fan says a healthy Greg Rousseau would mean a long day for the Bears.",
+   "mood": "Confident at home and expecting a shootout. Several Bills fans wished both teams a game with no injuries.",
    "themes": [
     {
      "title": "Allen is back, but show it against the Bears",
@@ -4741,16 +4741,12 @@
      ]
     },
     {
-     "title": "Let Allen run",
-     "text": "Bills fans think Allen plays his best when Buffalo is behind and he is free to run. Several said the coaches hold him back until the team trails. One fan added a warning for his own side: take no one for granted and win the last four. Another said that if Greg Rousseau is back, it will be a long day for the Bears.",
+     "title": "They like it at home",
+     "text": "Under the NFL's preview, Bills fans said Buffalo wins this one at home, and one said the Bills will lead from start to finish. Others pointed out that the Bills have beaten every NFC North team they have played this year.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=aLhcmkfQkfo",
-       "text": "Locked On Bills: the Josh Allen paradox (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=1cEC310Q-18",
-       "text": "The Tracy Take: Bears at Bills prediction (comments)"
+       "url": "https://www.youtube.com/watch?v=R7RTp4kDBBQ",
+       "text": "NFL: Bears vs. Bills game preview (comments)"
       }
      ]
     }
@@ -4782,44 +4778,76 @@
     "pos": 78,
     "neg": 41,
     "mixed": 33
+   },
+   {
+    "day": "Fri, Dec 18",
+    "line": "The loudest day of the week. Most comments cheered Coby Bryant and Austin Booker coming back, many of them under videos that asked fans to name the two. The worry left is the injuries and the refs.",
+    "n": 263,
+    "pos": 232,
+    "neg": 9,
+    "mixed": 22
    }
   ],
   "words": [
    {
     "w": "injuries",
-    "n": 127
+    "n": 146
+   },
+   {
+    "w": "Coby Bryant",
+    "n": 124
    },
    {
     "w": "the refs",
-    "n": 102
-   },
-   {
-    "w": "Caleb Williams",
-    "n": 51
+    "n": 118
    },
    {
     "w": "Bills",
-    "n": 47
+    "n": 95
    },
    {
     "w": "Ben Johnson",
-    "n": 45
+    "n": 68
    },
    {
-    "w": "Luther Burden III",
-    "n": 30
+    "w": "Austin Booker",
+    "n": 63
    },
    {
-    "w": "a win is a win",
-    "n": 29
+    "w": "Caleb Williams",
+    "n": 58
    },
    {
     "w": "Super Bowl",
-    "n": 23
+    "n": 34
    }
   ],
-  "words_note": "Counted across the 1,514 comments and live chat messages read so far this game week, which started with Sunday's game.",
+  "words_note": "Counted across the 1,889 comments and live chat messages read so far this game week, which started with Sunday's game.",
   "sources": [
+   {
+    "label": "Chicago Bears: Ben Johnson on the Bills showdown (comments)",
+    "url": "https://www.youtube.com/watch?v=5-ZQ0MYSHrw"
+   },
+   {
+    "label": "Chicago Bears: Bears-Bills hype trailer (comments)",
+    "url": "https://www.youtube.com/watch?v=QBN7gUlIuZo"
+   },
+   {
+    "label": "Just Another Year Chicago: Booker and Bryant (comments)",
+    "url": "https://www.youtube.com/watch?v=1RuFSc3OL04"
+   },
+   {
+    "label": "Just Another Year Chicago: Bryant returns (comments)",
+    "url": "https://www.youtube.com/watch?v=UdngFBtu250"
+   },
+   {
+    "label": "104.3 The Score: Dave Wannstedt on Bears-Bills (comments)",
+    "url": "https://www.youtube.com/watch?v=Xb8MKaEKP9w"
+   },
+   {
+    "label": "NFL: Bears vs. Bills game preview (comments)",
+    "url": "https://www.youtube.com/watch?v=R7RTp4kDBBQ"
+   },
    {
     "label": "Chicago Bears: Ben Johnson's Tuesday press conference (comments)",
     "url": "https://www.youtube.com/watch?v=U9Tm1oP2Fo0"
@@ -5056,6 +5084,10 @@
    "coach|76850dcc57",
    "coach|8f6cf358ae",
    "coach|d17d42ef9e",
+   "fan_pulse.bears.themes|073e46c9f5",
+   "fan_pulse.opp.themes|685b5fae33",
+   "fan_pulse.quote|920bfd3078",
+   "fan_pulse.trend|2b1436d898",
    "injuries.rows|08e6f4b13d",
    "injuries.rows|21c7a1df7a",
    "injuries.rows|263e25e60c",
