@@ -596,17 +596,17 @@
    ]
   },
   "opp_injuries": {
-   "note": "Buffalo's final report came out Thursday. Two players have a game status: Greg Rousseau is questionable and Keleki Latu is out. The Bills practiced Tuesday, Wednesday and Thursday. The Wed and Thu columns are those two practices, and there was no Friday practice. On Tuesday, Rousseau was limited, Latu sat out and T.J. Sanders was full. Connor McGovern, Christian Benford and Amani Hooker, who were banged up in Green Bay, were never on this week's report. Thursday's move: Buffalo signed safety Dell Pettus to the practice squad, per Bills.com. Bills.com showed no practice squad elevations when we looked Saturday morning. Inactives come out at 6:50 PM ET.",
+   "note": "Buffalo's final report came out Thursday. Two players have a game status: Greg Rousseau is questionable and Keleki Latu is out. The Bills practiced Tuesday, Wednesday and Thursday. The Wed and Thu columns are those two practices, and there was no Friday practice. On Tuesday, Rousseau was limited, Latu sat out and T.J. Sanders was full. Connor McGovern, Christian Benford and Amani Hooker, who were banged up in Green Bay, were never on this week's report. Thursday's move: Buffalo signed safety Dell Pettus to the practice squad, per Bills.com. Bills.com showed no practice squad elevations when we looked Saturday morning. Saturday evening: Rousseau, Latu and Sanders are inactive, along with Skyler Bell, Jalon Kilgore and Jude Bowry, who were not on the report, per NBC Sports and Bears On SI.",
    "rows": [
     {
      "player": "Greg Rousseau",
      "pos": "OLB",
      "injury": "Knee",
-     "status": "Limited Tuesday, Wednesday and Thursday. He missed the Packers game. Bills Central on SI says he is trending toward playing and would likely be on a snap count.",
+     "status": "Limited Tuesday, Wednesday and Thursday. He missed the Packers game. Bills Central on SI says he is trending toward playing and would likely be on a snap count. Inactive Saturday night, per NBC Sports.",
      "wed": "Limited",
      "thu": "Limited",
      "fri": "-",
-     "game": "Questionable"
+     "game": "Inactive"
     },
     {
      "player": "Keleki Latu",
@@ -616,7 +616,7 @@
      "wed": "DNP",
      "thu": "DNP",
      "fri": "-",
-     "game": "Out"
+     "game": "Inactive"
     },
     {
      "player": "DJ Moore",
@@ -642,11 +642,11 @@
      "player": "T.J. Sanders",
      "pos": "DL",
      "injury": "Shoulder",
-     "status": "Full practice all week.",
+     "status": "Full practice all week. Inactive Saturday night, per NBC Sports and Bears On SI.",
      "wed": "Full",
      "thu": "Full",
      "fri": "-",
-     "game": "-"
+     "game": "Inactive"
     },
     {
      "player": "Terrel Bernard",
@@ -670,6 +670,14 @@
     }
    ],
    "sources": [
+    {
+     "label": "NBC Sports: Bills Week 15 inactives",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/bills-release-week-15-inactives-vs-chicago"
+    },
+    {
+     "label": "Bears On SI: Bears and Bills inactives",
+     "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-buffalo-bills-inactives-who-in-out-week-15"
+    },
     {
      "label": "Bills.com: injury report, Bears week",
      "url": "https://www.buffalobills.com/news/buffalo-bills-injury-report-vs-bears-week-15"
@@ -1529,7 +1537,7 @@
  ],
  "numbers_note": "Sources: the CBS Sports and Bears.com box scores, Bears.com's By the Numbers, ESPN, the AP, the Sun-Times and Shaw Local.",
  "injuries": {
-  "note": "The final report came out Thursday, because the game is Saturday night. Four Bears are out and three are questionable. The Bears held a walkthrough Tuesday, so that day's report was an estimate, then practiced Wednesday and Thursday. The Wed and Thu columns are those two practices, and there was no Friday practice. On Tuesday's estimate, Lewis, Loveland, Phillips, Trapilo and Booker were listed as not practicing, and Swift and Large as full. Not on the report: D'Marco Jackson and Kyle Monangai. The table on Bears.com, Bears Wire and Athlon Sports agree on every line. The Bears had not posted any practice squad elevations on their transactions page when we looked Saturday morning. Game day, Saturday morning: nothing changed on the report, and inactives come out at 6:50 PM ET.",
+  "note": "The final report came out Thursday, because the game is Saturday night. Four Bears are out and three are questionable. The Bears held a walkthrough Tuesday, so that day's report was an estimate, then practiced Wednesday and Thursday. The Wed and Thu columns are those two practices, and there was no Friday practice. On Tuesday's estimate, Lewis, Loveland, Phillips, Trapilo and Booker were listed as not practicing, and Swift and Large as full. Not on the report: D'Marco Jackson and Kyle Monangai. The table on Bears.com, Bears Wire and Athlon Sports agree on every line. The Bears had not posted any practice squad elevations on their transactions page when we looked Saturday morning. Game day, Saturday morning: nothing changed on the report. Saturday evening: Booker, Lewis, Phillips and Loveland are inactive. The Bears put Trapilo on injured reserve, activated Hayden Large, who is active, and called up Elijah Jones and Jamree Kromah from the practice squad. Coby Bryant was not activated from injured reserve, so he is out, per Bears.com and Bears On SI.",
   "rows": [
    {
     "player": "Cam Lewis",
@@ -1539,23 +1547,23 @@
     "wed": "DNP",
     "thu": "DNP",
     "fri": "-",
-    "game": "Out"
+    "game": "Inactive"
    },
    {
     "player": "Austin Booker",
     "pos": "DE",
     "injury": "Oblique",
-    "status": "Limited Thursday after sitting out Tuesday and Wednesday. Ben Johnson called him a game-time decision, per Bears.com. Daniel Hardy and James Lynch are next up if he sits, per A to Z Sports.",
+    "status": "Limited Thursday after sitting out Tuesday and Wednesday. Ben Johnson called him a game-time decision, per Bears.com. Daniel Hardy and James Lynch are next up if he sits, per A to Z Sports. Inactive Saturday night, per Bears On SI and the Sun-Times.",
     "wed": "DNP",
     "thu": "Limited",
     "fri": "-",
-    "game": "Questionable"
+    "game": "Inactive"
    },
    {
     "player": "Ozzy Trapilo",
     "pos": "LT",
     "injury": "Foot",
-    "status": "Did not practice all week. Theo Benedet was already the starter at left tackle, per Bleacher Nation, so this costs the Bears depth.",
+    "status": "Did not practice all week. Theo Benedet was already the starter at left tackle, per Bleacher Nation, so this costs the Bears depth. Placed on injured reserve Saturday, per Bears.com.",
     "wed": "DNP",
     "thu": "DNP",
     "fri": "-",
@@ -1569,7 +1577,7 @@
     "wed": "DNP",
     "thu": "DNP",
     "fri": "-",
-    "game": "Out"
+    "game": "Inactive"
    },
    {
     "player": "D'Andre Swift",
@@ -1589,13 +1597,13 @@
     "wed": "DNP",
     "thu": "DNP",
     "fri": "-",
-    "game": "Out"
+    "game": "Inactive"
    },
    {
     "player": "Hayden Large",
     "pos": "TE",
     "injury": "Abdomen",
-    "status": "Full practice all week, per the official report. He is still on injured reserve, so the Bears have to activate him before the game for him to play. His practice window closes Tuesday, Dec. 22, per ESPN.",
+    "status": "Full practice all week, per the official report. He is still on injured reserve, so the Bears have to activate him before the game for him to play. His practice window closes Tuesday, Dec. 22, per ESPN. Saturday: activated from injured reserve and active for the game, per Bears.com and Bears On SI.",
     "wed": "Full",
     "thu": "Full",
     "fri": "-",
@@ -1605,14 +1613,26 @@
     "player": "Coby Bryant",
     "pos": "S",
     "injury": "Knee",
-    "status": "Limited Wednesday and Thursday. He is listed as questionable, but ESPN and the Sun-Times do not expect him to play. He is still on injured reserve.",
+    "status": "Limited Wednesday and Thursday. He is listed as questionable, but ESPN and the Sun-Times do not expect him to play. He is still on injured reserve. Saturday: the Bears did not activate him from injured reserve, so he is out, per Bears.com and Bears On SI.",
     "wed": "Limited",
     "thu": "Limited",
     "fri": "-",
-    "game": "Questionable"
+    "game": "Out"
    }
   ],
   "sources": [
+   {
+    "label": "Bears On SI: Bears and Bills inactives",
+    "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-buffalo-bills-inactives-who-in-out-week-15"
+   },
+   {
+    "label": "Sun-Times: Bears-Bills inactives",
+    "url": "https://chicago.suntimes.com/bears/2026/12/19/bears-bills-inactives-edge-rushers-greg-rousseau-austin-booker-out"
+   },
+   {
+    "label": "Bears.com: roster moves, Dec. 19",
+    "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-12-19-2026"
+   },
    {
     "label": "Bears.com: four players out for Saturday night",
     "url": "https://chicagobears.com/news/injury-update-4-players-out-for-saturday-night-s-game-in-buffalo"
@@ -4063,7 +4083,7 @@
    "tab": "pulse"
   }
  ],
- "updated_label": "Sat Dec 19, 10:10 AM ET",
+ "updated_label": "Sat Dec 19, 7:25 PM ET",
  "kickoff_iso": "2026-12-19T20:20:00-05:00",
  "leaders": {
   "rows": [
@@ -5307,16 +5327,16 @@
  },
  "gameday": {
   "title": "Game day: Bears at Bills, Saturday, 8:20 PM ET",
-  "updated": "Sat Dec 19, 10:10 AM ET",
+  "updated": "Sat Dec 19, 7:25 PM ET",
   "lines": [
    "Kickoff: 8:20 PM ET (7:20 PM in Chicago) at Highmark Stadium in Orchard Park, New York.",
    "TV: CBS, with Jim Nantz, J.J. Watt and Tracy Wolfson. It streams on Paramount+, and on NFL+ in the Chicago area.",
-   "The line: Bills by 3.5 at FanDuel and by 3 at DraftKings, with an over/under of 55.5 to 56.5 points, per VegasInsider on Saturday morning. The Bears are +150 to win outright at FanDuel.",
-   "Weather: about 30 degrees at kickoff with a light south-southwest wind near 5 mph, feeling like the low to mid 20s, and only a small chance of snow, per WeatherQB and NFLWeather.com on Saturday morning.",
-   "Austin Booker (oblique) is questionable and a game-time decision, Ben Johnson said Thursday. Coby Bryant (knee) is questionable too.",
-   "Inactives are not out yet. Both teams post them at 6:50 PM ET, 90 minutes before kickoff.",
-   "Already ruled out for the Bears: Colston Loveland, Ozzy Trapilo, Cam Lewis and Clark Phillips III. For the Bills: tight end Keleki Latu. Buffalo sack leader Greg Rousseau is questionable.",
-   "Neither team had posted a practice squad elevation on its transactions page when we looked Saturday morning."
+   "The line: Bills by 3.5 at FanDuel and by 3 at DraftKings, with an over/under of 55.5 to 56.5 points across the books, per VegasInsider at 7:10 PM ET. The Bears are +151 to win outright at FanDuel.",
+   "Weather: about 30 degrees at kickoff with a light south to southwest wind of 5 to 10 mph, feeling like the low 20s, and a slight chance of snow showers, per the National Weather Service forecast as shown by SnapRadar Sports and the Democrat and Chronicle on Saturday.",
+   "Bears inactives: Austin Booker, Cam Lewis, Clark Phillips III, Colston Loveland, Jordan van den Berg, Salvon Ahmed and Case Keenum, the third quarterback.",
+   "Bills inactives: Greg Rousseau, their sack leader, plus Keleki Latu, T.J. Sanders, Skyler Bell, Jalon Kilgore and Jude Bowry.",
+   "Saturday roster moves: the Bears activated tight end Hayden Large from injured reserve, put Ozzy Trapilo on injured reserve, signed defensive back Marlen Sewell, and called up Elijah Jones and Jamree Kromah from the practice squad, per Bears.com.",
+   "Coby Bryant was not activated from injured reserve, so he will not play."
   ],
   "tv": [
    "Bears Gameday Live: FOX 32 Chicago, at 1:30 PM Chicago time.",
@@ -5339,6 +5359,13 @@
     "note": "Starts at 7:15 PM ET."
    },
    {
+    "when": "During the game",
+    "title": "Bears vs. Bills Live Streaming Scoreboard, Free Play-By-Play, Highlights",
+    "channel": "Bears Now by Chat Sports, YouTube",
+    "url": "https://www.youtube.com/watch?v=eMbXpHasPIA",
+    "note": "Live now, since 7:02 PM ET. Talk and a live scoreboard with play-by-play, no game video."
+   },
+   {
     "when": "After the game",
     "title": "BEARS POSTGAME: Chicago Bears vs Buffalo Bills on Saturday Night Football",
     "channel": "CHGO Bears, YouTube",
@@ -5348,11 +5375,39 @@
   ],
   "sources": [
    {
+    "label": "Bears On SI: Bears and Bills inactives",
+    "url": "https://www.si.com/nfl/bears/onsi/chicago-bears-buffalo-bills-inactives-who-in-out-week-15"
+   },
+   {
+    "label": "Sun-Times: Bears-Bills inactives",
+    "url": "https://chicago.suntimes.com/bears/2026/12/19/bears-bills-inactives-edge-rushers-greg-rousseau-austin-booker-out"
+   },
+   {
+    "label": "NBC Sports: Bills Week 15 inactives",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-19/bills-release-week-15-inactives-vs-chicago"
+   },
+   {
+    "label": "Bears.com: roster moves, Dec. 19",
+    "url": "https://www.chicagobears.com/news/chicago-bears-announce-roster-moves-12-19-2026"
+   },
+   {
+    "label": "SnapRadar Sports: kickoff forecast from the National Weather Service (updated 2:11 PM ET)",
+    "url": "https://snapradarsports.com/nfl/weather/bears-at-bills"
+   },
+   {
+    "label": "Democrat and Chronicle, on Yahoo Sports: kickoff weather",
+    "url": "https://sports.yahoo.com/nfl/articles/bills-vs-bears-weather-cold-110052848.html"
+   },
+   {
+    "label": "YouTube: Bears Now live streams",
+    "url": "https://www.youtube.com/@BearsNow/streams"
+   },
+   {
     "label": "Bears.com: how to watch, listen to and stream Bears-Bills",
     "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-buffalo-bills-2026-week-15-listen-stream-tv-radio-football-online-nfl"
    },
    {
-    "label": "VegasInsider: Week 15 odds (read Saturday, Dec. 19)",
+    "label": "VegasInsider: Week 15 odds (read Saturday, Dec. 19, 7:10 PM ET)",
     "url": "https://www.vegasinsider.com/nfl/odds/las-vegas/"
    },
    {
