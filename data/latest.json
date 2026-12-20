@@ -5136,6 +5136,18 @@
  },
  "clips": [
   {
+   "id": "rafters-2026-12-19",
+   "title": "From the Rafters: Bears at Bills",
+   "note": "Dibs and Poppy flew to Buffalo. Dibs has a theory about the team name. Poppy has the keys to the game, the expert score and Dibs's bold prediction.",
+   "alt": "Dibs and Poppy on a snowy stadium roof in Buffalo, AI characters",
+   "media": {
+    "type": "video",
+    "src": "media/rafters-2026-12-19.mp4"
+   },
+   "poster": "media/rafters-2026-12-19.jpg",
+   "today": true
+  },
+  {
    "id": "welcome-2026-12-12",
    "title": "Meet Ray, Dee and Dibs",
    "note": "Ray and Dee read the comments so you don't have to. Dibs is mostly here for the brats.",
