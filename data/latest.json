@@ -2773,7 +2773,7 @@
    "tab": "pulse"
   }
  ],
- "updated_label": "Mon Dec 21, 11:30 AM ET",
+ "updated_label": "Mon Dec 21, 2:05 PM ET",
  "kickoff_iso": "2026-12-25T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -3876,7 +3876,7 @@
  },
  "gameday": {
   "title": "Final: Bills 34, Bears 28",
-  "updated": "Mon Dec 21, 11:30 AM ET",
+  "updated": "Mon Dec 21, 2:05 PM ET",
   "lines": [
    "Final: Bills 34, Bears 28, Saturday night in Orchard Park. The Bears led 14-0 after two drives. Caleb Williams threw for a career-high 391 yards, and the Bills sacked him five times.",
    "Standings: the Bears are 11-3, tied with the Lions for first in the NFC North and ahead on the Thanksgiving win, and still the NFC's No. 2 seed, per Bears.com.",
@@ -3923,6 +3923,36 @@
    {
     "label": "NFL scores, Week 15",
     "url": "https://www.nfl.com/schedules/2026/by-week/week-15"
+   }
+  ]
+ },
+ "take": {
+  "id": "2026-12-19",
+  "label": "Instant take from Chris. One fan's view, not the site's.",
+  "title": "Bills 34, Bears 28: Injuries, injuries, injuries",
+  "paras": [
+   "Disappointing loss. We came out strong, went up 14-0, and then just flattened out. It didn't look like us.",
+   "Injuries, injuries, injuries. Losing Kyler Gordon in warmups again hurt. I'm not sure where he stands with that hamstring. Until guys get back, the secondary is going to have a tough go of it. Man, do we need Austin Booker and Coby Bryant back.",
+   "On offense, our biggest issue is center. Way too much pressure came up the middle. We lost that game in large part because of that and the injuries on defense. I'm not sure why Logan Jones hasn't gotten a shot yet.",
+   "The Lions did us a favor Sunday night. Our destiny is in our own hands now. Let's get through the next couple of games, lock up a good playoff spot and go in healthy."
+  ],
+  "today": true,
+  "sources": [
+   {
+    "label": "Shaw Local: 5 big takeaways, including Gordon hurt in warmups and five sacks",
+    "url": "https://www.shawlocal.com/bears/2026/12/20/5-big-takeaways-from-chicago-bears-34-28-loss-to-the-buffalo-bills/"
+   },
+   {
+    "label": "Bleacher Nation: Gordon hurt in pregame warmups before the Packers game, Dec. 7, 2025",
+    "url": "https://www.bleachernation.com/bears/2025/12/07/fffffudge-kyler-gordon-wont-play-today-after-pregame-injury/"
+   },
+   {
+    "label": "A to Z Sports: the center spot, Bradbury and Logan Jones",
+    "url": "https://atozsports.com/nfl/bears-offensive-problems-center-garrett-bradbury-logan-jones-ben-johnson-press-taylor/"
+   },
+   {
+    "label": "Bears.com: playoff scenarios after the Lions' win",
+    "url": "https://chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
    }
   ]
  },
@@ -3997,6 +4027,7 @@
    "standings.division|12d646112c",
    "standings.if_today|3d412d7c88",
    "standings.nfc|241ddbe652",
+   "take|2fbfb65e46",
    "videos|27c1027411",
    "videos|6b39a444e3",
    "videos|8175e49f65",
