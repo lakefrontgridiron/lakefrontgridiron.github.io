@@ -3,8 +3,8 @@
  "date_label": "Thursday, December 24, 2026",
  "issue": 18,
  "week_label": "Week 16: Packers week",
- "headline": "Thieneman and Bryant are questionable for Christmas, and Loveland is good to go.",
- "dek": "Six days after the loss in Buffalo, the Bears' final injury report rules out Kyler Gordon, Elijah Hicks, Clark Phillips III and Buddy Johnson. Colston Loveland, Austin Booker and Cam Lewis have no game status after full practices. The Packers come to Soldier Field at noon Chicago time on Christmas Day, and a win clinches a playoff spot.",
+ "headline": "Dillon Thieneman is cleared for Christmas. Coby Bryant has to wait.",
+ "dek": "The rookie safety has passed the concussion protocol and has no game status, ESPN's Adam Schefter reports. The Bears kept Bryant on injured reserve, moved Elijah Hicks there too, and called up C.J. Gardner-Johnson and Elijah Jones for the game. Colston Loveland, Austin Booker and Cam Lewis are set to return. The Packers come to Soldier Field at noon Chicago time on Christmas Day, and a win clinches a playoff spot.",
  "scoreboard": {
   "label": "Final at Highmark Stadium, Saturday",
   "us": "Bears 28",
@@ -22,13 +22,13 @@
    "Most expect a close Bears win at home. All five Sun-Times writers, both CBS pickers and two of three ESPN analysts take Chicago, mostly by three points or less. The one big worry is Jordan Love's deep passing against a short-handed secondary. A minority, including four of seven Bleacher Report experts against the spread, think the Packers win or keep it within a field goal."
   ],
   "week": [
-   "Packers week started with the secondary as the story and ended with better news. Ben Johnson said Monday the Packers are a different team than in October, and so are the Bears. Colston Loveland, Coby Bryant, Austin Booker and Cam Lewis were limited Tuesday, then practiced in full Wednesday, and so did Dillon Thieneman after missing Tuesday. Thursday's final report ruled out Kyler Gordon, Elijah Hicks, Clark Phillips III and Buddy Johnson, and listed Thieneman and Bryant as questionable. C.J. Gardner-Johnson is back on the practice squad. Off the field, the rivalry got loud: Micah Parsons said Williams is not the best quarterback he will face this year, Williams talked about the boos in Green Bay, and cheese graters turned up in gift bags. The Bears will wear their new Rivalries uniform, with orange pants for the first time ever.",
+   "Packers week started with the secondary as the story and ended with better news. Ben Johnson said Monday the Packers are a different team than in October, and so are the Bears. Colston Loveland, Coby Bryant, Austin Booker and Cam Lewis were limited Tuesday, then practiced in full Wednesday, and so did Dillon Thieneman after missing Tuesday. Thursday's final report ruled out Kyler Gordon, Elijah Hicks, Clark Phillips III and Buddy Johnson, and listed Thieneman and Bryant as questionable. Hours later the Bears kept Bryant on injured reserve and put Hicks there too, and ESPN's Adam Schefter reported that Thieneman is cleared. C.J. Gardner-Johnson, signed to the practice squad Monday, is up for the game. Off the field, the rivalry got loud: Micah Parsons said Williams is not the best quarterback he will face this year, Williams talked about the boos in Green Bay, and cheese graters turned up in gift bags. The Bears will wear their new Rivalries uniform, with orange pants for the first time ever.",
    "Where it leaves them: 11-3, tied with Detroit atop the North, and a win Friday clinches a second straight playoff spot. Win all three and the division is theirs. The Bears are favored by 3.5, down from 4.5 on Monday. Most writers pick them, but close. Green Bay needs the game more, at a 32 percent playoff chance with a win and 5 percent with a loss, per ESPN. The worry is the deep ball, against a defense tied for the most completions of 30 yards or more allowed, per ESPN. It is the Bears' first Christmas home game, noon Central on Netflix and NBC 5."
   ],
   "needs": [
    {
     "title": "Win the deep ball.",
-    "text": "ESPN counts 26 completions of 30-plus yards allowed by the Bears, tied for the most in the league, and the Packers throw for 263.9 yards a game, second in the NFL. Thieneman and Bryant are questionable after full practices."
+    "text": "ESPN counts 26 completions of 30-plus yards allowed by the Bears, tied for the most in the league, and the Packers throw for 263.9 yards a game, second in the NFL. Thieneman is cleared to play, per ESPN's Adam Schefter. Bryant is out."
    },
    {
     "title": "Run at the weak spot.",
@@ -40,6 +40,18 @@
    }
   ],
   "sources": [
+   {
+    "label": "Bears.com: injury update and roster moves (Dec. 24)",
+    "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
+   },
+   {
+    "label": "Acme Packing Company: Thieneman passes the concussion protocol, per ESPN's Adam Schefter (Dec. 24)",
+    "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
+   },
+   {
+    "label": "Bears On SI: Bryant and Scott downgraded to out (Dec. 24)",
+    "url": "https://www.si.com/nfl/bears/onsi/bears-confirm-week-16-statuses-coby-bryant-c-j-gardner-johnson-roster-moves"
+   },
    {
     "label": "Chicago Sun-Times: Bills rally to beat Bears 34-28",
     "url": "https://chicago.suntimes.com/bears/2026/12/19/bears-bills-caleb-williams-lead-halft-ime-score-14-9-nfl-dj-moore"
@@ -202,7 +214,7 @@
    "Last meeting: Packers 31, Bears 7 in Green Bay on Oct. 11. Neither Caleb Williams nor Micah Parsons played, per the AP."
   ],
   "opp_injuries": {
-   "note": "Final report is in. The Packers held a walkthrough Tuesday, Dec. 22, so that day's report is an estimate, per Packers.com, then reported Wednesday and Thursday. The final report, with game status, came Thursday afternoon, the same as the Bears'. Out: Brandon Cisse, Kamal Hadden and Collin Oliver. Questionable: Warren Brinson. Josh Jacobs, Christian Watson and Lukas Van Ness were limited all week and have no game status, so they are expected to play. Matthew Golden and Ty'Ron Hopper, both hurt against Miami, are not on the report.",
+   "note": "Final report is in. The Packers held a walkthrough Tuesday, Dec. 22, so that day's report is an estimate, per Packers.com, then reported Wednesday and Thursday. The final report, with game status, came Thursday afternoon, the same as the Bears'. Out: Brandon Cisse, Kamal Hadden and Collin Oliver. Questionable: Warren Brinson, who was activated from injured reserve Thursday. The Packers also signed defensive tackle Mazi Smith from the practice squad, called up safety Jason Pinnock for the game and released defensive tackle Jonathan Ford, per Packers.com. Josh Jacobs, Christian Watson and Lukas Van Ness were limited all week and have no game status, so they are expected to play. Matthew Golden and Ty'Ron Hopper, both hurt against Miami, are not on the report.",
    "rows": [
     {
      "player": "Brandon Cisse",
@@ -258,7 +270,7 @@
      "player": "Warren Brinson",
      "pos": "DT",
      "injury": "Groin",
-     "status": "Limited Tuesday (estimate). He is still on injured reserve with his practice window open and must be activated to play.",
+     "status": "Limited all week (Tuesday was an estimate). The Packers activated him from injured reserve Thursday, per Packers.com.",
      "wed": "Limited",
      "thu": "Limited",
      "fri": "-",
@@ -307,6 +319,10 @@
    ],
    "sources": [
     {
+     "label": "Packers.com: roster moves (Dec. 24)",
+     "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-24-2026"
+    },
+    {
      "label": "Packers.com: official Packers-Bears injury report, Wednesday, Dec. 23",
      "url": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026"
     },
@@ -345,6 +361,14 @@
    ]
   },
   "sources": [
+   {
+    "label": "Bears.com: injury update and roster moves (Dec. 24)",
+    "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
+   },
+   {
+    "label": "Acme Packing Company: Thieneman passes the concussion protocol, per ESPN's Adam Schefter (Dec. 24)",
+    "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
+   },
    {
     "label": "FOX 32 Chicago weather, Dec. 24, 6:05 AM CT",
     "url": "https://www.fox32chicago.com/weather/chicago-weather-christmas-eve-forecast-2026"
@@ -603,7 +627,7 @@
    },
    {
     "title": "Cover for a thin secondary.",
-    "text": "Kyler Gordon, Elijah Hicks and Clark Phillips III are out. Dillon Thieneman and Coby Bryant are questionable after full practices. Love's offense throws for 263.9 yards a game, second, so the Bears' 2.9 sacks a game, tied for fourth, have to show up."
+    "text": "Kyler Gordon, Elijah Hicks, Clark Phillips III and Coby Bryant are out. Dillon Thieneman is cleared to play and Cam Lewis is back. Love's offense throws for 263.9 yards a game, second, so the Bears' 2.9 sacks a game, tied for fourth, have to show up."
    },
    {
     "title": "Finish drives with touchdowns.",
@@ -617,7 +641,7 @@
   "analysis": [
    "This is not the team the Bears saw in October. Neither Caleb Williams nor Micah Parsons played in the 31-7 loss in Green Bay. Now the Packers have Parsons back, a run game that finally showed up, and a passing attack that ranks second in yards.",
    "The Bears' best path is on the ground and on third down. Green Bay ranks 27th against the run and gives up touchdowns in the red zone, while the Bears run well and lead the league in third down defense. The danger is turnovers: the Packers are second in takeaways, and the Bears are 23rd in giveaways.",
-   "The worry is the back end. Gordon, Hicks and Phillips are out, and Thieneman and Bryant are questionable after practicing in full, while Love has two 1,100-yard receivers to aim at. The Packers also need this game to stay in the playoff race, and the Bears are 6-1 at Soldier Field."
+   "The worry is the back end. Gordon, Hicks, Phillips and Bryant are out, and Love has two 1,100-yard receivers to aim at. It helps that Thieneman is cleared and Lewis is back. The Packers also need this game to stay in the playoff race, and the Bears are 6-1 at Soldier Field."
   ],
   "strengths": [
    {
@@ -936,7 +960,7 @@
    ]
   },
   "opp_ir": {
-   "note": "Packers on injured reserve, as of Thursday afternoon, Dec. 24. We found no Packers injured reserve moves since Monday, Dec. 21. Eligible means the earliest he is allowed back, not a promise. Luke Musgrave is on the PUP list, not IR, and is listed for completeness. Brandon Cisse is hurt but stays on the active roster because the team hopes he returns this season (see injuries).",
+   "note": "Packers on injured reserve, as of Thursday afternoon, Dec. 24. Defensive tackle Warren Brinson came off the list Thursday, per Packers.com. Eligible means the earliest he is allowed back, not a promise. Luke Musgrave is on the PUP list, not IR, and is listed for completeness. Brandon Cisse is hurt but stays on the active roster because the team hopes he returns this season (see injuries).",
    "rows": [
     {
      "player": "Karl Brooks",
@@ -955,12 +979,6 @@
      "pos": "EDGE",
      "injury": "Calf",
      "back": "Designated to return and practiced in full all week, but the Packers ruled him out for Friday on Thursday's final report."
-    },
-    {
-     "player": "Warren Brinson",
-     "pos": "DT",
-     "injury": "Groin",
-     "back": "Designated to return. Limited all week and questionable for Friday on Thursday's final report. He must be activated to play."
     },
     {
      "player": "Edgerrin Cooper",
@@ -1012,6 +1030,10 @@
     }
    ],
    "sources": [
+    {
+     "label": "Packers.com: roster moves (Dec. 24)",
+     "url": "https://www.packers.com/news/packers-announce-roster-moves-dec-24-2026"
+    },
     {
      "label": "Packers.com: official Packers-Bears injury report, Wednesday, Dec. 23",
      "url": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026"
@@ -1408,13 +1430,13 @@
   },
   {
    "name": "Coby Bryant",
-   "text": "Limited in practice Tuesday as he works back from August knee surgery. On a first game at Soldier Field: \"I've been dreaming about it even before I got hurt,\" per 104.3 The Score.",
-   "url": "https://www.audacy.com/wbbm780/sports/chicago-bears/bears-are-still-sorting-through-the-health-of-their-injury-plagued-defense",
-   "link_text": "Read (104.3 The Score)"
+   "text": "His first Bears game has to wait. He practiced in full Wednesday and Thursday, but the team kept him on injured reserve and he will not play Friday, per Bears.com.",
+   "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers",
+   "link_text": "Read (Bears.com)"
   },
   {
    "name": "C.J. Gardner-Johnson",
-   "text": "Back for a second stint, on the practice squad. \"I really just want to do something great with a great group of guys,\" he said, and he will play wherever he is put, per Bears.com.",
+   "text": "Up from the practice squad for the Packers game after signing Monday. \"I really just want to do something great with a great group of guys,\" he said, per Bears.com.",
    "url": "https://chicagobears.com/news/c-j-gardner-johnson-aiming-to-do-something-great-with-a-great-group-of-guys",
    "link_text": "Read (Bears.com)"
   }
@@ -1459,7 +1481,7 @@
  ],
  "numbers_note": "Sources: Bears.com (recap, By the Numbers, Caleb Williams' career mark), the FootballDB and CBS Sports box scores, and Champs or Chumps.",
  "injuries": {
-  "note": "Final report is in. The Bears practiced Tuesday and Wednesday, Dec. 22 and 23, and held a walkthrough Thursday, so Thursday's participation is an estimate. The final report, with game status, came Thursday afternoon, per the official report on Packers.com and Shaw Local. Tuesday is described in each row. Out: Kyler Gordon, Elijah Hicks, Buddy Johnson and Clark Phillips III. Questionable: Coby Bryant, Dillon Thieneman and Zavier Scott. Bryant and Scott are on injured reserve with their practice windows open and must be activated to play; no move was announced when we looked Thursday afternoon. C.J. Gardner-Johnson, on the practice squad, is not on the report.",
+  "note": "Final report is in. The Bears practiced Tuesday and Wednesday, Dec. 22 and 23, and held a walkthrough Thursday, so Thursday's participation is an estimate. The final report, with game status, came Thursday afternoon, per the official report on Packers.com and Shaw Local. Tuesday is described in each row. It changed later Thursday. Coby Bryant and Zavier Scott went from questionable to out when the Bears did not activate them from injured reserve, per Bears.com. Dillon Thieneman went from questionable to no game status after he passed the concussion protocol, ESPN's Adam Schefter reports. Also out: Kyler Gordon, Elijah Hicks, Buddy Johnson and Clark Phillips III. C.J. Gardner-Johnson, up from the practice squad for the game, is not on the report.",
   "rows": [
    {
     "player": "Kyler Gordon",
@@ -1475,7 +1497,7 @@
     "player": "Elijah Hicks",
     "pos": "S",
     "injury": "Toe",
-    "status": "Did not practice Tuesday. Johnson said Sunday he does not expect him to play, per Bears.com.",
+    "status": "Did not practice all week. The Bears put him on injured reserve Thursday, per Bears.com.",
     "wed": "DNP",
     "thu": "DNP",
     "fri": "-",
@@ -1485,21 +1507,21 @@
     "player": "Dillon Thieneman",
     "pos": "S",
     "injury": "Concussion",
-    "status": "Did not practice Tuesday, then full Wednesday and Thursday. He still has steps left in the concussion protocol, per Shaw Local.",
+    "status": "Did not practice Tuesday, then full Wednesday and Thursday. Listed as questionable Thursday afternoon, then passed the concussion protocol that evening, ESPN's Adam Schefter reports.",
     "wed": "Full",
     "thu": "Full",
     "fri": "-",
-    "game": "Questionable"
+    "game": "-"
    },
    {
     "player": "Coby Bryant",
     "pos": "S",
     "injury": "Knee",
-    "status": "Limited Tuesday, then his first full practice since August, per the Sun-Times. He is still on injured reserve and must be activated by Thursday afternoon to play Friday.",
+    "status": "Limited Tuesday, then his first full practice since August, per the Sun-Times. Questionable at first Thursday, then ruled out when the Bears kept him on injured reserve.",
     "wed": "Full",
     "thu": "Full",
     "fri": "-",
-    "game": "Questionable"
+    "game": "Out"
    },
    {
     "player": "Colston Loveland",
@@ -1565,14 +1587,26 @@
     "player": "Zavier Scott",
     "pos": "RB",
     "injury": "Thumb",
-    "status": "Full Tuesday too. His practice window from injured reserve opened Tuesday, Dec. 22, so he must be activated before he can play.",
+    "status": "Full Tuesday too. Questionable at first Thursday, then ruled out when the Bears kept him on injured reserve.",
     "wed": "Full",
     "thu": "Full",
     "fri": "-",
-    "game": "Questionable"
+    "game": "Out"
    }
   ],
   "sources": [
+   {
+    "label": "Bears.com: injury update and roster moves (Dec. 24)",
+    "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
+   },
+   {
+    "label": "Acme Packing Company: Thieneman passes the concussion protocol, per ESPN's Adam Schefter (Dec. 24)",
+    "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
+   },
+   {
+    "label": "Bears On SI: Bryant and Scott downgraded to out (Dec. 24)",
+    "url": "https://www.si.com/nfl/bears/onsi/bears-confirm-week-16-statuses-coby-bryant-c-j-gardner-johnson-roster-moves"
+   },
    {
     "label": "Packers.com: Week 16 injury report, both teams (final Bears report Dec. 24)",
     "url": "https://www.packers.com/team/injury-report/"
@@ -1646,6 +1680,18 @@
  "roster": {
   "title": "Roster moves and team news",
   "items": [
+   {
+    "text": "Thursday, Dec. 24: Dillon Thieneman passed the concussion protocol and has no game status for Friday, ESPN's Adam Schefter reports, per Acme Packing Company.",
+    "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
+   },
+   {
+    "text": "Thursday, Dec. 24, Bears.com: the Bears elevated defensive backs C.J. Gardner-Johnson and Elijah Jones from the practice squad for the Packers game and put safety Elijah Hicks on injured reserve. Safety Coby Bryant and running back Zavier Scott were not activated and will not play.",
+    "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
+   },
+   {
+    "text": "Thursday, Dec. 24, Bears.com: Colston Loveland, Austin Booker and Cam Lewis have no injury designation and are expected to return. Loveland missed three games. Booker and Lewis missed the Buffalo game.",
+    "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
+   },
    {
     "text": "Wednesday, Dec. 23, Bears.com: Larry Mayer's injury story. Colston Loveland, Jonah Jackson, Austin Booker, Coby Bryant and Cam Lewis went from limited Tuesday to full Wednesday, and Dillon Thieneman practiced in full but has not cleared the concussion protocol. Game designations come out Thursday.",
     "url": "https://www.chicagobears.com/news/bears-getting-healthier-ahead-of-showdown-with-packers-christmas-2026"
@@ -1829,7 +1875,7 @@
  "opinions": {
   "summary": {
    "agree": "Most pick the Bears to win at home, but close. All five Sun-Times writers, CBS's Pete Prisco and John Breech, and two of three ESPN analysts take Chicago, mostly by a field goal or less. Most also say Caleb Williams and the run game should find room against a Packers defense that has had trouble stopping the run.",
-   "worry": "The secondary against Jordan Love's deep passing. ESPN counts 26 completions of 30-plus yards allowed by the Bears, tied for the most in the league, and VSiN has them 31st in completion rate allowed on throws of 30 or more air yards. Kyler Gordon, Elijah Hicks and Clark Phillips III are not expected to play.",
+   "worry": "The secondary against Jordan Love's deep passing. ESPN counts 26 completions of 30-plus yards allowed by the Bears, tied for the most in the league, and VSiN has them 31st in completion rate allowed on throws of 30 or more air yards. Kyler Gordon, Elijah Hicks, Clark Phillips III and Coby Bryant are out.",
    "argument": "Whether the Packers can steal it. Bleacher Report's panel went 4-3 for Green Bay against the 3.5-point line, ESPN's Walder picks the Packers 28-24, and VSiN takes Green Bay plus the points. The Sun-Times' Jason Lieser adds a different split: he says the Bears should look past this game and protect Colston Loveland and Coby Bryant for the playoffs."
   },
   "spotlight": {
@@ -2403,7 +2449,7 @@
  "archive": [
   [
    "2026-12-24",
-   "Thu Dec 24: Thieneman and Bryant are questionable for Christmas, and Loveland is good to go.",
+   "Thu Dec 24: Dillon Thieneman is cleared for Christmas. Coby Bryant has to wait.",
    "Week 16 vs Packers"
   ],
   [
@@ -2518,19 +2564,19 @@
  "countdown_label": "vs Packers, Soldier Field, Christmas Day, 1:00 PM ET",
  "quick_hits": [
   {
-   "who": "ESPN",
-   "text": "Courtney Cronin reports Dillon Thieneman was a full participant in practice after his concussion. Gordon, Hicks and Clark Phillips III are not expected to play.",
-   "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026"
+   "who": "Acme Packing Company",
+   "text": "Dillon Thieneman has passed the concussion protocol and has no game status for Friday, ESPN's Adam Schefter reports. He was listed as questionable earlier Thursday.",
+   "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
+  },
+  {
+   "who": "Bears.com",
+   "text": "Coby Bryant and Zavier Scott practiced in full this week but stay on injured reserve and will not play Friday. Elijah Hicks joined them there. C.J. Gardner-Johnson and Elijah Jones are up from the practice squad.",
+   "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
   },
   {
    "who": "Chicago Sun-Times",
    "text": "The Bears wear their new Rivalries uniform Friday: an orange helmet, a navy jersey based on the 1948 design, a \"GHS\" patch for George Halas, and orange pants for the first time in team history.",
    "url": "https://chicago.suntimes.com/bears/2026/12/22/bears-packers-alternate-uniform-different-friday-rivalries-christmas"
-  },
-  {
-   "who": "FOX 32 Chicago",
-   "text": "Colston Loveland practiced Tuesday, limited, for the first time since he hurt his knee on Thanksgiving. Coby Bryant and Cam Lewis were also limited. Bryant still has to be activated from injured reserve.",
-   "url": "https://www.fox32chicago.com/sports/chicago-bears-first-injury-report-week-has-more-good-than-bad"
   },
   {
    "who": "Packers.com",
@@ -2559,8 +2605,14 @@
   }
  ],
  "ir": {
-  "note": "Players on injured reserve and when they can come back, as of Thursday morning, Dec. 24. Eligible means the earliest week allowed, not a promise. Zavier Scott's practice window opened Tuesday, Dec. 22. Coby Bryant practiced in full Wednesday and must be activated by Thursday afternoon to play Friday; no move was announced when we looked.",
+  "note": "Players on injured reserve and when they can come back, as of Thursday evening, Dec. 24. Eligible means the earliest week allowed, not a promise. Elijah Hicks went on the list Thursday. Coby Bryant and Zavier Scott have open practice windows, but the Bears did not activate either one for the Packers game.",
   "rows": [
+   {
+    "player": "Elijah Hicks",
+    "pos": "S",
+    "injury": "Toe",
+    "back": "Placed on injured reserve Thursday, Dec. 24. He misses the last three regular season games and the first playoff game, per Bears On SI."
+   },
    {
     "player": "Ozzy Trapilo",
     "pos": "LT",
@@ -2571,7 +2623,7 @@
     "player": "Coby Bryant",
     "pos": "S",
     "injury": "Knee",
-    "back": "His 21-day practice window opened Wednesday, Dec. 16, per Bears.com. He practiced in full Wednesday, Dec. 23, for the first time since August, and must be activated by Thursday afternoon to play Friday, per the Sun-Times. He hurt his knee on Aug. 3 and has not played this season."
+    "back": "Not activated for the Packers game. His 21-day practice window opened Dec. 16 and runs out Wednesday, Jan. 6, per Windy City Gridiron, so the Bears have to activate him by then for him to play this season. He hurt his knee on Aug. 3 and has not played this season."
    },
    {
     "player": "Devin Bush",
@@ -2595,7 +2647,7 @@
     "player": "Zavier Scott",
     "pos": "RB",
     "injury": "Wrist (listed as thumb on this week's report)",
-    "back": "Designated to return Tuesday, Dec. 22, per Yardbarker and Pro Football Rumors, which opens his 21-day practice window. He practiced in full Tuesday and Wednesday. He must be activated before he can play."
+    "back": "Not activated for the Packers game. His 21-day practice window opened Tuesday, Dec. 22, per Yardbarker and Pro Football Rumors, and he practiced in full all week."
    },
    {
     "player": "Dayo Odeyingbo",
@@ -2635,6 +2687,18 @@
    }
   ],
   "sources": [
+   {
+    "label": "Bears.com: injury update and roster moves (Dec. 24)",
+    "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
+   },
+   {
+    "label": "Bears On SI: Bryant and Scott downgraded to out (Dec. 24)",
+    "url": "https://www.si.com/nfl/bears/onsi/bears-confirm-week-16-statuses-coby-bryant-c-j-gardner-johnson-roster-moves"
+   },
+   {
+    "label": "Windy City Gridiron: Bryant stays on injured reserve (Dec. 24)",
+    "url": "https://www.windycitygridiron.com/chicago-bears-injuries/130680/chicago-bears-announce-roster-moves-no-not-that-one-coby-bryant-c-j-gardner-johnson"
+   },
    {
     "label": "Packers.com: official Packers-Bears injury report, Wednesday, Dec. 23",
     "url": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026"
@@ -3959,7 +4023,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Thu Dec 24, 2:45 PM ET",
+ "updated_label": "Thu Dec 24, 6:11 PM ET",
  "kickoff_iso": "2026-12-25T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -5151,20 +5215,21 @@
    "fresh.items|8faaa6e40e",
    "fresh.items|cb4652a8d5",
    "fresh.items|e0fe1bdc76",
+   "injuries.rows|0098c97bed",
    "injuries.rows|1202475f29",
+   "injuries.rows|1f911dcfbc",
    "injuries.rows|2030350dd6",
    "injuries.rows|21f41522be",
-   "injuries.rows|430a1b9a75",
-   "injuries.rows|52291437cd",
    "injuries.rows|5ef3ef7e8a",
    "injuries.rows|682a9c4571",
-   "injuries.rows|68e7e65aad",
-   "injuries.rows|de4e6e4470",
+   "injuries.rows|c6784faafd",
    "injuries.rows|e00e1b7aea",
    "injuries.rows|f9ba7a3fe9",
-   "ir.rows|0484fc49ef",
-   "ir.rows|2f3176ba2c",
-   "next_game.analysis|5de503f64e",
+   "injuries.rows|fe01a123fa",
+   "ir.rows|4e893717c8",
+   "ir.rows|8ad6942e59",
+   "ir.rows|f13461ac59",
+   "next_game.analysis|81b04687bf",
    "next_game.bold|06c634c5ad",
    "next_game.bold|4be8c7b8b4",
    "next_game.bold|a13b7eb5a0",
@@ -5196,7 +5261,7 @@
    "next_game.experts.rows|ef333b99a8",
    "next_game.experts.rows|f8557883c6",
    "next_game.experts.rows|fbaada1313",
-   "next_game.keys|601536e809",
+   "next_game.keys|ed0ab15470",
    "next_game.line|17b33c2e6b",
    "next_game.line|63800fe658",
    "next_game.line|6446fb1271",
@@ -5204,7 +5269,7 @@
    "next_game.line|e14f0ae63f",
    "next_game.opp_injuries.rows|20eb357098",
    "next_game.opp_injuries.rows|37c5c56cee",
-   "next_game.opp_injuries.rows|9d0defcb9e",
+   "next_game.opp_injuries.rows|a37475731a",
    "next_game.opp_injuries.rows|b50788a74b",
    "next_game.opp_injuries.rows|c4647d1218",
    "next_game.opp_injuries.rows|cff30719c8",
@@ -5212,7 +5277,6 @@
    "next_game.opp_injuries.rows|e56997cce8",
    "next_game.opp_injuries.rows|ee2b9e6da0",
    "next_game.opp_injuries.rows|f19d9d24ab",
-   "next_game.opp_ir.rows|124e9cceed",
    "next_game.opp_ir.rows|ec21ba7719",
    "next_game.picks|19fe9b5611",
    "next_game.picks|3ddf7e69ad",
@@ -5258,31 +5322,31 @@
    "opinions.shows|bccbdd3b63",
    "opinions.shows|e14df1b2a8",
    "opinions.spotlight|94b37dcaf5",
-   "opinions.summary|8d075309fd",
+   "opinions.summary|734e1127af",
    "overview.consensus|5172e8db4a",
+   "overview.needs|0508b834f0",
    "overview.needs|4ed1b450e4",
-   "overview.needs|8b556d7da1",
    "overview.needs|a025f56f4d",
-   "overview.week|9f3728bea7",
+   "overview.week|6b8d73bf7f",
    "photos.items|a6009ed9f3",
-   "players|087cf7a23b",
    "players|784bfcf9d4",
-   "players|7f70f01292",
+   "players|7c4c76f51a",
    "players|85b48dc7fe",
+   "players|d6df9783fd",
    "players|fc8404c7ee",
    "pressers.items|1aae418698",
    "pressers.items|577b2179c5",
    "pressers.items|86aa7a0728",
    "qb.items|4bd06fc23d",
    "qb.items|ef7a0f8bbd",
-   "quick_hits|038208db01",
    "quick_hits|6b874c2276",
+   "quick_hits|86d7c6d3da",
    "quick_hits|8966b57578",
    "quick_hits|bb9a2f1c55",
    "quick_hits|c4e7db866b",
    "quick_hits|cd06f3dedf",
-   "quick_hits|ed6c3fa0b4",
    "quick_hits|f0b98c9d03",
+   "quick_hits|fbdd9b4371",
    "rankings.rows|015a50e1b4",
    "rankings.rows|228b0f90b9",
    "rankings.rows|3136f7cb8b",
@@ -5297,10 +5361,13 @@
    "rooting.rows|e0ee37fe7a",
    "rooting.rows|f5ad114b17",
    "roster.items|5582f07c43",
+   "roster.items|7a3c4ca9f0",
    "roster.items|7edf98a33a",
    "roster.items|874b4f2cf5",
    "roster.items|a66758a36c",
    "roster.items|ba82076fd7",
+   "roster.items|d5e15e7df4",
+   "roster.items|d6ba1e3efd",
    "roster.items|e2170302fe",
    "roster.items|e3a2e4538d",
    "shorts|26693c580f",
