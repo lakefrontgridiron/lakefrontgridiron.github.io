@@ -3,8 +3,8 @@
  "date_label": "Thursday, December 24, 2026",
  "issue": 18,
  "week_label": "Week 16: Packers week",
- "headline": "Christmas came early at Halas Hall: Thieneman, Bryant and Loveland are back at practice.",
- "dek": "After the 34-28 loss in Buffalo, Dillon Thieneman, Coby Bryant, Colston Loveland and Austin Booker all practiced in full Wednesday. The final injury report, with game status, is due Thursday afternoon. The Packers come to Soldier Field at noon Chicago time on Christmas Day.",
+ "headline": "Thieneman and Bryant are questionable for Christmas, and Loveland is good to go.",
+ "dek": "Six days after the loss in Buffalo, the Bears' final injury report rules out Kyler Gordon, Elijah Hicks, Clark Phillips III and Buddy Johnson. Colston Loveland, Austin Booker and Cam Lewis have no game status after full practices. The Packers come to Soldier Field at noon Chicago time on Christmas Day, and a win clinches a playoff spot.",
  "scoreboard": {
   "label": "Final at Highmark Stadium, Saturday",
   "us": "Bears 28",
@@ -22,13 +22,13 @@
    "Most expect a close Bears win at home. All five Sun-Times writers, both CBS pickers and two of three ESPN analysts take Chicago, mostly by three points or less. The one big worry is Jordan Love's deep passing against a short-handed secondary. A minority, including four of seven Bleacher Report experts against the spread, think the Packers win or keep it within a field goal."
   ],
   "week": [
-   "Packers week opened with the secondary as the story. Ben Johnson said Monday the Packers are a different team than in October, and so are the Bears. He praised Green Bay's safeties and nickel as the league's best trio. Tuesday's first injury report had good news: Colston Loveland practiced for the first time since Thanksgiving, and Coby Bryant and Cam Lewis were limited. Gordon, Hicks, Phillips and Thieneman sat out. Later in the week, ESPN reported Thieneman practiced fully. C.J. Gardner-Johnson is back on the practice squad. Off the field, the rivalry got loud: Micah Parsons said Williams is not the best quarterback he will face this year, Williams talked about the boos in Green Bay, and cheese graters turned up in gift bags. The Bears will wear their new Rivalries uniform, with orange pants for the first time ever.",
-   "Where it leaves them: 11-3, tied with Detroit atop the North, and a win Friday clinches a second straight playoff spot. Win all three and the division is theirs. The Bears are favored by 3.5 to 4.5 points. Most writers pick them, but close. Green Bay needs the game more, at a 32 percent playoff chance with a win and 5 percent with a loss, per ESPN. The worry is the deep ball, against a defense that has allowed more 30-yard passes than almost anyone. It is the Bears' first Christmas home game, noon Central on Netflix and NBC 5."
+   "Packers week started with the secondary as the story and ended with better news. Ben Johnson said Monday the Packers are a different team than in October, and so are the Bears. Colston Loveland, Coby Bryant, Austin Booker and Cam Lewis were limited Tuesday, then practiced in full Wednesday, and so did Dillon Thieneman after missing Tuesday. Thursday's final report ruled out Kyler Gordon, Elijah Hicks, Clark Phillips III and Buddy Johnson, and listed Thieneman and Bryant as questionable. C.J. Gardner-Johnson is back on the practice squad. Off the field, the rivalry got loud: Micah Parsons said Williams is not the best quarterback he will face this year, Williams talked about the boos in Green Bay, and cheese graters turned up in gift bags. The Bears will wear their new Rivalries uniform, with orange pants for the first time ever.",
+   "Where it leaves them: 11-3, tied with Detroit atop the North, and a win Friday clinches a second straight playoff spot. Win all three and the division is theirs. The Bears are favored by 3.5, down from 4.5 on Monday. Most writers pick them, but close. Green Bay needs the game more, at a 32 percent playoff chance with a win and 5 percent with a loss, per ESPN. The worry is the deep ball, against a defense tied for the most completions of 30 yards or more allowed, per ESPN. It is the Bears' first Christmas home game, noon Central on Netflix and NBC 5."
   ],
   "needs": [
    {
     "title": "Win the deep ball.",
-    "text": "ESPN counts 26 completions of 30-plus yards allowed by the Bears, tied for the most in the league, and the Packers throw for 263.9 yards a game, second in the NFL. Getting Thieneman and Bryant back would help, if they are cleared."
+    "text": "ESPN counts 26 completions of 30-plus yards allowed by the Bears, tied for the most in the league, and the Packers throw for 263.9 yards a game, second in the NFL. Thieneman and Bryant are questionable after full practices."
    },
    {
     "title": "Run at the weak spot.",
@@ -202,17 +202,17 @@
    "Last meeting: Packers 31, Bears 7 in Green Bay on Oct. 11. Neither Caleb Williams nor Micah Parsons played, per the AP."
   ],
   "opp_injuries": {
-   "note": "Two official Packers reports so far, and no Monday report. Tuesday, Dec. 22, was a walkthrough, so that day's report is an estimate, per Packers.com. Wednesday, Dec. 23, was a practice. Tuesday is described in each row. The final report, with game status, comes Thursday, Dec. 24. It was not out when we looked Thursday morning, so no player has an official game status yet, the same as the Bears. Matt LaFleur did say Wednesday that Brandon Cisse will not play. Matthew Golden and Ty'Ron Hopper, both hurt against Miami, are not on the report.",
+   "note": "Final report is in. The Packers held a walkthrough Tuesday, Dec. 22, so that day's report is an estimate, per Packers.com, then reported Wednesday and Thursday. The final report, with game status, came Thursday afternoon, the same as the Bears'. Out: Brandon Cisse, Kamal Hadden and Collin Oliver. Questionable: Warren Brinson. Josh Jacobs, Christian Watson and Lukas Van Ness were limited all week and have no game status, so they are expected to play. Matthew Golden and Ty'Ron Hopper, both hurt against Miami, are not on the report.",
    "rows": [
     {
      "player": "Brandon Cisse",
      "pos": "CB",
      "injury": "High ankle sprain",
-     "status": "Did not practice Tuesday (estimate). LaFleur said Wednesday he will not play Friday but could return this season, per ESPN's Rob Demovsky via Heavy; Carrington Valentine is expected to start, per Yardbarker.",
+     "status": "Did not practice all week. Matt LaFleur said Wednesday he would not play, and the final report made it official.",
      "wed": "DNP",
-     "thu": "-",
+     "thu": "DNP",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "Out"
     },
     {
      "player": "Kamal Hadden",
@@ -220,9 +220,9 @@
      "injury": "Hamstring",
      "status": "Did not practice Tuesday (estimate). Bleacher Nation says he is running out of time to make it.",
      "wed": "DNP",
-     "thu": "-",
+     "thu": "DNP",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "Out"
     },
     {
      "player": "Josh Jacobs",
@@ -230,9 +230,9 @@
      "injury": "Finger, illness",
      "status": "Limited Tuesday (estimate). He had the flu last week and limped off late vs. Miami before coming back.",
      "wed": "Limited",
-     "thu": "-",
+     "thu": "Limited",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "-"
     },
     {
      "player": "Christian Watson",
@@ -240,9 +240,9 @@
      "injury": "Quad",
      "status": "Limited Tuesday (estimate). He had 143 yards and two touchdowns against the Bears in Week 5, per Bleacher Nation.",
      "wed": "Limited",
-     "thu": "-",
+     "thu": "Limited",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "-"
     },
     {
      "player": "Lukas Van Ness",
@@ -250,9 +250,9 @@
      "injury": "Toe",
      "status": "Limited Tuesday (estimate). He had 2 sacks vs. Miami.",
      "wed": "Limited",
-     "thu": "-",
+     "thu": "Limited",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "-"
     },
     {
      "player": "Warren Brinson",
@@ -260,9 +260,9 @@
      "injury": "Groin",
      "status": "Limited Tuesday (estimate). He is still on injured reserve with his practice window open and must be activated to play.",
      "wed": "Limited",
-     "thu": "-",
+     "thu": "Limited",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "Questionable"
     },
     {
      "player": "Micah Parsons",
@@ -270,19 +270,19 @@
      "injury": "Knee",
      "status": "Full Tuesday (estimate) too. He played vs. Miami.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "-"
     },
     {
      "player": "Collin Oliver",
      "pos": "EDGE",
      "injury": "Calf",
-     "status": "Full Tuesday (estimate) too. He is still on injured reserve with his practice window open and must be activated to play.",
+     "status": "Full all week (Tuesday was an estimate). He is still on injured reserve with his practice window open, and the team ruled him out Thursday.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "Out"
     },
     {
      "player": "Aaron Banks",
@@ -290,9 +290,9 @@
      "injury": "Elbow, shoulder",
      "status": "Full Tuesday (estimate) too.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "-"
     },
     {
      "player": "Skyy Moore",
@@ -300,9 +300,9 @@
      "injury": "Rib",
      "status": "Full Tuesday (estimate) too.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
      "fri": "-",
-     "game": "Not out yet"
+     "game": "-"
     }
    ],
    "sources": [
@@ -603,7 +603,7 @@
    },
    {
     "title": "Cover for a thin secondary.",
-    "text": "Kyler Gordon and Elijah Hicks are not expected to play, and Dillon Thieneman is in the concussion protocol. Love's offense throws for 263.9 a game, second, so the Bears' 2.9 sacks a game, tied for fourth, have to show up."
+    "text": "Kyler Gordon, Elijah Hicks and Clark Phillips III are out. Dillon Thieneman and Coby Bryant are questionable after full practices. Love's offense throws for 263.9 yards a game, second, so the Bears' 2.9 sacks a game, tied for fourth, have to show up."
    },
    {
     "title": "Finish drives with touchdowns.",
@@ -617,7 +617,7 @@
   "analysis": [
    "This is not the team the Bears saw in October. Neither Caleb Williams nor Micah Parsons played in the 31-7 loss in Green Bay. Now the Packers have Parsons back, a run game that finally showed up, and a passing attack that ranks second in yards.",
    "The Bears' best path is on the ground and on third down. Green Bay ranks 27th against the run and gives up touchdowns in the red zone, while the Bears run well and lead the league in third down defense. The danger is turnovers: the Packers are second in takeaways, and the Bears are 23rd in giveaways.",
-   "The worry is the back end. With Gordon and Hicks expected out and Thieneman in the protocol, Love has two 1,100-yard receivers to aim at. The Packers also need this game to stay in the playoff race, and the Bears are 6-1 at Soldier Field."
+   "The worry is the back end. Gordon, Hicks and Phillips are out, and Thieneman and Bryant are questionable after practicing in full, while Love has two 1,100-yard receivers to aim at. The Packers also need this game to stay in the playoff race, and the Bears are 6-1 at Soldier Field."
   ],
   "strengths": [
    {
@@ -936,7 +936,7 @@
    ]
   },
   "opp_ir": {
-   "note": "Packers on injured reserve, as of Thursday morning, Dec. 24. We found no Packers injured reserve moves since Monday, Dec. 21. Eligible means the earliest he is allowed back, not a promise. Luke Musgrave is on the PUP list, not IR, and is listed for completeness. Brandon Cisse is hurt but stays on the active roster because the team hopes he returns this season (see injuries).",
+   "note": "Packers on injured reserve, as of Thursday afternoon, Dec. 24. We found no Packers injured reserve moves since Monday, Dec. 21. Eligible means the earliest he is allowed back, not a promise. Luke Musgrave is on the PUP list, not IR, and is listed for completeness. Brandon Cisse is hurt but stays on the active roster because the team hopes he returns this season (see injuries).",
    "rows": [
     {
      "player": "Karl Brooks",
@@ -954,13 +954,13 @@
      "player": "Collin Oliver",
      "pos": "EDGE",
      "injury": "Calf",
-     "back": "Designated to return. Practiced in full Tuesday (estimate) and Wednesday, as he did all last week before being ruled out vs. Miami. Must be activated to play Friday; no move found yet."
+     "back": "Designated to return and practiced in full all week, but the Packers ruled him out for Friday on Thursday's final report."
     },
     {
      "player": "Warren Brinson",
      "pos": "DT",
      "injury": "Groin",
-     "back": "Designated to return. Limited Tuesday (estimate) and Wednesday, after limited practices all last week and being ruled out vs. Miami. Must be activated to play Friday; no move found yet."
+     "back": "Designated to return. Limited all week and questionable for Friday on Thursday's final report. He must be activated to play."
     },
     {
      "player": "Edgerrin Cooper",
@@ -1459,7 +1459,7 @@
  ],
  "numbers_note": "Sources: Bears.com (recap, By the Numbers, Caleb Williams' career mark), the FootballDB and CBS Sports box scores, and Champs or Chumps.",
  "injuries": {
-  "note": "Two official reports so far. The Bears had a padded practice Monday, Dec. 21, with no report. The first report came Tuesday, Dec. 22, and the second Wednesday, Dec. 23, both from non-contact practices, per Windy City Gridiron. Tuesday's practice is described in each row. The final report, with game status, comes Thursday, Dec. 24, after a walkthrough. It was not out when we looked Thursday morning, so no player has a game status yet. Coby Bryant and Zavier Scott are on injured reserve with their practice windows open and must be activated to play. C.J. Gardner-Johnson, signed to the practice squad Monday, is not on the report.",
+  "note": "Final report is in. The Bears practiced Tuesday and Wednesday, Dec. 22 and 23, and held a walkthrough Thursday, so Thursday's participation is an estimate. The final report, with game status, came Thursday afternoon, per the official report on Packers.com and Shaw Local. Tuesday is described in each row. Out: Kyler Gordon, Elijah Hicks, Buddy Johnson and Clark Phillips III. Questionable: Coby Bryant, Dillon Thieneman and Zavier Scott. Bryant and Scott are on injured reserve with their practice windows open and must be activated to play; no move was announced when we looked Thursday afternoon. C.J. Gardner-Johnson, on the practice squad, is not on the report.",
   "rows": [
    {
     "player": "Kyler Gordon",
@@ -1467,9 +1467,9 @@
     "injury": "Hamstring",
     "status": "Did not practice Tuesday. Ben Johnson said Sunday he does not expect him to play, per Bears.com, and FOX 32 says he is expected back closer to the playoffs.",
     "wed": "DNP",
-    "thu": "-",
+    "thu": "DNP",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "Out"
    },
    {
     "player": "Elijah Hicks",
@@ -1477,19 +1477,19 @@
     "injury": "Toe",
     "status": "Did not practice Tuesday. Johnson said Sunday he does not expect him to play, per Bears.com.",
     "wed": "DNP",
-    "thu": "-",
+    "thu": "DNP",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "Out"
    },
    {
     "player": "Dillon Thieneman",
     "pos": "S",
     "injury": "Concussion",
-    "status": "Did not practice Tuesday, then practiced in full Wednesday. He has not cleared the concussion protocol, per Bears.com; ESPN's Courtney Cronin said he is far along in it, per Heavy.",
+    "status": "Did not practice Tuesday, then full Wednesday and Thursday. He still has steps left in the concussion protocol, per Shaw Local.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "Questionable"
    },
    {
     "player": "Coby Bryant",
@@ -1497,9 +1497,9 @@
     "injury": "Knee",
     "status": "Limited Tuesday, then his first full practice since August, per the Sun-Times. He is still on injured reserve and must be activated by Thursday afternoon to play Friday.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "Questionable"
    },
    {
     "player": "Colston Loveland",
@@ -1507,9 +1507,9 @@
     "injury": "Knee, sprained MCL",
     "status": "Limited Tuesday, then his first full practice since the injury. Johnson said he looked normal but a full 70-play game probably would not be smart, per Bleacher Nation.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "-"
    },
    {
     "player": "Austin Booker",
@@ -1517,9 +1517,9 @@
     "injury": "Oblique",
     "status": "Limited Tuesday, full Wednesday.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "-"
    },
    {
     "player": "Cam Lewis",
@@ -1527,9 +1527,9 @@
     "injury": "Right ankle sprain",
     "status": "Limited Tuesday, full Wednesday. Asked about playing Friday, he said that is his goal, per Heavy.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "-"
    },
    {
     "player": "Clark Phillips III",
@@ -1537,9 +1537,9 @@
     "injury": "Knee",
     "status": "Did not practice Tuesday either. He missed the Buffalo game.",
     "wed": "DNP",
-    "thu": "-",
+    "thu": "DNP",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "Out"
    },
    {
     "player": "Jonah Jackson",
@@ -1547,9 +1547,9 @@
     "injury": "Ankle, knee",
     "status": "New on the report this week. Limited Tuesday, full Wednesday.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "-"
    },
    {
     "player": "Buddy Johnson",
@@ -1557,9 +1557,9 @@
     "injury": "Hamstring",
     "status": "New on the report this week. Did not practice Tuesday either.",
     "wed": "DNP",
-    "thu": "-",
+    "thu": "DNP",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "Out"
    },
    {
     "player": "Zavier Scott",
@@ -1567,12 +1567,20 @@
     "injury": "Thumb",
     "status": "Full Tuesday too. His practice window from injured reserve opened Tuesday, Dec. 22, so he must be activated before he can play.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
-    "game": "Not out yet"
+    "game": "Questionable"
    }
   ],
   "sources": [
+   {
+    "label": "Packers.com: Week 16 injury report, both teams (final Bears report Dec. 24)",
+    "url": "https://www.packers.com/team/injury-report/"
+   },
+   {
+    "label": "Shaw Local: final Bears injury report (Dec. 24)",
+    "url": "https://www.shawlocal.com/bears/2026/12/24/chicago-bears-injury-report-colston-loveland-cam-lewis-cleared-to-play-against-packers-on-christmas/"
+   },
    {
     "label": "Packers.com: official Packers-Bears injury report, Wednesday, Dec. 23 (both teams)",
     "url": "https://www.packers.com/news/packers-bears-injury-report-dec-23-2026"
@@ -2395,7 +2403,7 @@
  "archive": [
   [
    "2026-12-24",
-   "Thu Dec 24: Christmas came early at Halas Hall: Thieneman, Bryant and Loveland are back at practice.",
+   "Thu Dec 24: Thieneman and Bryant are questionable for Christmas, and Loveland is good to go.",
    "Week 16 vs Packers"
   ],
   [
@@ -3136,78 +3144,76 @@
    }
   ],
   "ranks": {
-   "note": "NFL ranks from TeamRankings through 14 games, read Monday, Dec. 21. Every number includes the Bills game.",
-   "ranks": {
-    "off": {
-     "pf": {
-      "rank": 6,
-      "pg": "27.5",
-      "tie": false
-     },
-     "tot": {
-      "rank": 4,
-      "pg": "380.3",
-      "tie": false
-     },
-     "pass": {
-      "rank": 9,
-      "pg": "245.3",
-      "tie": false
-     },
-     "rush": {
-      "rank": 6,
-      "pg": "135.0",
-      "tie": false
-     },
-     "sacked": {
-      "rank": 16,
-      "pg": "2.4",
-      "tie": true
-     },
-     "giveaways": {
-      "rank": 23,
-      "pg": "1.5",
-      "tie": true
-     }
+   "off": {
+    "pf": {
+     "rank": 6,
+     "pg": "27.5",
+     "tie": false
     },
-    "def": {
-     "pa": {
-      "rank": 10,
-      "pg": "21.3",
-      "tie": false
-     },
-     "yds": {
-      "rank": 19,
-      "pg": "339.1",
-      "tie": false
-     },
-     "pass": {
-      "rank": 19,
-      "pg": "227.3",
-      "tie": false
-     },
-     "rush": {
-      "rank": 14,
-      "pg": "111.9",
-      "tie": true
-     },
-     "sacks": {
-      "rank": 4,
-      "pg": "2.9",
-      "tie": true
-     },
-     "ints": {
-      "rank": 7,
-      "pg": "0.9",
-      "tie": true
-     },
-     "takeaways": {
-      "rank": 7,
-      "pg": "1.5",
-      "tie": true
-     }
+    "tot": {
+     "rank": 4,
+     "pg": "380.3",
+     "tie": false
+    },
+    "pass": {
+     "rank": 9,
+     "pg": "245.3",
+     "tie": false
+    },
+    "rush": {
+     "rank": 6,
+     "pg": "135.0",
+     "tie": false
+    },
+    "sacked": {
+     "rank": 16,
+     "pg": "2.4",
+     "tie": true
+    },
+    "giveaways": {
+     "rank": 23,
+     "pg": "1.5",
+     "tie": true
     }
    },
+   "def": {
+    "pa": {
+     "rank": 10,
+     "pg": "21.3",
+     "tie": false
+    },
+    "yds": {
+     "rank": 19,
+     "pg": "339.1",
+     "tie": false
+    },
+    "pass": {
+     "rank": 19,
+     "pg": "227.3",
+     "tie": false
+    },
+    "rush": {
+     "rank": 14,
+     "pg": "111.9",
+     "tie": true
+    },
+    "sacks": {
+     "rank": 4,
+     "pg": "2.9",
+     "tie": true
+    },
+    "ints": {
+     "rank": 7,
+     "pg": "0.9",
+     "tie": true
+    },
+    "takeaways": {
+     "rank": 7,
+     "pg": "1.5",
+     "tie": true
+    }
+   },
+   "note": "NFL ranks from TeamRankings through 14 games, read Monday, Dec. 21. Every number includes the Bills game.",
    "sources": [
     {
      "label": "TeamRankings: Bears stats",
@@ -3929,7 +3935,7 @@
  ],
  "teasers": [
   {
-   "text": "Still not practicing: Kyler Gordon, Elijah Hicks, Clark Phillips III and Buddy Johnson. Both teams' full injury reports are on the site.",
+   "text": "Out for the Packers: Brandon Cisse, Kamal Hadden and Collin Oliver. Josh Jacobs and Christian Watson have no game status.",
    "tab": "injuries"
   },
   {
@@ -3953,7 +3959,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Thu Dec 24, 11:20 AM ET",
+ "updated_label": "Thu Dec 24, 2:45 PM ET",
  "kickoff_iso": "2026-12-25T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -5145,19 +5151,20 @@
    "fresh.items|8faaa6e40e",
    "fresh.items|cb4652a8d5",
    "fresh.items|e0fe1bdc76",
-   "injuries.rows|04dfa0fb1b",
-   "injuries.rows|0e9618c5c8",
-   "injuries.rows|2caa1542b3",
-   "injuries.rows|3b8560aa0c",
-   "injuries.rows|6450e2ee2e",
-   "injuries.rows|722959913a",
-   "injuries.rows|833d2d8714",
-   "injuries.rows|9bf46e2ceb",
-   "injuries.rows|a78cd09254",
-   "injuries.rows|de2696dffc",
-   "injuries.rows|f39696c399",
+   "injuries.rows|1202475f29",
+   "injuries.rows|2030350dd6",
+   "injuries.rows|21f41522be",
+   "injuries.rows|430a1b9a75",
+   "injuries.rows|52291437cd",
+   "injuries.rows|5ef3ef7e8a",
+   "injuries.rows|682a9c4571",
+   "injuries.rows|68e7e65aad",
+   "injuries.rows|de4e6e4470",
+   "injuries.rows|e00e1b7aea",
+   "injuries.rows|f9ba7a3fe9",
    "ir.rows|0484fc49ef",
    "ir.rows|2f3176ba2c",
+   "next_game.analysis|5de503f64e",
    "next_game.bold|06c634c5ad",
    "next_game.bold|4be8c7b8b4",
    "next_game.bold|a13b7eb5a0",
@@ -5189,23 +5196,24 @@
    "next_game.experts.rows|ef333b99a8",
    "next_game.experts.rows|f8557883c6",
    "next_game.experts.rows|fbaada1313",
+   "next_game.keys|601536e809",
    "next_game.line|17b33c2e6b",
    "next_game.line|63800fe658",
    "next_game.line|6446fb1271",
    "next_game.line|d63bbd56ad",
    "next_game.line|e14f0ae63f",
-   "next_game.opp_injuries.rows|0fd4204b3d",
-   "next_game.opp_injuries.rows|1012aa50f3",
-   "next_game.opp_injuries.rows|201a232874",
-   "next_game.opp_injuries.rows|50717e087e",
-   "next_game.opp_injuries.rows|62e76d3105",
-   "next_game.opp_injuries.rows|84e760172a",
-   "next_game.opp_injuries.rows|b109cdcf0d",
-   "next_game.opp_injuries.rows|b5ae004a34",
-   "next_game.opp_injuries.rows|cd24c5df88",
-   "next_game.opp_injuries.rows|f4e0afa730",
-   "next_game.opp_ir.rows|7cfe23ee83",
-   "next_game.opp_ir.rows|a8b18aacc5",
+   "next_game.opp_injuries.rows|20eb357098",
+   "next_game.opp_injuries.rows|37c5c56cee",
+   "next_game.opp_injuries.rows|9d0defcb9e",
+   "next_game.opp_injuries.rows|b50788a74b",
+   "next_game.opp_injuries.rows|c4647d1218",
+   "next_game.opp_injuries.rows|cff30719c8",
+   "next_game.opp_injuries.rows|d6919606cf",
+   "next_game.opp_injuries.rows|e56997cce8",
+   "next_game.opp_injuries.rows|ee2b9e6da0",
+   "next_game.opp_injuries.rows|f19d9d24ab",
+   "next_game.opp_ir.rows|124e9cceed",
+   "next_game.opp_ir.rows|ec21ba7719",
    "next_game.picks|19fe9b5611",
    "next_game.picks|3ddf7e69ad",
    "next_game.picks|4bec504751",
@@ -5253,9 +5261,9 @@
    "opinions.summary|8d075309fd",
    "overview.consensus|5172e8db4a",
    "overview.needs|4ed1b450e4",
-   "overview.needs|69844741a3",
+   "overview.needs|8b556d7da1",
    "overview.needs|a025f56f4d",
-   "overview.week|e42d5b7f3e",
+   "overview.week|9f3728bea7",
    "photos.items|a6009ed9f3",
    "players|087cf7a23b",
    "players|784bfcf9d4",
@@ -5300,6 +5308,7 @@
    "shorts|4a28fcb6ec",
    "shorts|ac819c8360",
    "slobby|e312896894",
+   "stats.ranks|04c176b052",
    "trending|2899490b13",
    "trending|35a9c3290c",
    "trending|59e731145f",
