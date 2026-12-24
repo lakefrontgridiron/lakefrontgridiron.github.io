@@ -3136,78 +3136,76 @@
    }
   ],
   "ranks": {
-   "note": "NFL ranks from TeamRankings through 14 games, read Monday, Dec. 21. Every number includes the Bills game.",
-   "ranks": {
-    "off": {
-     "pf": {
-      "rank": 6,
-      "pg": "27.5",
-      "tie": false
-     },
-     "tot": {
-      "rank": 4,
-      "pg": "380.3",
-      "tie": false
-     },
-     "pass": {
-      "rank": 9,
-      "pg": "245.3",
-      "tie": false
-     },
-     "rush": {
-      "rank": 6,
-      "pg": "135.0",
-      "tie": false
-     },
-     "sacked": {
-      "rank": 16,
-      "pg": "2.4",
-      "tie": true
-     },
-     "giveaways": {
-      "rank": 23,
-      "pg": "1.5",
-      "tie": true
-     }
+   "off": {
+    "pf": {
+     "rank": 6,
+     "pg": "27.5",
+     "tie": false
     },
-    "def": {
-     "pa": {
-      "rank": 10,
-      "pg": "21.3",
-      "tie": false
-     },
-     "yds": {
-      "rank": 19,
-      "pg": "339.1",
-      "tie": false
-     },
-     "pass": {
-      "rank": 19,
-      "pg": "227.3",
-      "tie": false
-     },
-     "rush": {
-      "rank": 14,
-      "pg": "111.9",
-      "tie": true
-     },
-     "sacks": {
-      "rank": 4,
-      "pg": "2.9",
-      "tie": true
-     },
-     "ints": {
-      "rank": 7,
-      "pg": "0.9",
-      "tie": true
-     },
-     "takeaways": {
-      "rank": 7,
-      "pg": "1.5",
-      "tie": true
-     }
+    "tot": {
+     "rank": 4,
+     "pg": "380.3",
+     "tie": false
+    },
+    "pass": {
+     "rank": 9,
+     "pg": "245.3",
+     "tie": false
+    },
+    "rush": {
+     "rank": 6,
+     "pg": "135.0",
+     "tie": false
+    },
+    "sacked": {
+     "rank": 16,
+     "pg": "2.4",
+     "tie": true
+    },
+    "giveaways": {
+     "rank": 23,
+     "pg": "1.5",
+     "tie": true
     }
    },
+   "def": {
+    "pa": {
+     "rank": 10,
+     "pg": "21.3",
+     "tie": false
+    },
+    "yds": {
+     "rank": 19,
+     "pg": "339.1",
+     "tie": false
+    },
+    "pass": {
+     "rank": 19,
+     "pg": "227.3",
+     "tie": false
+    },
+    "rush": {
+     "rank": 14,
+     "pg": "111.9",
+     "tie": true
+    },
+    "sacks": {
+     "rank": 4,
+     "pg": "2.9",
+     "tie": true
+    },
+    "ints": {
+     "rank": 7,
+     "pg": "0.9",
+     "tie": true
+    },
+    "takeaways": {
+     "rank": 7,
+     "pg": "1.5",
+     "tie": true
+    }
+   },
+   "note": "NFL ranks from TeamRankings through 14 games, read Monday, Dec. 21. Every number includes the Bills game.",
    "sources": [
     {
      "label": "TeamRankings: Bears stats",
