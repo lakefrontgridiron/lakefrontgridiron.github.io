@@ -433,6 +433,14 @@ Chris, Dec 12: the welcome video with Ray, Dee, Dibs and Poppy goes on the site.
 
 Chris, Dec 12: the site links to the Lakefront Gridiron social accounts, without X. The builder shows six small text buttons (YouTube, Facebook, Instagram, TikTok, Threads, Bluesky) in the footer under every tab and once in About. They come from the SOCIALS list at the top of tools/bears_builder.py. A run does nothing extra and never edits that list. No platform logos. X stays off the list until Chris says the account is restored (section 19).
 
+## 31. The Add to home screen button (Chris, Dec 25, 2026). Builder v11.5.
+
+Chris, Dec 25: let readers put the site on their phone like an app. On iPhone, iPad and Android the live page shows an "Add to home screen" button under Get the email and Share. It does not show on a computer, on archive pages, or once the site is opened from the home screen. On Android it opens the browser's install box when there is one. On iPhone it shows the steps, because Apple allows no such box.
+
+- The builder does all of it. A run does nothing extra: build as usual with the builder in this repo.
+- manifest.webmanifest and icons/ in the repo root go with it. A run never changes or removes them, the same as logos/.
+- Issue #19 (Dec 25, pregame) was drafted before the button went up. The next emailed issue carries the "New on the site" teaser for it under section 14, like "New on the site: put Lakefront Gridiron on your phone's home screen. Tap Add to home screen at the top of the page." It points to today.
+
 ## Note for the Mon Dec 21 issue only (a chat, Dec 21, 2026)
 
 The postgame run for the Bills game (Sat Dec 19) never ran: Chris's computer was offline when it was due and the task timed out. A chat put up a site-only postgame update on Monday, Dec 21 at about 11:30 AM ET. It kept issue #16 and did not touch data/last_issue.json. It did: the result, the game-day block in its after-the-game form, the rooting guide results with the Lions' win, standings, Fan Pulse for the new game week (a Monday row from 492 Bears fan comments and 53 Packers fan comments), the fan play-by-play (today true), press conferences, the replay, videos, the film block, fan reactions, quick hits, the overview, and a first look at the Packers in next_game.
