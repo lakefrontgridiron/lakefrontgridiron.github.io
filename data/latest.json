@@ -1,10 +1,10 @@
 {
  "date": "2026-12-25",
  "date_label": "Friday, December 25, 2026",
- "issue": 18,
+ "issue": 19,
  "week_label": "Week 16: Packers week",
  "headline": "Merry Christmas. Beat the Packers today and the Bears are in the playoffs.",
- "dek": "Kickoff is noon in Chicago, 1:00 PM ET, on Netflix and NBC 5. Expect about 29 degrees and a 20 mph wind with gusts near 30. Colston Loveland is back, Dillon Thieneman is cleared, and the Bears are favored by 3.5. Inactives come out at 11:30 AM ET.",
+ "dek": "Kickoff is noon in Chicago, 1:00 PM ET, on Netflix and NBC 5. A tie would get them in too, but nobody wants a tie with Green Bay. Colston Loveland is back, Dillon Thieneman is cleared, and the Bears are favored by 3.5.",
  "scoreboard": {
   "label": "Final at Highmark Stadium, Saturday",
   "us": "Bears 28",
@@ -2494,7 +2494,7 @@
    "link_text": "Bears.com"
   }
  ],
- "question": "Who scores the Bears' first touchdown today? Send Chris your pick before kickoff, and your live reactions during the game.",
+ "question": "Who scores the Bears' first touchdown today? Reply with your pick before kickoff, and send Chris your live reactions during the game.",
  "archive": [
   [
    "2026-12-25",
@@ -4068,7 +4068,7 @@
  ],
  "teasers": [
   {
-   "text": "Game day: kickoff is 1:00 PM ET, noon in Chicago, on Netflix and NBC 5. The pregame and postgame shows are at the top of Today.",
+   "text": "Game day: TV, radio and links to the pregame and postgame shows are at the top of Today.",
    "tab": "today"
   },
   {
@@ -4084,7 +4084,7 @@
    "tab": "injuries"
   },
   {
-   "text": "Every score guess we read today from a Bears fan has the Bears winning. Many Packers fans are worried about the wind.",
+   "text": "Every score guess we read today from a Bears fan has the Bears winning. Several Packers fans are worried about the wind.",
    "tab": "pulse"
   },
   {
@@ -4092,7 +4092,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Fri Dec 25, 9:52 AM ET",
+ "updated_label": "Fri Dec 25, 9:58 AM ET",
  "kickoff_iso": "2026-12-25T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -4765,7 +4765,7 @@
   },
   "opp": {
    "title": "Bulletin board material: what Packers fans are saying",
-   "mood": "Hopeful, but many Packers fans say the wind will take away the deep ball, and several do not trust their own defense.",
+   "mood": "Hopeful, but several Packers fans say the wind will take away the deep ball, and a few do not trust their own defense.",
    "themes": [
     {
      "title": "No deep balls in this wind",
@@ -4779,7 +4779,7 @@
     },
     {
      "title": "Can the defense hold up?",
-     "text": "Several Packers fans like their offense and do not trust their defense. One gave the Bears credit for building a complete team with a playmaker at quarterback.",
+     "text": "A few Packers fans like their offense and do not trust their defense. One gave the Bears credit for building a complete team with a playmaker at quarterback.",
      "links": [
       {
        "url": "https://www.youtube.com/watch?v=fwvfsdlgPxU",
@@ -5319,7 +5319,7 @@
  },
  "gameday": {
   "title": "Game day: Packers at Bears, Christmas Day, 1:00 PM ET",
-  "updated": "Fri Dec 25, 9:52 AM ET",
+  "updated": "Fri Dec 25, 9:58 AM ET",
   "lines": [
    "Kickoff: 1:00 PM ET (noon in Chicago) at Soldier Field. It is the first Christmas home game in Bears history.",
    "TV: Netflix, and free on NBC 5 in Chicago. Noah Eagle and Luke Kuechly call it. NFL+ streams it on phones.",
@@ -5419,7 +5419,7 @@
    "fan_pulse.bears.themes|a57b2b967d",
    "fan_pulse.bears.themes|ef282bc27d",
    "fan_pulse.opp.themes|0b23ef3313",
-   "fan_pulse.opp.themes|c26de47653",
+   "fan_pulse.opp.themes|68e568aeac",
    "fan_pulse.quote|8bfc6af95a",
    "fan_pulse.trend|c56e937bcd",
    "fans.posts.items|c88569c103",
