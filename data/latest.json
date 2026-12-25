@@ -4092,7 +4092,7 @@
    "tab": "huddle"
   }
  ],
- "updated_label": "Fri Dec 25, 9:58 AM ET",
+ "updated_label": "Fri Dec 25, 10:15 AM ET",
  "kickoff_iso": "2026-12-25T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -5319,7 +5319,7 @@
  },
  "gameday": {
   "title": "Game day: Packers at Bears, Christmas Day, 1:00 PM ET",
-  "updated": "Fri Dec 25, 9:58 AM ET",
+  "updated": "Fri Dec 25, 10:15 AM ET",
   "lines": [
    "Kickoff: 1:00 PM ET (noon in Chicago) at Soldier Field. It is the first Christmas home game in Bears history.",
    "TV: Netflix, and free on NBC 5 in Chicago. Noah Eagle and Luke Kuechly call it. NFL+ streams it on phones.",
@@ -5350,6 +5350,13 @@
     "channel": "CHGO Bears, YouTube",
     "url": "https://www.youtube.com/watch?v=X4M7wjWvv2c",
     "note": "Starts at 12:00 PM ET."
+   },
+   {
+    "when": "During the game",
+    "title": "Bears vs. Packers Christmas Day Livestream: Scoreboard, Commentary, Reactions & More!",
+    "channel": "Just Another Year Chicago: Bears, YouTube",
+    "url": "https://www.youtube.com/watch?v=RkX6iNjcF94",
+    "note": "Starts at 12:40 PM ET. A fan watch-along with a live scoreboard, no game video."
    },
    {
     "when": "After the game",
@@ -5407,6 +5414,10 @@
    {
     "label": "YouTube: ESPN Chicago live streams",
     "url": "https://www.youtube.com/@ESPN1000Chicago/streams"
+   },
+   {
+    "label": "YouTube: Just Another Year Chicago live streams",
+    "url": "https://www.youtube.com/@JAYChi_Bears/streams"
    }
   ]
  },
