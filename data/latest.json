@@ -1,10 +1,10 @@
 {
- "date": "2026-12-24",
- "date_label": "Thursday, December 24, 2026",
+ "date": "2026-12-25",
+ "date_label": "Friday, December 25, 2026",
  "issue": 18,
  "week_label": "Week 16: Packers week",
- "headline": "Dillon Thieneman is cleared for Christmas. Coby Bryant has to wait.",
- "dek": "The rookie safety has passed the concussion protocol and has no game status, ESPN's Adam Schefter reports. The Bears kept Bryant on injured reserve, moved Elijah Hicks there too, and called up C.J. Gardner-Johnson and Elijah Jones for the game. Colston Loveland, Austin Booker and Cam Lewis are set to return. The Packers come to Soldier Field at noon Chicago time on Christmas Day, and a win clinches a playoff spot.",
+ "headline": "Merry Christmas. Beat the Packers today and the Bears are in the playoffs.",
+ "dek": "Kickoff is noon in Chicago, 1:00 PM ET, on Netflix and NBC 5. Expect about 29 degrees and a 20 mph wind with gusts near 30. Colston Loveland is back, Dillon Thieneman is cleared, and the Bears are favored by 3.5. Inactives come out at 11:30 AM ET.",
  "scoreboard": {
   "label": "Final at Highmark Stadium, Saturday",
   "us": "Bears 28",
@@ -14,7 +14,7 @@
   "seed": "No. 2 (two games behind the 49ers)",
   "streak": "Lost 1 (the 8-game streak ended)",
   "next": {
-   "text": "The Packers at Soldier Field on Christmas Day, 1:00 PM ET on Netflix and NBC 5 in Chicago. The Bears are favored by 3.5. A win clinches a playoff spot."
+   "text": "The Packers at Soldier Field today, 1:00 PM ET on Netflix and NBC 5 in Chicago. The Bears are favored by 3.5. A win or a tie clinches a playoff spot."
   }
  },
  "overview": {
@@ -144,11 +144,11 @@
    },
    {
     "label": "Bears",
-    "value": "11-3, first in the NFC North on the tiebreaker over the Lions. A win clinches a playoff spot."
+    "value": "11-3, first in the NFC North on the tiebreaker over the Lions. A win or a tie clinches a playoff spot."
    },
    {
     "label": "Line",
-    "value": "Bears by 3.5 at DraftKings and FanDuel, total 48.5 (Thursday, Dec. 24). It was Bears by 4.5 on Monday."
+    "value": "Bears by 3.5 at FanDuel, total 48.5 (Friday morning, Dec. 25). It was Bears by 4.5 on Monday."
    }
   ],
   "watch": [
@@ -182,25 +182,25 @@
    },
    {
     "label": "Weather",
-    "value": "Christmas Day looks dry and windy. FOX 32's Thursday morning forecast calls for highs in the upper 30s, partly sunny in the morning, sunshine in the afternoon and gusts up to 30 mph. It does not call for snow or rain. It gives no kickoff-hour reading. Read Dec. 24 at about 10:45 AM ET."
+    "value": "About 29 degrees at kickoff, up to about 34 by the end. Wind near 20 mph with gusts to 30 for most of the game, and no rain or snow, per Kevin Roth of MySportsWeather in The Big Lead. Read Dec. 25 at about 9:50 AM ET."
    }
   ],
   "line": [
    {
     "label": "Spread",
-    "value": "Bears by 3.5 at DraftKings (Bears -101, Packers -119) on Thursday morning, Dec. 24, per SI. FanDuel also had the Bears by 3.5 (-105) when we read its page Dec. 24."
+    "value": "Bears by 3.5 at FanDuel (Bears -105, Packers -115) on Friday morning, Dec. 25, per Bleacher Nation."
    },
    {
     "label": "Moneyline",
-    "value": "Bears -175, Packers +147 at DraftKings (Dec. 24, per SI). FanDuel: Bears -180, Packers +152."
+    "value": "Bears -178, Packers +150 at FanDuel (Dec. 25)."
    },
    {
     "label": "Total",
-    "value": "48.5 at DraftKings and FanDuel (Dec. 24)."
+    "value": "48.5 at FanDuel (Dec. 25). Lineups had it at 47.5 at DraftKings overnight."
    },
    {
     "label": "Movement",
-    "value": "The spread is down a point since Monday. DraftKings had the Bears by 4.5 Monday and by 3.5 by Wednesday, per SI. The total dipped to 47.5 midweek and is back at 48.5, the same as Monday."
+    "value": "The spread is down a point since Monday, from Bears by 4.5 to 3.5, and has held there since Wednesday."
    },
    {
     "label": "Where the bets are",
@@ -362,16 +362,24 @@
   },
   "sources": [
    {
+    "label": "The Big Lead: kickoff forecast from Kevin Roth of MySportsWeather (Dec. 25, 7:50 AM ET)",
+    "url": "https://www.thebiglead.com/nfl-weather-report-week-16-packers-bears-heavy-wind-threat-christmas/"
+   },
+   {
+    "label": "Bleacher Nation: FanDuel odds (Dec. 25, 9:00 AM ET)",
+    "url": "https://www.bleachernation.com/betting/2026/12/25/packers-vs-bears-odds-week-16/"
+   },
+   {
+    "label": "CBS Chicago: a win or a tie clinches a playoff spot (Dec. 25)",
+    "url": "https://www.cbsnews.com/chicago/news/bears-hosting-packers-christmas-day-home-game-in-franchise-history/"
+   },
+   {
     "label": "Bears.com: injury update and roster moves (Dec. 24)",
     "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
    },
    {
     "label": "Acme Packing Company: Thieneman passes the concussion protocol, per ESPN's Adam Schefter (Dec. 24)",
     "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
-   },
-   {
-    "label": "FOX 32 Chicago weather, Dec. 24, 6:05 AM CT",
-    "url": "https://www.fox32chicago.com/weather/chicago-weather-christmas-eve-forecast-2026"
    },
    {
     "label": "Chicago Sun-Times: How to watch, with or without Netflix (Dec. 21)",
@@ -548,6 +556,10 @@
    {
     "label": "Bold predictions: Steve Silverman of ClutchPoints",
     "url": "https://clutchpoints.com/nfl/nfl-stories/packers-vs-bears-bold-predictions-for-christmas-day-clash-week-16"
+   },
+   {
+    "label": "Lineups: Packers-Bears picks, with DraftKings total (Dec. 25)",
+    "url": "https://www.lineups.com/articles/packers-bears-picks-predictions-odds-nfl-week-16/"
    }
   ],
   "picks": [
@@ -1065,7 +1077,7 @@
    ]
   },
   "experts": {
-   "note": "Score predictions read Dec. 24. Panels that picked a winner with no score are in the list below.",
+   "note": "Score predictions read Dec. 24 and 25. Panels that picked a winner with no score are in the list below.",
    "rows": [
     {
      "who": "Patrick Finley",
@@ -1264,6 +1276,31 @@
      "via": "as carried by Yahoo Sports"
     },
     {
+     "who": "Ryan Gilbert",
+     "outlet": "Sports Illustrated",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 24,
+     "url": "https://www.si.com/betting/packers-vs-bears-score-prediction-for-christmas-day-in-nfl-week-16-can-chicago-get-revenge-2026"
+    },
+    {
+     "who": "Nicholas Moreano",
+     "outlet": "Roundtable Sports",
+     "winner": "Bears",
+     "bears": 31,
+     "opp": 27,
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-packers-week-16-213235769.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Thom Cunningham",
+     "outlet": "Lineups",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 23,
+     "url": "https://www.lineups.com/articles/packers-bears-picks-predictions-odds-nfl-week-16/"
+    },
+    {
      "who": "Zach Kruse",
      "outlet": "Packers Wire",
      "winner": "Bears",
@@ -1368,6 +1405,18 @@
     {
      "label": "Athlon Sports: Week 16 picks against the spread (Dec. 24)",
      "url": "https://athlonsports.com/nfl/week-16-nfl-picks-expert-picks-against-the-spread-every-game-2026"
+    },
+    {
+     "label": "SI: score prediction for Christmas Day (Dec. 24)",
+     "url": "https://www.si.com/betting/packers-vs-bears-score-prediction-for-christmas-day-in-nfl-week-16-can-chicago-get-revenge-2026"
+    },
+    {
+     "label": "Roundtable Sports: Week 16 game prediction (via Yahoo Sports, Dec. 24)",
+     "url": "https://sports.yahoo.com/nfl/articles/bears-vs-packers-week-16-213235769.html"
+    },
+    {
+     "label": "Lineups: Packers-Bears picks (Dec. 25)",
+     "url": "https://www.lineups.com/articles/packers-bears-picks-predictions-odds-nfl-week-16/"
     }
    ]
   }
@@ -2445,8 +2494,13 @@
    "link_text": "Bears.com"
   }
  ],
- "question": "Who wins on Christmas, and what is the score? Reply to this email with your guess. It goes in the Huddle.",
+ "question": "Who scores the Bears' first touchdown today? Send Chris your pick before kickoff, and your live reactions during the game.",
  "archive": [
+  [
+   "2026-12-25",
+   "Fri Dec 25: Merry Christmas. Beat the Packers today and the Bears are in the playoffs.",
+   "Week 16 vs Packers"
+  ],
   [
    "2026-12-24",
    "Thu Dec 24: Dillon Thieneman is cleared for Christmas. Coby Bryant has to wait.",
@@ -2559,10 +2613,20 @@
   ]
  ],
  "hq_url": "https://lakefrontgridiron.com",
- "countdown": "Packers on Christmas Day",
- "countdown_days": "1 day",
- "countdown_label": "vs Packers, Soldier Field, Christmas Day, 1:00 PM ET",
+ "countdown": "Packers today, 1:00 PM ET",
+ "countdown_days": "Today",
+ "countdown_label": "vs Packers, Soldier Field, 1:00 PM ET",
  "quick_hits": [
+  {
+   "who": "The Big Lead",
+   "text": "The wind is the weather story: near 20 mph at kickoff, with gusts to 30. Forecaster Kevin Roth says it is more likely to bother kickers than quarterbacks.",
+   "url": "https://www.thebiglead.com/nfl-weather-report-week-16-packers-bears-heavy-wind-threat-christmas/"
+  },
+  {
+   "who": "CBS Chicago",
+   "text": "A tie would do it too. The Bears clinch a playoff spot today with a win or a tie, for the second straight season.",
+   "url": "https://www.cbsnews.com/chicago/news/bears-hosting-packers-christmas-day-home-game-in-franchise-history/"
+  },
   {
    "who": "Acme Packing Company",
    "text": "Dillon Thieneman has passed the concussion protocol and has no game status for Friday, ESPN's Adam Schefter reports. He was listed as questionable earlier Thursday.",
@@ -2597,11 +2661,6 @@
    "who": "NBC Chicago",
    "text": "It is the Bears' third Christmas game, all against Green Bay, and the first ever in Chicago. They won 24-17 at Lambeau in 2005 and lost there in 2011.",
    "url": "https://www.nbcchicago.com/news/local/the-chicago-bears-christmas-game-vs-green-bay-will-be-historic/4031396/"
-  },
-  {
-   "who": "NBC Chicago",
-   "text": "NBC 5 carries the Netflix broadcast in Chicago, so fans can watch over the air. Noah Eagle and Luke Kuechly call it, with kickoff at noon Central.",
-   "url": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/nbc-5-to-carry-nfl-on-netflix-christmas-day-game-featuring-bears-vs-packers/4030987/"
   }
  ],
  "ir": {
@@ -3895,8 +3954,24 @@
   ],
   "how_to": "+850 means a $100 bet wins $850. A minus number, like -185, means you bet $185 to win $100. The percent is the same thing written as a chance out of 100."
  },
- "trending_note": "The most watched Bears videos since Monday from channels and outlets we trust, read Thursday morning. Today's video, the press conferences and the NFL's own preview are listed elsewhere or left out.",
+ "trending_note": "The most watched Bears videos since Monday from channels and outlets we trust. The First Take and Hoge & Jahns views were read Friday morning, the rest Thursday morning.",
  "trending": [
+  {
+   "title": "Who will have a bigger impact in Packers vs. Bears: Micah Parsons or Jeffery Simmons?",
+   "channel": "First Take, NFL on ESPN, YouTube",
+   "url": "https://www.youtube.com/watch?v=gzg7so1OgZs",
+   "note": "65,335 views. 17 minutes, posted Thursday.",
+   "crowd": {
+    "n": 57,
+    "line": "Bears fans here take Jeffery Simmons over Micah Parsons.",
+    "pushback": "The most liked comments laugh at the panel for calling Kyler Gordon a big loss, since he has hardly played.",
+    "show_line": "Rough: 14 comments knocked the panel and none praised it.",
+    "bears_pos": 17,
+    "bears_neg": 3,
+    "show_pos": 0,
+    "show_neg": 14
+   }
+  },
   {
    "title": "Packers at Bears Game Preview | NFL Week 16 Picks & Predictions",
    "channel": "CBS Sports, YouTube",
@@ -3920,6 +3995,12 @@
    "note": "48,321 views. 17 minutes, posted Wednesday. The Packers-Bears part starts at 6:43; the rest is other games."
   },
   {
+   "title": "BEARS-PACKERS WEEK 16 PREVIEW: Bold Predictions, Game Picks and More",
+   "channel": "Hoge & Jahns, YouTube",
+   "url": "https://www.youtube.com/watch?v=VLkNl34FfZk",
+   "note": "22,298 views. 84 minutes, posted Thursday."
+  },
+  {
    "title": "Stacey Dales previews Bears-Packers, believes Coby Bryant will be huge injection for Chicago defense",
    "channel": "104.3 The Score, YouTube",
    "url": "https://www.youtube.com/watch?v=uVVSV90AEVA",
@@ -3930,18 +4011,6 @@
    "channel": "104.3 The Score, YouTube",
    "url": "https://www.youtube.com/watch?v=Nvt4uCVyCDA",
    "note": "14,645 views. 19 minutes, posted Wednesday evening."
-  },
-  {
-   "title": "Mike Florio previews Bears facing a desperate Packers team",
-   "channel": "104.3 The Score, YouTube",
-   "url": "https://www.youtube.com/watch?v=aUadm8gWd_E",
-   "note": "13,391 views. 18 minutes, posted Wednesday."
-  },
-  {
-   "title": "Packers vs. Bears Preview + Predictions",
-   "channel": "Check The Mic with Steve Palazzolo & Sam Monson, YouTube",
-   "url": "https://www.youtube.com/watch?v=CTd2eD5t0nE",
-   "note": "11,376 views. 13 minutes, posted Wednesday. The PFF hosts."
   }
  ],
  "shorts": [
@@ -3999,31 +4068,31 @@
  ],
  "teasers": [
   {
-   "text": "Out for the Packers: Brandon Cisse, Kamal Hadden and Collin Oliver. Josh Jacobs and Christian Watson have no game status.",
+   "text": "Game day: kickoff is 1:00 PM ET, noon in Chicago, on Netflix and NBC 5. The pregame and postgame shows are at the top of Today.",
+   "tab": "today"
+  },
+  {
+   "text": "Expert picks: 28 of 31 score predictions have the Bears. The average is Bears 28, Packers 25.",
+   "tab": "next-game"
+  },
+  {
+   "text": "It will be windy: about 20 mph at kickoff, with gusts to 30. The forecast is on the Game tab with the line and how to watch.",
+   "tab": "next-game"
+  },
+  {
+   "text": "Colston Loveland is back and Coby Bryant is out. Inactives come out at 11:30 AM ET.",
    "tab": "injuries"
   },
   {
-   "text": "Expert picks: 25 of 28 score predictions have the Bears. The average is Bears 29, Packers 26.",
-   "tab": "next-game"
-  },
-  {
-   "text": "Fans are calling it a Christmas miracle, and a few want the team to go slow with Thieneman. Add your take in the Huddle, it's free.",
+   "text": "Every score guess we read today from a Bears fan has the Bears winning. Many Packers fans are worried about the wind.",
    "tab": "pulse"
   },
   {
-   "text": "How to watch: Netflix has the game, and it is also on NBC 5 in Chicago. Kickoff is noon Chicago time.",
-   "tab": "next-game"
-  },
-  {
-   "text": "Eight of ten national power rankings have the Bears third now, behind the 49ers and Bills. Two have them fourth.",
-   "tab": "stats"
-  },
-  {
-   "text": "Last call for score guesses: reply to this email or use the form in the Huddle before kickoff.",
+   "text": "Watching today? Text or email Chris your live reactions. The best ones go up in the Huddle after the game.",
    "tab": "huddle"
   }
  ],
- "updated_label": "Thu Dec 24, 6:11 PM ET",
+ "updated_label": "Fri Dec 25, 9:52 AM ET",
  "kickoff_iso": "2026-12-25T13:00:00-05:00",
  "leaders": {
   "rows": [
@@ -4373,8 +4442,20 @@
   },
   "posts": {
    "title": "What fans are saying",
-   "note": "From the comments on YouTube, read Monday, Dec. 21, and Thursday, Dec. 24, newest first. A YouTube link opens the video, and the comment is under it.",
+   "note": "From the comments on YouTube, read Monday, Dec. 21, Thursday, Dec. 24, and Friday, Dec. 25, newest first. A YouTube link opens the video, and the comment is under it.",
    "items": [
+    {
+     "who": "A Bears fan in the comments on Bears Now",
+     "text": "The Bears did not ruin Thanksgiving, so here is hoping they do not ruin Christmas.",
+     "url": "https://www.youtube.com/watch?v=rf-EyXE_8L8&lc=UgwyK2Bp6rEkqFGs7x14AaABAg",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "A Bears fan in the comments on Hoge & Jahns",
+     "text": "Bold prediction: Rome Odunze and Luther Burden III both reach 1,000 yards for the season today.",
+     "url": "https://www.youtube.com/watch?v=VLkNl34FfZk&lc=UgyzoBu0RbaiybTkrXZ4AaABAg",
+     "link_text": "See it on YouTube"
+    },
     {
      "who": "A Bears fan in the comments on CHGO",
      "text": "From fourth-stringers off the street to the healthiest the secondary has looked all year, in six days.",
@@ -4397,18 +4478,6 @@
      "who": "A Bears fan in the comments on Ben Johnson's Monday press conference",
      "text": "On the right tackle: \"Darnell will have a huge bounce back game.\"",
      "url": "https://www.youtube.com/watch?v=MO-tib0hzaQ&lc=UgwLaY7CmM7_o8xnTYV4AaABAg",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on Bears Now",
-     "text": "Coming from California for the Christmas game, their first ever at Soldier Field, and very excited.",
-     "url": "https://www.youtube.com/watch?v=vA5H7YG_8yk&lc=UgyCmQN4dLF-gmqsWml4AaABAg",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on Haugh & Payton",
-     "text": "\"We're going all to pieces after one loss. We're 11-3.\"",
-     "url": "https://www.youtube.com/watch?v=WDfnYHG3MFs&lc=UgySjTv_on9KgiBB4Ih4AaABAg",
      "link_text": "See it on YouTube"
     }
    ]
@@ -4557,6 +4626,24 @@
  },
  "week_picks": [
   {
+   "title": "Confident in the Bears after LOSS to Buffalo?! + Bears vs. Packers",
+   "channel": "First Take, ESPN, YouTube",
+   "url": "https://www.youtube.com/watch?v=urxYTQHOwbQ",
+   "note": "Thursday's pick. 12 minutes. 145,181 views when read Thursday at 11:00 AM ET. Posted Wednesday morning.",
+   "why": "The most watched new video about the Bears since Monday. Stephen A. Smith, Chris \"Mad Dog\" Russo, Kimberley A. Martin and Jeff Saturday debate how worried to be after Buffalo, preview the Packers game and take up Micah Parsons' comments on Caleb Williams, per the video's description.",
+   "picked": "2026-12-24",
+   "crowd": {
+    "n": 97,
+    "line": "Most said Caleb Williams is not the problem after 391 yards in Buffalo. They blamed the banged-up secondary and a run game that went quiet.",
+    "pushback": "Many pushed back on the panel for saying Case Keenum started the October loss in Green Bay. It was Tyson Bagent.",
+    "show_line": "Rough: 35 comments knocked the panel and 6 liked it. Most of the complaints were about the Green Bay quarterback mix-up and the doubts about Caleb.",
+    "bears_pos": 26,
+    "bears_neg": 9,
+    "show_pos": 6,
+    "show_neg": 35
+   }
+  },
+  {
    "title": "5 MAJOR Bears Moves | SIGN C.J. Gardner-Johnson + Bad News for Kyler Gordon, Thieneman vs. Packers",
    "channel": "Just Another Year Chicago: Bears, YouTube",
    "url": "https://www.youtube.com/watch?v=yPubBQ-sZFs",
@@ -4611,56 +4698,52 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 1,050 Bears fan comments and 163 Packers fan comments under this game week's videos, read Monday, Dec. 21, and Thursday, Dec. 24, through 11:00 AM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 1,260 Bears fan comments and 200 Packers fan comments under this game week's videos, read Monday, Dec. 21, Thursday, Dec. 24, and Friday, Dec. 25, through 9:50 AM ET. One of Friday's videos asked fans to comment \"Heck yeah,\" and those cheers are counted. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "Being stationed overseas, this is the greatest news I could receive for Christmas!",
+   "text": "Merry Christmas to everyone except the Green Bay Packers!!!",
    "who": "A Bears fan in the comments on Just Another Year Chicago",
-   "url": "https://www.youtube.com/watch?v=9qF6dj5A7g0&lc=UgyO1F53-ndWC8jIg9R4AaABAg",
+   "url": "https://www.youtube.com/watch?v=ut16CXa9U9M&lc=UgzLeisbvH35S9Pit0N4AaABAg",
    "link_text": "See it on YouTube"
   },
   "bears": {
    "title": "What Bears fans are saying",
-   "mood": "Thursday: thrilled to see the secondary back at practice for Christmas, with some asking the team not to rush Dillon Thieneman.",
+   "mood": "Christmas morning: loud and confident. Every score guess we read today from a Bears fan has the Bears winning.",
    "themes": [
     {
-     "title": "A Christmas miracle at practice",
-     "text": "The loudest cheer of the week came after Wednesday's practice report. Fans lined up to celebrate Dillon Thieneman, Coby Bryant, Colston Loveland and Austin Booker practicing in full, and many called it a Christmas miracle.",
+     "title": "Don't ruin Christmas",
+     "text": "The nerves come out as a joke. The most liked comment under Bears Now's final preview tells the Bears they had better not ruin the holiday, and others say the same under other videos. The score guesses are braver: we read 17 from Bears fans, and all 17 have the Bears winning.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=9qF6dj5A7g0",
-       "text": "Just Another Year Chicago (comments)"
+       "url": "https://www.youtube.com/watch?v=rf-EyXE_8L8",
+       "text": "Bears Now (comments)"
       },
       {
-       "url": "https://www.youtube.com/watch?v=rS10aJRGmdQ",
-       "text": "Bears Now (comments)"
+       "url": "https://www.youtube.com/watch?v=dXO3ziKc5CQ",
+       "text": "Bears Now on the playoff picture (comments)"
       }
      ]
     },
     {
-     "title": "Don't rush the rookie",
-     "text": "Plenty of the same fans want Thieneman to sit if there is any doubt about his concussion. They called him the future of the secondary and said one rivalry game is not worth the risk.",
+     "title": "This is not the October team",
+     "text": "Fans keep pointing out that Caleb Williams and Jeffery Simmons were not on the field for the 31-7 loss in Green Bay. Under First Take, Bears fans took Simmons over Micah Parsons.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=rS10aJRGmdQ",
-       "text": "Bears Now (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=sjAa8h_m5kE",
-       "text": "CHGO (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Caleb is not the problem",
-     "text": "When First Take asked whether to worry about Caleb Williams after Buffalo, the comments pushed back hard. Most said 391 yards was not the issue and blamed the hurt secondary and a run game that went quiet.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=urxYTQHOwbQ",
+       "url": "https://www.youtube.com/watch?v=gzg7so1OgZs",
        "text": "First Take (comments)"
       },
       {
-       "url": "https://www.youtube.com/watch?v=a3ctXVXpY6o",
-       "text": "Caleb Williams on Monday (comments)"
+       "url": "https://www.youtube.com/watch?v=RyKbXaJb3Dg",
+       "text": "Packers Report (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Heck yeah, Loveland is back",
+     "text": "Colston Loveland's return got a warm welcome under Just Another Year Chicago, where the host asked for cheers and got them. One fan said the Bears will need him if the wind picks up.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=H69cNnzbs_k",
+       "text": "Just Another Year Chicago (comments)"
       }
      ]
     },
@@ -4682,15 +4765,29 @@
   },
   "opp": {
    "title": "Bulletin board material: what Packers fans are saying",
-   "mood": "Fired up after beating Miami, though many Packers fans say it was only the Dolphins and they still do not trust Matt LaFleur late in games.",
+   "mood": "Hopeful, but many Packers fans say the wind will take away the deep ball, and several do not trust their own defense.",
    "themes": [
     {
-     "title": "It was only Miami",
-     "text": "Many Packers fans played down the 28-7 win, saying it came against one of the worst teams in the league. Christmas in Chicago, they say, is the real test.",
+     "title": "No deep balls in this wind",
+     "text": "Under a video about throwing deep on the Bears, the most liked comment says the October game was warm and calm, and this one is not. Others agreed that bombs away will not work and want Green Bay to run the ball.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=4ai8OzPvJS0",
-       "text": "Packers Hub (comments)"
+       "url": "https://www.youtube.com/watch?v=RyKbXaJb3Dg",
+       "text": "Packers Report (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Can the defense hold up?",
+     "text": "Several Packers fans like their offense and do not trust their defense. One gave the Bears credit for building a complete team with a playmaker at quarterback.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=fwvfsdlgPxU",
+       "text": "Packers Report on game news (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=1BmRPke9jJA",
+       "text": "Green And Gold Breakdown (comments)"
       }
      ]
     },
@@ -4705,16 +4802,6 @@
       {
        "url": "https://www.youtube.com/watch?v=4ai8OzPvJS0",
        "text": "Packers Hub (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Not sold on the coach",
-     "text": "Under Matt LaFleur's Tuesday press conference, the top comment begs him not to let off the gas if Green Bay gets ahead. Others worry about his late-game decisions.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=v1i1maxwXD0",
-       "text": "Matt LaFleur on Tuesday (comments)"
       }
      ]
     }
@@ -4738,44 +4825,108 @@
     "pos": 233,
     "neg": 40,
     "mixed": 46
+   },
+   {
+    "day": "Fri, Dec 25",
+    "line": "Christmas morning: holiday cheer, a pile of Bears score guesses, and a few nerves about ruining the day.",
+    "n": 210,
+    "pos": 186,
+    "neg": 11,
+    "mixed": 13
    }
   ],
   "words": [
    {
     "w": "Caleb Williams",
-    "n": 112
+    "n": 124
    },
    {
     "w": "injuries",
-    "n": 111
+    "n": 117
    },
    {
     "w": "Ben Johnson",
-    "n": 86
-   },
-   {
-    "w": "Kyler Gordon",
-    "n": 80
-   },
-   {
-    "w": "the secondary",
-    "n": 63
-   },
-   {
-    "w": "C.J. Gardner-Johnson",
-    "n": 54
+    "n": 87
    },
    {
     "w": "the Packers",
-    "n": 49
+    "n": 84
+   },
+   {
+    "w": "Kyler Gordon",
+    "n": 83
+   },
+   {
+    "w": "the secondary",
+    "n": 66
+   },
+   {
+    "w": "C.J. Gardner-Johnson",
+    "n": 56
    },
    {
     "w": "Dillon Thieneman",
-    "n": 41
+    "n": 44
    }
   ],
-  "words_note": "Counted across the 1,050 Bears fan comments read so far this game week, which started with Saturday's game.",
+  "words_note": "Counted across the 1,260 Bears fan comments read so far this game week, which started with Saturday's game.",
   "sources": [
+   {
+    "label": "Bears Now: final preview (comments)",
+    "url": "https://www.youtube.com/watch?v=rf-EyXE_8L8"
+   },
+   {
+    "label": "Just Another Year Chicago: who is in and out (comments)",
+    "url": "https://www.youtube.com/watch?v=H69cNnzbs_k"
+   },
+   {
+    "label": "Just Another Year Chicago: offensive line (comments)",
+    "url": "https://www.youtube.com/watch?v=ut16CXa9U9M"
+   },
+   {
+    "label": "Bears Now: playoff picture (comments)",
+    "url": "https://www.youtube.com/watch?v=dXO3ziKc5CQ"
+   },
+   {
+    "label": "First Take: Parsons or Simmons (comments)",
+    "url": "https://www.youtube.com/watch?v=gzg7so1OgZs"
+   },
+   {
+    "label": "NFL on ESPN: Courtney Cronin on the rivalry (comments)",
+    "url": "https://www.youtube.com/watch?v=P_memHmsG6k"
+   },
+   {
+    "label": "Waddle & Silvy: Big Cat (comments)",
+    "url": "https://www.youtube.com/watch?v=EDcDXdJfPzM"
+   },
+   {
+    "label": "Hoge & Jahns: Week 16 preview (comments)",
+    "url": "https://www.youtube.com/watch?v=VLkNl34FfZk"
+   },
+   {
+    "label": "104.3 The Score: Danny Parkins (comments)",
+    "url": "https://www.youtube.com/watch?v=fhO5umLavKw"
+   },
+   {
+    "label": "104.3 The Score: Wayne Larrivee (comments)",
+    "url": "https://www.youtube.com/watch?v=6qcUujH3aso"
+   },
+   {
+    "label": "Packers Hub: LaFleur and the refs (comments)",
+    "url": "https://www.youtube.com/watch?v=plgfISYAXI0"
+   },
+   {
+    "label": "Packers Report: game news (comments)",
+    "url": "https://www.youtube.com/watch?v=fwvfsdlgPxU"
+   },
+   {
+    "label": "Packers Report: throwing deep (comments)",
+    "url": "https://www.youtube.com/watch?v=RyKbXaJb3Dg"
+   },
+   {
+    "label": "Green And Gold Breakdown: Christmas preview (comments)",
+    "url": "https://www.youtube.com/watch?v=1BmRPke9jJA"
+   },
    {
     "label": "First Take: confident in the Bears? (comments)",
     "url": "https://www.youtube.com/watch?v=urxYTQHOwbQ"
@@ -5096,7 +5247,7 @@
  },
  "fresh": {
   "title": "Fresh from your channels",
-  "note": "The newest Bears video from each channel you follow, and for the official channel its newest video that is not a press conference. Views read Thursday, Dec. 24, about 11:00 AM ET.",
+  "note": "The newest Bears video from each channel you follow, and for the official channel its newest video that is not a press conference. New ones were read Friday, Dec. 25, about 9:50 AM ET, the rest Thursday morning.",
   "items": [
    {
     "title": "Sam Roush | Player Profile",
@@ -5105,16 +5256,16 @@
     "note": "4 minutes, 316 views. Posted Thursday morning. A look at the rookie tight end's blocking and catching, per its description."
    },
    {
-    "title": "BEARS VS PACKERS PREVIEW: Ben Johnson Seeks Christmas REVENGE",
-    "channel": "CHGO Bears After Dark, YouTube",
-    "url": "https://www.youtube.com/watch?v=FKJtE1Mbexk",
-    "note": "81 minutes, 6,385 views. Posted Thursday morning. The title is the channel's."
+    "title": "BEARS NATION: WWE LEGEND D'Lo Brown JOINS Lance Briggs & Jerry Azumah!",
+    "channel": "Brick x Brick on CHGO, YouTube",
+    "url": "https://www.youtube.com/watch?v=Ja-jGEiHE78",
+    "note": "97 minutes, about 6,000 views. Streamed Thursday. The title is the channel's."
    },
    {
-    "title": "Bears fall, Bills rise, 'Panic time' for Chiefs, Is a new team atop the NFL entering Week 16?",
+    "title": "Chiefs underdogs vs. 49ers, Dolphins vs. Chargers, Can the Packers shock the Bears on Nick's Picks?",
     "channel": "First Things First, YouTube",
-    "url": "https://www.youtube.com/watch?v=McbA-SiUq6g",
-    "note": "31 minutes, 293,554 views. Posted Tuesday evening. The Bears are one of several topics."
+    "url": "https://www.youtube.com/watch?v=GiMQF8gfzpk",
+    "note": "16 minutes, about 112,000 views. Posted Thursday. The Bears are one of several topics."
    },
    {
     "title": "Packers vs Bears: A MUST-WATCH Christmas Showdown!",
@@ -5123,269 +5274,196 @@
     "note": "14 minutes. Posted Thursday morning, just before we read it."
    },
    {
-    "title": "AMAZING Bears News w/RETURNS of Dillon Thieneman, Coby Bryant, Colston Loveland, Booker & MORE!",
+    "title": "MAJOR Bears News | Loveland, Booker, Lewis GOOD vs. Packers + Thieneman! & 2 NEW DBs & Bryant OUT",
     "channel": "Just Another Year Chicago: Bears, YouTube",
-    "url": "https://www.youtube.com/watch?v=9qF6dj5A7g0",
-    "note": "10 minutes, 36,871 views. Posted Wednesday evening. The title is the channel's.",
-    "crowd": {
-     "n": 56,
-     "line": "Pure Christmas cheer over the players back at practice. Many answered the host with \"Heck yeah,\" and a few still worry about the pass rush getting home on Jordan Love.",
-     "show_line": "Warm: 8 thanked the host for the news, none knocked it.",
-     "bears_pos": 51,
-     "bears_neg": 0,
-     "show_pos": 8,
-     "show_neg": 0
-    }
-   },
-   {
-    "title": "CHRISTMAS MIRACLE CONFIRMED?! FANTASTIC Chicago Bears Injury News Just Dropped",
-    "channel": "Bears Now, YouTube",
-    "url": "https://www.youtube.com/watch?v=rS10aJRGmdQ",
-    "note": "12 minutes, 66,116 views. Posted Wednesday evening. The title is the channel's.",
+    "url": "https://www.youtube.com/watch?v=H69cNnzbs_k",
+    "note": "10 minutes, 29,939 views. Posted Thursday afternoon. The title is the channel's.",
     "crowd": {
      "n": 58,
-     "line": "Joy over Dillon Thieneman back in full. Plenty also said to rest him if there is any doubt about the concussion.",
-     "show_line": "Warm: 4 thanked the host, none knocked it.",
-     "bears_pos": 47,
-     "bears_neg": 2,
-     "show_pos": 4,
+     "line": "All cheer. Most of it is fans answering the host with \"Heck yeah,\" and Colston Loveland gets the warmest welcome back.",
+     "show_line": "Warm: 2 praised the host, none knocked it.",
+     "bears_pos": 43,
+     "bears_neg": 0,
+     "show_pos": 2,
      "show_neg": 0
     }
    },
    {
-    "title": "Bears Could Get HUGE Reinforcements for Christmas vs Packers",
-    "channel": "ESPN Chicago, YouTube",
-    "url": "https://www.youtube.com/watch?v=gFmDHum69hE",
-    "note": "45 minutes, 18,499 views. Posted Wednesday. The Chicago Bears Podcast with ESPN's Courtney Cronin."
+    "title": "MAJOR Chicago Bears Injury News & Roster Moves: FINAL Bears vs. Packers Week 16 Preview",
+    "channel": "Bears Now, YouTube",
+    "url": "https://www.youtube.com/watch?v=rf-EyXE_8L8",
+    "note": "33 minutes, 38,120 views. Posted Thursday afternoon. The title is the channel's.",
+    "crowd": {
+     "n": 51,
+     "line": "Score guesses all over, and every one from a Bears fan has the Bears winning. One worry: Garrett Bradbury trying to block Micah Parsons.",
+     "show_line": "Warm: 3 praised the show, none knocked it.",
+     "bears_pos": 27,
+     "bears_neg": 1,
+     "show_pos": 3,
+     "show_neg": 0
+    }
    },
    {
-    "title": "Brad Biggs previews the Bears-Packers showdown on Christmas Day",
+    "title": "BIG CAT IS ALL IN! Bears Are the BETTER TEAM Ahead of Christmas Packers Showdown!",
+    "channel": "Waddle & Silvy, ESPN Chicago, YouTube",
+    "url": "https://www.youtube.com/watch?v=EDcDXdJfPzM",
+    "note": "23 minutes, 11,379 views. Posted Thursday evening. The title is the channel's."
+   },
+   {
+    "title": "Danny Parkins enjoys Packers players getting annoyed by questions about Bears star Caleb Williams",
     "channel": "104.3 The Score, YouTube",
-    "url": "https://www.youtube.com/watch?v=1jp4JDdUAWc",
-    "note": "16 minutes. Posted Thursday morning. The Tribune's Biggs on the Haugh & Payton Show, with his pick."
+    "url": "https://www.youtube.com/watch?v=fhO5umLavKw",
+    "note": "15 minutes, 16,241 views. Posted Thursday afternoon."
    }
   ]
  },
- "daily_video": {
-  "title": "Confident in the Bears after LOSS to Buffalo?! + Bears vs. Packers",
-  "channel": "First Take, ESPN, YouTube",
-  "url": "https://www.youtube.com/watch?v=urxYTQHOwbQ",
-  "note": "12 minutes. 145,181 views when read Thursday at 11:00 AM ET. Posted Wednesday morning.",
-  "why": "The most watched new video about the Bears since Monday. Stephen A. Smith, Chris \"Mad Dog\" Russo, Kimberley A. Martin and Jeff Saturday debate how worried to be after Buffalo, preview the Packers game and take up Micah Parsons' comments on Caleb Williams, per the video's description.",
-  "picked": "2026-12-24",
-  "crowd": {
-   "n": 97,
-   "line": "Most said Caleb Williams is not the problem after 391 yards in Buffalo. They blamed the banged-up secondary and a run game that went quiet.",
-   "pushback": "Many pushed back on the panel for saying Case Keenum started the October loss in Green Bay. It was Tyson Bagent.",
-   "show_line": "Rough: 35 comments knocked the panel and 6 liked it. Most of the complaints were about the Green Bay quarterback mix-up and the doubts about Caleb.",
-   "bears_pos": 26,
-   "bears_neg": 9,
-   "show_pos": 6,
-   "show_neg": 35
-  }
+ "gameday": {
+  "title": "Game day: Packers at Bears, Christmas Day, 1:00 PM ET",
+  "updated": "Fri Dec 25, 9:52 AM ET",
+  "lines": [
+   "Kickoff: 1:00 PM ET (noon in Chicago) at Soldier Field. It is the first Christmas home game in Bears history.",
+   "TV: Netflix, and free on NBC 5 in Chicago. Noah Eagle and Luke Kuechly call it. NFL+ streams it on phones.",
+   "What a win does: a win or a tie puts the Bears in the playoffs for the second straight season.",
+   "The line: Bears by 3.5 at FanDuel, with an over/under of 48.5, per Bleacher Nation on Friday morning. The Bears are -178 to win outright.",
+   "Weather: about 29 degrees at kickoff with a wind near 20 mph and gusts to 30, and no rain or snow, per forecaster Kevin Roth. He expects the wind to bother kickers more than passers.",
+   "Inactives are not out yet. Both teams post them at 11:30 AM ET, 90 minutes before kickoff.",
+   "Back for the Bears: Colston Loveland, Austin Booker and Cam Lewis. Dillon Thieneman has passed the concussion protocol.",
+   "Already ruled out for the Bears: Kyler Gordon, Elijah Hicks, Coby Bryant, Clark Phillips III, Buddy Johnson and Zavier Scott. For the Packers: Brandon Cisse, Kamal Hadden and Collin Oliver. Warren Brinson is questionable."
+  ],
+  "tv": [
+   "Bears Gameday Live: FOX 32 Chicago, at 10:30 AM Chicago time.",
+   "NBC 5 Chicago: pregame at 11:00 AM Chicago time, and postgame at about 3:15 PM with Ben Johnson's press conference.",
+   "ESPN Chicago radio (1000 AM): pregame, the game and two hours of postgame. Jeff Joniak, Tom Thayer and Jason McKie call the game. In Spanish, Latino Mix 93.5 FM with Omar Ramos.",
+   "Bears Postgame Live: Marquee Sports Network right after the game."
+  ],
+  "shows": [
+   {
+    "when": "Before the game",
+    "title": "Chicago Bears Pregame Show | ESPN Chicago LIVE!",
+    "channel": "ESPN Chicago, YouTube",
+    "url": "https://www.youtube.com/watch?v=-KfqB7Fbqf4",
+    "note": "Live now, since 8:00 AM ET."
+   },
+   {
+    "when": "Before the game",
+    "title": "BEARS PREGAME: Caleb Williams Faces Packers on Christmas with Playoff Berth Possibility",
+    "channel": "CHGO Bears, YouTube",
+    "url": "https://www.youtube.com/watch?v=X4M7wjWvv2c",
+    "note": "Starts at 12:00 PM ET."
+   },
+   {
+    "when": "After the game",
+    "title": "BEARS POSTGAME: Chicago Bears vs Green Bay Packers on Christmas Day!",
+    "channel": "CHGO Bears, YouTube",
+    "url": "https://www.youtube.com/watch?v=SdZhA0TKyd4",
+    "note": "Starts at 4:20 PM ET."
+   }
+  ],
+  "sources": [
+   {
+    "label": "Bears.com: how to watch, listen to and stream Bears-Packers",
+    "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-green-bay-packers-christmas-day-netflix-2026-week-16-listen-stream-tv-radio-online-nfl"
+   },
+   {
+    "label": "NBC Chicago: what time is Bears-Packers on Christmas (Dec. 22)",
+    "url": "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/what-time-is-bears-packers-game-on-christmas-how-to-watch-on-tv-or-streaming/4032027/"
+   },
+   {
+    "label": "Chicago Sun-Times: how to watch, with or without Netflix (Dec. 21)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/21/bears-packers-how-to-watch-with-or-without-netflix"
+   },
+   {
+    "label": "CBS Chicago: a win or a tie clinches a playoff spot (Dec. 25)",
+    "url": "https://www.cbsnews.com/chicago/news/bears-hosting-packers-christmas-day-home-game-in-franchise-history/"
+   },
+   {
+    "label": "Bleacher Nation: FanDuel odds (Dec. 25, 9:00 AM ET)",
+    "url": "https://www.bleachernation.com/betting/2026/12/25/packers-vs-bears-odds-week-16/"
+   },
+   {
+    "label": "The Big Lead: kickoff forecast from Kevin Roth of MySportsWeather (Dec. 25, 7:50 AM ET)",
+    "url": "https://www.thebiglead.com/nfl-weather-report-week-16-packers-bears-heavy-wind-threat-christmas/"
+   },
+   {
+    "label": "ESPN: Loveland set to return on Christmas",
+    "url": "https://www.espn.com/nfl/story/_/id/50875118/bears-colston-loveland-set-return-christmas-day-vs-packers"
+   },
+   {
+    "label": "Lindy's Sports: injury report and inactives time (Dec. 25)",
+    "url": "https://lindyssports.com/nfl/chicago-bears/bears-vs-packers-injury-report-colston-loveland-dillon-thieneman-cleared-but-four-chicago-defensive-backs-are-out"
+   },
+   {
+    "label": "Bears.com: injury update and roster moves (Dec. 24)",
+    "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
+   },
+   {
+    "label": "Acme Packing Company: Thieneman passes the concussion protocol, per ESPN's Adam Schefter (Dec. 24)",
+    "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
+   },
+   {
+    "label": "YouTube: CHGO live streams",
+    "url": "https://www.youtube.com/@CHGOSports/streams"
+   },
+   {
+    "label": "YouTube: ESPN Chicago live streams",
+    "url": "https://www.youtube.com/@ESPN1000Chicago/streams"
+   }
+  ]
  },
  "_new": {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "on": true,
-  "since": "Mon, Dec 21",
+  "since": "Thu, Dec 24",
   "keys": [
-   "coach|0f760ac2d2",
-   "coach|9f1fed54b6",
-   "coach|bf9022c650",
-   "coach|db3b869175",
-   "coach|df5f488b35",
-   "coach|ee3b94317f",
-   "daily_video|84d42ba33f",
-   "fan_pulse.bears.themes|4fef680128",
-   "fan_pulse.bears.themes|85045c4e7e",
-   "fan_pulse.bears.themes|9bfce39abf",
-   "fan_pulse.opp.themes|2b055f6918",
-   "fan_pulse.opp.themes|41fabd4994",
-   "fan_pulse.opp.themes|ca987bd0b8",
-   "fan_pulse.quote|63af13b4f6",
-   "fan_pulse.trend|4055efe2e9",
-   "fans.posts.items|70fef445cd",
-   "fans.posts.items|7342021713",
-   "fans.posts.items|8c755dbfa9",
-   "fresh.items|18c54151fc",
-   "fresh.items|24c2f9b529",
-   "fresh.items|27a851c58f",
-   "fresh.items|3f11330205",
-   "fresh.items|752a60fd3c",
-   "fresh.items|8faaa6e40e",
-   "fresh.items|cb4652a8d5",
-   "fresh.items|e0fe1bdc76",
+   "fan_pulse.bears.themes|0d59403238",
+   "fan_pulse.bears.themes|a57b2b967d",
+   "fan_pulse.bears.themes|ef282bc27d",
+   "fan_pulse.opp.themes|0b23ef3313",
+   "fan_pulse.opp.themes|c26de47653",
+   "fan_pulse.quote|8bfc6af95a",
+   "fan_pulse.trend|c56e937bcd",
+   "fans.posts.items|c88569c103",
+   "fans.posts.items|d401abd795",
+   "fresh.items|3f1f2769b0",
+   "fresh.items|519bffe871",
+   "fresh.items|8f05606b1e",
+   "fresh.items|97328426fc",
+   "fresh.items|cda6b3f5fe",
+   "fresh.items|e4ec202fcf",
    "injuries.rows|0098c97bed",
-   "injuries.rows|1202475f29",
    "injuries.rows|1f911dcfbc",
-   "injuries.rows|2030350dd6",
-   "injuries.rows|21f41522be",
-   "injuries.rows|5ef3ef7e8a",
-   "injuries.rows|682a9c4571",
    "injuries.rows|c6784faafd",
-   "injuries.rows|e00e1b7aea",
-   "injuries.rows|f9ba7a3fe9",
    "injuries.rows|fe01a123fa",
    "ir.rows|4e893717c8",
    "ir.rows|8ad6942e59",
    "ir.rows|f13461ac59",
    "next_game.analysis|81b04687bf",
-   "next_game.bold|06c634c5ad",
-   "next_game.bold|4be8c7b8b4",
-   "next_game.bold|a13b7eb5a0",
-   "next_game.experts.rows|0b20b36c76",
-   "next_game.experts.rows|12b8af2ef5",
-   "next_game.experts.rows|1a00c7dbbd",
-   "next_game.experts.rows|3292298159",
-   "next_game.experts.rows|3342426c86",
-   "next_game.experts.rows|382c3f1045",
-   "next_game.experts.rows|3e63460fe0",
-   "next_game.experts.rows|4318280203",
-   "next_game.experts.rows|531ae431a6",
-   "next_game.experts.rows|55895f20ad",
-   "next_game.experts.rows|58b34d0ca9",
-   "next_game.experts.rows|5d60163a88",
-   "next_game.experts.rows|63b5d1aedb",
-   "next_game.experts.rows|7b83e70bdf",
-   "next_game.experts.rows|7daeab1f85",
-   "next_game.experts.rows|8808d6973b",
-   "next_game.experts.rows|8c719fe1ef",
-   "next_game.experts.rows|97070fdf00",
-   "next_game.experts.rows|9e096d240f",
-   "next_game.experts.rows|bf9752a103",
-   "next_game.experts.rows|c236959ace",
-   "next_game.experts.rows|c6a5a4ce87",
-   "next_game.experts.rows|cbc8acfbc1",
-   "next_game.experts.rows|cc53b6baa4",
-   "next_game.experts.rows|d899416e88",
-   "next_game.experts.rows|ef333b99a8",
-   "next_game.experts.rows|f8557883c6",
-   "next_game.experts.rows|fbaada1313",
+   "next_game.experts.rows|06ce51ef31",
+   "next_game.experts.rows|19fe8d0b6a",
+   "next_game.experts.rows|b4723d2bf5",
    "next_game.keys|ed0ab15470",
-   "next_game.line|17b33c2e6b",
-   "next_game.line|63800fe658",
-   "next_game.line|6446fb1271",
-   "next_game.line|d63bbd56ad",
-   "next_game.line|e14f0ae63f",
-   "next_game.opp_injuries.rows|20eb357098",
-   "next_game.opp_injuries.rows|37c5c56cee",
+   "next_game.line|1a9acdffe6",
+   "next_game.line|3a3cca9ea1",
+   "next_game.line|8452de49f9",
+   "next_game.line|d8e0152dea",
    "next_game.opp_injuries.rows|a37475731a",
-   "next_game.opp_injuries.rows|b50788a74b",
-   "next_game.opp_injuries.rows|c4647d1218",
-   "next_game.opp_injuries.rows|cff30719c8",
-   "next_game.opp_injuries.rows|d6919606cf",
-   "next_game.opp_injuries.rows|e56997cce8",
-   "next_game.opp_injuries.rows|ee2b9e6da0",
-   "next_game.opp_injuries.rows|f19d9d24ab",
-   "next_game.opp_ir.rows|ec21ba7719",
-   "next_game.picks|19fe9b5611",
-   "next_game.picks|3ddf7e69ad",
-   "next_game.picks|4bec504751",
-   "next_game.picks|6b56d52f1e",
-   "next_game.picks|850508db56",
-   "next_game.picks|8d26968ae2",
-   "next_game.picks|9335377d7f",
-   "next_game.picks|b976061248",
-   "next_game.picks|c3c378a8ac",
-   "next_game.picks|cbe0ebd3d5",
-   "next_game.picks|e51fc85e6d",
-   "next_game.snapshot|4caa219125",
-   "next_game.snapshot|cc99cca3e6",
-   "next_game.watch|04f48c86c9",
-   "next_game.watch|0b5e48ad77",
-   "next_game.watch|72c19743a2",
-   "next_game.watch|73e96c51d7",
-   "next_game.watch|78599dfa9c",
-   "next_game.watch|7f0c4cb5cc",
-   "next_game.watch|95485daf9f",
-   "odds.afc|f161f67f5c",
-   "odds.bears|028dc19171",
-   "odds.divisions|8e3730b39c",
-   "odds.nfc|2fa71e7893",
-   "odds.sb|e91237db53",
-   "opinions.chicago|093d5b23c4",
-   "opinions.chicago|3f7946dcb3",
-   "opinions.chicago|650f1d11d9",
-   "opinions.chicago|68c254a96b",
-   "opinions.interesting|039ae0408e",
-   "opinions.interesting|737d44e06b",
-   "opinions.interesting|c09326c760",
-   "opinions.interesting|e1025103c5",
-   "opinions.national|0a44f67960",
-   "opinions.national|43827f6404",
-   "opinions.national|48dcbe62fd",
-   "opinions.national|5e1d278ec0",
-   "opinions.national|9188b70702",
-   "opinions.national|b0d958da32",
-   "opinions.national|e5e7437f44",
-   "opinions.shows|aad72635ea",
-   "opinions.shows|bccbdd3b63",
-   "opinions.shows|e14df1b2a8",
-   "opinions.spotlight|94b37dcaf5",
+   "next_game.snapshot|82fa280015",
+   "next_game.snapshot|e2c3dc0397",
+   "next_game.watch|3a9c8e105a",
    "opinions.summary|734e1127af",
-   "overview.consensus|5172e8db4a",
    "overview.needs|0508b834f0",
-   "overview.needs|4ed1b450e4",
-   "overview.needs|a025f56f4d",
    "overview.week|6b8d73bf7f",
-   "photos.items|a6009ed9f3",
-   "players|784bfcf9d4",
-   "players|7c4c76f51a",
-   "players|85b48dc7fe",
    "players|d6df9783fd",
-   "players|fc8404c7ee",
-   "pressers.items|1aae418698",
-   "pressers.items|577b2179c5",
-   "pressers.items|86aa7a0728",
-   "qb.items|4bd06fc23d",
-   "qb.items|ef7a0f8bbd",
-   "quick_hits|6b874c2276",
    "quick_hits|86d7c6d3da",
-   "quick_hits|8966b57578",
-   "quick_hits|bb9a2f1c55",
-   "quick_hits|c4e7db866b",
-   "quick_hits|cd06f3dedf",
-   "quick_hits|f0b98c9d03",
+   "quick_hits|b4c701571d",
+   "quick_hits|de3071b179",
    "quick_hits|fbdd9b4371",
-   "rankings.rows|015a50e1b4",
-   "rankings.rows|228b0f90b9",
-   "rankings.rows|3136f7cb8b",
-   "rankings.rows|506652b522",
-   "rankings.rows|66dcaefe25",
-   "rankings.rows|697e4edd9d",
-   "rankings.rows|7821174d42",
-   "rankings.rows|a7adadd7ee",
-   "rankings.rows|d3c03de0e7",
-   "rankings.rows|de60b6cd9f",
-   "rooting.rows|59016b25ae",
-   "rooting.rows|e0ee37fe7a",
-   "rooting.rows|f5ad114b17",
-   "roster.items|5582f07c43",
    "roster.items|7a3c4ca9f0",
-   "roster.items|7edf98a33a",
-   "roster.items|874b4f2cf5",
-   "roster.items|a66758a36c",
-   "roster.items|ba82076fd7",
    "roster.items|d5e15e7df4",
    "roster.items|d6ba1e3efd",
-   "roster.items|e2170302fe",
-   "roster.items|e3a2e4538d",
-   "shorts|26693c580f",
-   "shorts|328fef1124",
-   "shorts|4a28fcb6ec",
-   "shorts|ac819c8360",
-   "slobby|e312896894",
-   "stats.ranks|04c176b052",
-   "trending|2899490b13",
-   "trending|35a9c3290c",
-   "trending|59e731145f",
-   "trending|8d14de9c29",
-   "trending|c86bdccced",
-   "trending|f6c5174cb0",
-   "videos|5a722bf3c6",
-   "videos|fa84f89dac",
-   "videos|fdd96526c4",
-   "week_picks|519ee81262"
+   "trending|aa0d36e46b",
+   "trending|ac1883160a",
+   "week_picks|2e5423265a"
   ]
  }
 }
