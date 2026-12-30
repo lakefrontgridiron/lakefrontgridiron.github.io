@@ -1,10 +1,10 @@
 {
  "date": "2026-12-30",
  "date_label": "Wednesday, December 30, 2026",
- "issue": 20,
+ "issue": 21,
  "week_label": "Week 17: Lions week",
- "headline": "Six Bears missed practice Wednesday. Coby Bryant could make his debut Sunday.",
- "dek": "Jonah Jackson, Jaylon Johnson and Sam Roush sat out, along with Kyle Monangai, Kyler Gordon and Buddy Johnson. Dillon Thieneman and Darnell Wright were limited. Bryant practiced in full. The Lions lost another tackle for the season, and Brian Branch is still in the concussion protocol.",
+ "headline": "Sunday decides the North. Coby Bryant could finally play.",
+ "dek": "The Bears and Lions are both 12-3, and the winner at Soldier Field on Sunday takes the NFC North. The line is Bears by 5.5, per ESPN.",
  "scoreboard": {
   "label": "Final at Soldier Field, Christmas Day",
   "us": "Bears 21",
@@ -19,7 +19,7 @@
  },
  "overview": {
   "consensus": [
-   "It was ugly, and it counts. Writers in Chicago and nationally agree the Bears won on toughness and a second-half turn to the run, and that the playoff spot is what matters. The worry is a passing game that managed 120 yards, a new center still settling in, and Kyle Monangai likely missing the Lions game. The argument is whether this is a real Super Bowl team or one that keeps getting away with it."
+   "The pick is the Bears, at home, but not by much. Most of the first score predictions and almost every new power ranking have them ahead of Detroit, and the line has moved to Bears by 5.5. The worry is Detroit's pass rush against a line that was missing Jonah Jackson at practice, and Jahmyr Gibbs, who ran for 205 yards on the Bears on Thanksgiving. The argument is how much Detroit's injuries matter: another tackle is out for the season and Brian Branch is in the concussion protocol."
   ],
   "week": [
    "Since Monday: the Lions beat the Giants 17-10, so both teams are 12-3 and Sunday's game at Soldier Field decides the NFC North. Six Bears did not practice Wednesday: Kyle Monangai, Jonah Jackson, Kyler Gordon, Jaylon Johnson, Sam Roush and Buddy Johnson. Coby Bryant practiced in full, and the Sun-Times says all signs point to the Bears activating him for his first game of the season. Detroit lost tackle Chris Hubbard for the season, and safety Brian Branch is in the concussion protocol.",
@@ -735,9 +735,140 @@
     "who": "Dimers",
     "text": "Dimers' model gives the Bears a 63.4% chance to win and projects Bears 27, Lions 23.",
     "url": "https://www.dimers.com/nfl/predictions/2026_17_chi_det"
+   },
+   {
+    "who": "ESPN FPI",
+    "text": "ESPN's FPI gives the Bears a 58% chance to win, about 1.9 points better than the Lions, per ESPN on ABC7.",
+    "url": "https://abc7news.com/post/week-17-odds-every-game-bears-early-favorites-lions/20202272/"
+   },
+   {
+    "who": "Covers",
+    "text": "Covers' computer model projects Bears 24, Lions 21, and leans Lions +5.5.",
+    "url": "https://www.covers.com/nfl/ai-predictions-week-17-2026"
+   },
+   {
+    "who": "GordStats",
+    "text": "The GordStats model projects Bears 26, Lions 25, with a 54% chance for the Bears.",
+    "url": "https://www.gordstats.com/nfl/game/401873169/"
+   },
+   {
+    "who": "Cody Williams, FanSided",
+    "text": "Picks the Bears to win and to cover 4.5. No score given.",
+    "url": "https://fansided.com/nfl/nfl-week-17-picks-and-predictions-straight-up-and-ats-lions-bears-giants-cowboys-and-more"
+   },
+   {
+    "who": "Jacey Tine, Sports Brackets",
+    "text": "Picks the Lions to win outright. No score given.",
+    "url": "https://sportsbrackets.net/2026/12/28/2026-nfl-week-17-predictions/"
    }
   ],
-  "bold": []
+  "bold": [],
+  "experts": {
+   "note": "Score predictions read Dec. 30. More come Thursday and Friday, including the Chicago papers and NFL.com. Picks with no score and the models are in the list below.",
+   "rows": [
+    {
+     "who": "Rob Maaddi",
+     "outlet": "AP Pro Picks",
+     "winner": "Bears",
+     "bears": 30,
+     "opp": 23,
+     "url": "https://sports.yahoo.com/betting/articles/pro-picks-bears-beat-lions-192558367.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Tyler Sullivan",
+     "outlet": "CBS Sports",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 21,
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-best-bets-bills-cover-monster-spread-bears-edge-lions/"
+    },
+    {
+     "who": "John Breech",
+     "outlet": "CBS Sports",
+     "winner": "Lions",
+     "bears": 24,
+     "opp": 27,
+     "url": "https://www.newsbreak.com/cbs-sports-1740733/5097226955753-nfl-week-17-picks-and-score-predictions-lions-stun-bears-in-nfc-north-title-game-jets-shock-vikings",
+     "via": "as carried by NewsBreak"
+    },
+    {
+     "who": "Steve Silverman",
+     "outlet": "ClutchPoints",
+     "winner": "Bears",
+     "bears": 28,
+     "opp": 24,
+     "url": "https://sports.yahoo.com/nfl/articles/lions-vs-bears-bold-predictions-171720763.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Tom McNeil",
+     "outlet": "VegasOdds",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 24,
+     "url": "https://www.vegasodds.com/nfl/picks/lions-vs-bears/"
+    },
+    {
+     "who": "Payton Matthews",
+     "outlet": "Sports Interaction",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 23,
+     "url": "https://news.sportsinteraction.com/nfl/story/lions-vs-bears-odds-prediction-010327-216167"
+    },
+    {
+     "who": "Tom Dutton",
+     "outlet": "Squawka",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 24,
+     "url": "https://www.squawka.com/us/nfl/nfl-news/lions-vs-bears-prediction-picks-week-17/"
+    },
+    {
+     "who": "Loot Levinson",
+     "outlet": "Predictem",
+     "winner": "Lions",
+     "bears": 24,
+     "opp": 27,
+     "url": "https://www.predictem.com/nfl/lions-at-bears-nfl-prediction-week-17-division-showdown/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "AP Pro Picks, on Yahoo Sports (Dec. 30)",
+     "url": "https://sports.yahoo.com/betting/articles/pro-picks-bears-beat-lions-192558367.html"
+    },
+    {
+     "label": "CBS Sports: Tyler Sullivan, Week 17 picks (Dec. 30)",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-best-bets-bills-cover-monster-spread-bears-edge-lions/"
+    },
+    {
+     "label": "CBS Sports: John Breech, Week 17 picks, on NewsBreak (Dec. 29)",
+     "url": "https://www.newsbreak.com/cbs-sports-1740733/5097226955753-nfl-week-17-picks-and-score-predictions-lions-stun-bears-in-nfc-north-title-game-jets-shock-vikings"
+    },
+    {
+     "label": "ClutchPoints: Lions vs. Bears bold predictions, on Yahoo Sports (Dec. 29)",
+     "url": "https://sports.yahoo.com/nfl/articles/lions-vs-bears-bold-predictions-171720763.html"
+    },
+    {
+     "label": "VegasOdds: Lions vs. Bears picks (Dec. 29)",
+     "url": "https://www.vegasodds.com/nfl/picks/lions-vs-bears/"
+    },
+    {
+     "label": "Sports Interaction: Lions vs. Bears prediction",
+     "url": "https://news.sportsinteraction.com/nfl/story/lions-vs-bears-odds-prediction-010327-216167"
+    },
+    {
+     "label": "Squawka: Lions vs. Bears prediction",
+     "url": "https://www.squawka.com/us/nfl/nfl-news/lions-vs-bears-prediction-picks-week-17/"
+    },
+    {
+     "label": "Predictem: Lions at Bears prediction (Dec. 30)",
+     "url": "https://www.predictem.com/nfl/lions-at-bears-nfl-prediction-week-17-division-showdown/"
+    }
+   ]
+  }
  },
  "coach": [
   {
@@ -1169,15 +1300,15 @@
  },
  "opinions": {
   "summary": {
-   "agree": "It was ugly, but it counts. Writers in Chicago and nationally agree the Bears won on toughness and a second-half turn to the run, with D'Andre Swift and Kyle Monangai combining for 117 yards, and that the playoff spot is what matters.",
-   "worry": "The passing game and the next week. Caleb Williams threw for 120 yards, new center Logan Jones had several high snaps, and Monangai is likely out for the Lions game with a sprained MCL.",
-   "argument": "Whether this is a true Super Bowl team. Sportsnaut's Matt Johnson says the games against Miami and Green Bay and the second half in Buffalo raise doubts. Others, like the Bleacher Report and SI writers, point to a team that keeps finding ways to win."
+   "agree": "Most writers make the Bears the pick at home. Of the first eight score predictions we read, six have the Bears, and new power rankings have them ahead of Detroit almost everywhere. Sports Illustrated's Conor Orr calls them battle-tested and thinks they reach the Super Bowl.",
+   "worry": "Detroit's pass rush against a banged-up line. The Lions lead the NFL with 3.7 sacks a game, guard Jonah Jackson missed practice Wednesday and tackle Darnell Wright was limited. Jahmyr Gibbs ran for 205 yards on the Bears on Thanksgiving.",
+   "argument": "Whether the Lions can win with their injuries. CBS Sports' John Breech picks Detroit 27-24 anyway. FanSided's Jason La Canfora keeps the Bears third but questions Ben Johnson's late change at center."
   },
   "spotlight": {
-   "who": "Jason Lieser, Chicago Sun-Times",
-   "text": "He says the Lions game is close to a playoff game, so Ben Johnson should take more risk than usual. With Monangai out, he would lean on Swift and add designed runs for Williams.",
-   "why": "Most of the week's writing looks back at Christmas. He is the one voice already laying out a plan for Detroit, and he asks the coach to change how he calls the game, not just who carries the ball.",
-   "url": "https://chicago.suntimes.com/bears/2026/12/27/problem-solving-never-stops-for-bears-coach-ben-johnson-who-now-faces-a-new-puzzle-at-running-back"
+   "who": "John Breech, CBS Sports",
+   "text": "He picks the Lions to win 27-24 at Soldier Field, one of only two score picks we read that go against the Bears. He also says he may change the pick if Jahmyr Gibbs is hobbled.",
+   "why": "Most of the week's picks have the Bears by a field goal or more. He is one of two writers we read who pick Detroit, and the only one who says what would change his mind.",
+   "url": "https://www.newsbreak.com/cbs-sports-1740733/5097226955753-nfl-week-17-picks-and-score-predictions-lions-stun-bears-in-nfc-north-title-game-jets-shock-vikings"
   },
   "interesting": [
    {
@@ -1191,6 +1322,26 @@
   ],
   "national": [
    {
+    "who": "Conor Orr, Sports Illustrated",
+    "text": "Moves the Bears up to third and calls them hardened and battle-tested. He points out they lead the league in wins over last year's playoff teams.",
+    "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+   },
+   {
+    "who": "Nick Shook, NFL.com",
+    "text": "Has the Bears second, behind only the Bills, and credits the team's culture for the win over Green Bay.",
+    "url": "https://www.nfl.com/news/nfl-power-rankings-week-17-2026-nfl-season"
+   },
+   {
+    "who": "Jason La Canfora, FanSided",
+    "text": "Keeps the Bears third but says the Christmas win was closer than it had to be, and questions the late change at center.",
+    "url": "https://fansided.com/nfl/nfl-power-rankings-entering-week-17-bears-bills-chiefs-among-the-8-real-super-bowl-contenders"
+   },
+   {
+    "who": "Rob Maaddi, AP",
+    "text": "Picks Bears 30, Lions 23 in this week's AP Pro Picks.",
+    "url": "https://sports.yahoo.com/betting/articles/pro-picks-bears-beat-lions-192558367.html"
+   },
+   {
     "who": "Courtney Cronin and Rob Demovsky, ESPN",
     "text": "Call it a wild win. Love's touchdown with 1:16 left made it 21-19, D'Marco Jackson broke up the two-point try and the Bears recovered the onside kick. ESPN Analytics gave the Packers a 5.4 percent playoff chance after the loss.",
     "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
@@ -1199,21 +1350,6 @@
     "who": "Gilberto Manzano, Sports Illustrated",
     "text": "Puts the Bears under the good of Week 16 for the toughness of their bounce-back win. Zaire Franklin's late hit on Monangai is his ugly.",
     "url": "https://www.si.com/nfl/nfl-week-16-good-bad-ugly-bears-toughness-christmas-day"
-   },
-   {
-    "who": "Anne Erickson, The Sporting News",
-    "text": "Credits one change: the Bears went back to the run in the second half. Swift and Monangai had 117 yards and two scores on 32 carries.",
-    "url": "https://sports.yahoo.com/nfl/articles/ben-johnsons-bears-made-1-014729475.html"
-   },
-   {
-    "who": "Maurice Moton, Bleacher Report",
-    "text": "Says the Bears bounced back from Buffalo and stay in the race for the North, and that the Detroit game will likely decide the division.",
-    "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
-   },
-   {
-    "who": "Matt Johnson, Sportsnaut",
-    "text": "Likes the healthier secondary and the good news on Monangai, but says the Miami and Green Bay games and the second half in Buffalo raise doubts next to the other contenders.",
-    "url": "https://sportsnaut.com/nfl/week-17-nfl-power-rankings-2026"
    }
   ],
   "chicago": [
@@ -1327,19 +1463,19 @@
   ]
  },
  "rankings": {
-  "note": "Where national outlets rank the Bears, week by week. All ten Week 16 lists are in, posted Dec. 21 to Dec. 23 after the loss in Buffalo. Eight have the Bears third and two have them fourth. Every list we could open has the 49ers first and the Bills second. The NFL.com, ProFootballTalk, CBS Sports, Sports Illustrated, Yahoo Sports and FOX Sports ranks are from their own pages, and so is Tom Brady's list. ESPN's is from a copy on ABC7's site and USA Today's from a syndicated copy. The Athletic's is as listed by Bears Wire and Windy City Gridiron; we could not open that page ourselves. Read Thursday, Dec. 24.",
+  "note": "Where national outlets rank the Bears, week by week. The Week 17 lists came out Dec. 28 to Dec. 30, after the Christmas win over the Packers. Nine have the Bears third and NFL.com has them second. Every list in the table that we read ourselves has the Lions fourth. The Yahoo Sports, ESPN, ProFootballTalk, NFL.com, CBS Sports, FOX Sports and Sports Illustrated ranks are from their own pages, and so is Tom Brady's list. The Athletic's and USA Today's are as listed in an SB Nation roundup on Yahoo Sports; we could not open those pages ourselves. Read Wednesday, Dec. 30.",
   "headers": [
    "Outlet",
-   "This week (Wk 16)",
-   "Last week (Wk 15)",
+   "This week (Wk 17)",
+   "Last week (Wk 16)",
    "Change"
   ],
   "rows": [
    [
     "Yahoo Sports",
     "3",
-    "2",
-    "Down 1"
+    "3",
+    "No change"
    ],
    [
     "ESPN",
@@ -1350,20 +1486,20 @@
    [
     "ProFootballTalk",
     "3",
-    "2",
-    "Down 1"
-   ],
-   [
-    "NFL.com",
-    "3",
     "3",
     "No change"
    ],
    [
-    "CBS Sports",
-    "4",
+    "NFL.com",
     "2",
-    "Down 2"
+    "3",
+    "Up 1"
+   ],
+   [
+    "CBS Sports",
+    "3",
+    "4",
+    "Up 1"
    ],
    [
     "The Athletic",
@@ -1374,30 +1510,82 @@
    [
     "FOX Sports (Ralph Vacchiano)",
     "3",
-    "2",
-    "Down 1"
+    "3",
+    "No change"
    ],
    [
     "Sports Illustrated",
-    "4",
     "3",
-    "Down 1"
+    "4",
+    "Up 1"
    ],
    [
     "USA Today",
     "3",
-    "2",
-    "Down 1"
+    "3",
+    "No change"
    ],
    [
     "Tom Brady, FOX Sports",
     "3",
-    "2",
-    "Down 1"
+    "3",
+    "No change"
    ]
   ],
-  "after": "NFL.com's Nick Shook kept the Bears third and wrote that a close road loss to the No. 2 team did not earn a drop. CBS Sports' Pete Prisco dropped them to fourth and pointed to all the injuries on defense. Sports Illustrated's Conor Orr also has them fourth, behind the Lions, and called the secondary a real worry. ProFootballTalk's Mike Florio dropped them to third and noted they went from division leader to a possible wild card in one week. ESPN kept them third and named left tackle as the top need for next season. The Athletic kept them third and named secondary help as the Bears' holiday wish, per Bears Wire. Tom Brady ranks only ten teams and names each list for the week just played, so his Week 15 list sits in the Week 16 column. It has the 49ers first, the Bills second and the Bears third, down one. He praised Caleb Williams and said he does not think the Bears are going anywhere. The video below is his Week 15 list. Earlier in the week, The Sporting News and the Arizona Republic had the Bears third and Bleacher Report's experts had them fourth. Two early Week 17 lists were out Monday: Bleacher Report has the Bears fourth again, and Sportsnaut dropped them from third to fourth. The rest come Tuesday and Wednesday.",
+  "after": "NFL.com's Nick Shook moved the Bears up to second, behind the Bills, and credited the team's culture for the win over Green Bay. CBS Sports' Pete Prisco and Sports Illustrated's Conor Orr both moved them up from fourth to third. Orr called them battle-tested and thinks they reach the Super Bowl. ProFootballTalk's Mike Florio kept them third and noted the division comes down to Sunday. ESPN kept them third and named Dillon Thieneman as their best rookie. Yahoo Sports' Frank Schwab kept them third. Tom Brady ranks only ten teams and names each list for the week just played, so his Week 16 list sits in the Week 17 column. He has the Bills first, the 49ers second, the Bears third and the Lions fourth, and said the Bears got their revenge on Green Bay even though Caleb Williams did not have his best day. The video below is his Week 16 list. Other Week 17 lists: Bleacher Report has the Bears fourth, behind the Lions, and Sportsnaut, ClutchPoints, FanSided and theScore have them third.",
   "sources": [
+   {
+    "label": "Yahoo Sports: Frank Schwab's Week 17 power rankings",
+    "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-17-one-ugly-loss-for-49ers-doesnt-change-their-status-atop-the-league-044308577.html"
+   },
+   {
+    "label": "ESPN: Week 17 power rankings",
+    "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+   },
+   {
+    "label": "ProFootballTalk, Week 17",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+   },
+   {
+    "label": "NFL.com: Nick Shook's Week 17 power rankings",
+    "url": "https://www.nfl.com/news/nfl-power-rankings-week-17-2026-nfl-season"
+   },
+   {
+    "label": "CBS Sports: Pete Prisco's Week 17 power rankings",
+    "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+   },
+   {
+    "label": "FOX Sports: Ralph Vacchiano's Week 17 power rankings",
+    "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+   },
+   {
+    "label": "Sports Illustrated: Conor Orr's Week 17 power rankings",
+    "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+   },
+   {
+    "label": "FOX Sports: Tom Brady's Week 16 power rankings (Dec. 30)",
+    "url": "https://www.foxsports.com/stories/nfl/tom-bradys-nfl-power-rankings-bills-49ers-bears-lions-jaguars-chiefs-seahawks"
+   },
+   {
+    "label": "Windy City Gridiron, on Yahoo Sports: Week 17 power rankings roundup (The Athletic and USA Today ranks)",
+    "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-week-17-power-003915004.html"
+   },
+   {
+    "label": "Athlon Sports, on Yahoo Sports: Week 17 power rankings roundup",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-power-rankings-roundup-week-170000753.html"
+   },
+   {
+    "label": "ClutchPoints: Week 17 power rankings",
+    "url": "https://clutchpoints.com/nfl/nfl-stories/clutchpoints-nfl-power-rankings-week-17-two-horse-race-nfc-north-title"
+   },
+   {
+    "label": "FanSided: Week 17 power rankings",
+    "url": "https://fansided.com/nfl/nfl-power-rankings-entering-week-17-bears-bills-chiefs-among-the-8-real-super-bowl-contenders"
+   },
+   {
+    "label": "theScore: Week 17 power rankings",
+    "url": "https://www.thescore.com/nfl/news/3694237/nfl-power-rankings-week-17-every-teams-signature-win"
+   },
    {
     "label": "NFL.com: Nick Shook's Week 16 power rankings",
     "url": "https://www.nfl.com/news/nfl-power-rankings-week-16-2026-nfl-season"
@@ -1581,10 +1769,10 @@
   ],
   "video": {
    "heading": "Watch: Tom Brady's power rankings",
-   "title": "Tom Brady's Week 15 NFL Power Rankings",
+   "title": "Tom Brady's Week 16 NFL Power Rankings",
    "channel": "FOX Sports",
-   "url": "https://www.youtube.com/watch?v=mR-Bo2JD79c",
-   "note": "His top ten going into Week 16, posted Wednesday, Dec. 23. 6 minutes, 547,962 views on Dec. 24."
+   "url": "https://www.youtube.com/watch?v=7is38PRzY1g",
+   "note": "His top ten going into Week 17, posted Wednesday, Dec. 30. 9 minutes, 25,362 views on Dec. 30."
   }
  },
  "nerd": {
@@ -1708,11 +1896,11 @@
    "link_text": "Bears.com"
   }
  ],
- "question": "Lions at Soldier Field on Sunday, and the NFC North could be on the line. What's your score? Reply to this email.",
+ "question": "Who's your game ball pick for Sunday, the one Bear who wins it against the Lions? Reply to this email.",
  "archive": [
   [
    "2026-12-30",
-   "Wed Dec 30: Six Bears missed practice Wednesday. Coby Bryant could make his debut Sunday.",
+   "Wed Dec 30: Sunday decides the North. Coby Bryant could finally play.",
    "Week 17 vs Lions"
   ],
   [
@@ -2142,7 +2330,8 @@
    13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "series": {
    "Yahoo": [
@@ -2156,6 +2345,7 @@
     3,
     2,
     2,
+    3,
     3
    ],
    "ESPN": [
@@ -2168,6 +2358,7 @@
     4,
     3,
     2,
+    3,
     3,
     3
    ],
@@ -2182,6 +2373,7 @@
     3,
     2,
     2,
+    3,
     3
    ],
    "NFL.com": [
@@ -2195,7 +2387,8 @@
     4,
     2,
     3,
-    3
+    3,
+    2
    ],
    "Tom Brady": [
     null,
@@ -2208,6 +2401,7 @@
     1,
     1,
     2,
+    3,
     3
    ]
   }
@@ -2780,27 +2974,27 @@
    },
    {
     "label": "Win the NFC North",
-    "pct": 46.8,
-    "odds": "+114",
-    "src": "ESPN's FPI, Dec. 26, per Bleacher Nation (odds converted). The Athletic's model has 55% and FTN has 47.8%, same article. A to Z Sports' model has 64% as of Dec. 27."
+    "pct": 52,
+    "odds": "-108",
+    "src": "ESPN's FPI, Dec. 29, per Bears On SI (odds converted; the Lions are at 42%). Sportsbooks have the Bears favored: -215 at DraftKings and -250 at FanDuel, Dec. 29. A to Z Sports' model has 61% as of Dec. 28."
    },
    {
     "label": "Get the NFC's No. 1 seed",
-    "pct": 3,
-    "odds": "+3233",
-    "src": "ESPN's FPI, Dec. 28, after the 49ers' loss, per Bears On SI (odds converted). The Athletic had 4% and FTN 2.3% on Dec. 26, per Bleacher Nation."
+    "pct": 2,
+    "odds": "+4900",
+    "src": "ESPN's FPI, Dec. 29, per Bears On SI (odds converted). The Athletic's playoff simulator has 9%, per Bleacher Nation, and A to Z Sports has 8%. The 49ers lead the Bears by one game with two to play."
    },
    {
     "label": "Win the NFC",
-    "pct": 11.2,
-    "odds": "+793",
-    "src": "ESPN's FPI chance to reach the Super Bowl, Dec. 26, per Bleacher Nation (odds converted). FTN has 13.9%. No sportsbook price found."
+    "pct": 18.9,
+    "odds": "+430",
+    "src": "DraftKings, Dec. 29, per Bear Goggles On (chance converted from the price)."
    },
    {
     "label": "Win the Super Bowl",
-    "pct": 5.0,
-    "odds": "+1900",
-    "src": "ESPN's FPI, Dec. 26, per Bleacher Nation (odds converted). FTN has 7.6%. No sportsbook price found."
+    "pct": 10.7,
+    "odds": "+830",
+    "src": "DraftKings, Dec. 29, per Bear Goggles On (chance converted from the price). FanDuel has +850, per FOX Sports (Dec. 30). A to Z Sports' model has 10% as of Dec. 28."
    }
   ],
   "trend": [
@@ -2858,9 +3052,14 @@
     "label": "Dec 26",
     "playoff": 100,
     "division": 46.8
+   },
+   {
+    "label": "Dec 29",
+    "playoff": 100,
+    "division": 52
    }
   ],
-  "trend_note": "Oct. 16 and Nov. 12 from ESPN's FPI; Nov. 24, Nov. 27 and Dec. 1 from Next Gen Stats on NFL.com; Dec. 7 from ESPN's FPI, as reported by Bears On SI. Dec. 9 from ESPN Analytics, as reported by Athlon Sports. Dec. 17 from ESPN's FPI, as reported by Bleacher Nation, read before Thursday night's game. Different models, so read the trend, not the exact step. Dec. 21: the division chance from ESPN's FPI, per Bleacher Nation; the playoff chance is greater than 99% per The Athletic and NFL.com. Dec. 22: ESPN Analytics, per Bears On SI (playoff chance greater than 99%).",
+  "trend_note": "Oct. 16 and Nov. 12 from ESPN's FPI; Nov. 24, Nov. 27 and Dec. 1 from Next Gen Stats on NFL.com; Dec. 7 from ESPN's FPI, as reported by Bears On SI. Dec. 9 from ESPN Analytics, as reported by Athlon Sports. Dec. 17 from ESPN's FPI, as reported by Bleacher Nation, read before Thursday night's game. Different models, so read the trend, not the exact step. Dec. 21: the division chance from ESPN's FPI, per Bleacher Nation; the playoff chance is greater than 99% per The Athletic and NFL.com. Dec. 22: ESPN Analytics, per Bears On SI (playoff chance greater than 99%). Dec. 29: ESPN's FPI, per Bears On SI; the playoff spot is clinched.",
   "divisions": [
    {
     "name": "NFC North",
@@ -3097,6 +3296,30 @@
   "note": "All lists are DraftKings prices from ESPN's odds story updated Monday, Dec. 22, at 2 PM ET. On that page the Bears were +450 to win the NFC and +115 to win the North, with the Lions +134 and the Vikings +475. Each price shows the percent chance it implies. Sportsbook prices include a house cut, so each list adds up to more than 100%.",
   "sources": [
    {
+    "label": "Bears On SI, on Yahoo Sports: updated NFC North and No. 1 seed chances (Dec. 29)",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-updated-nfc-north-no-173139282.html"
+   },
+   {
+    "label": "FanDuel Research: NFC North odds update (Dec. 29)",
+    "url": "https://www.fanduel.com/research/nfc-north-odds-update-bears-lions-dec-29"
+   },
+   {
+    "label": "Bear Goggles On: Bears Super Bowl chances and DraftKings odds (Dec. 29)",
+    "url": "https://beargoggleson.com/bears-super-bowl-chances-breaking-down-most-realistic-scenarios-after-week-16"
+   },
+   {
+    "label": "FOX Sports, as carried by 99.9 FM: updated Super Bowl odds (Dec. 30)",
+    "url": "https://www.jammin999fm.com/2026/12/30/updated-super-bowl-odds-before-week-17-who-to-buy-who-to-sell-and-what-week-16-changed/"
+   },
+   {
+    "label": "Bleacher Nation: Bears notes, The Athletic simulator (Dec. 29)",
+    "url": "https://www.bleachernation.com/bears/2026/12/29/bears-notes-dec-29-2026/"
+   },
+   {
+    "label": "A to Z Sports: NFL playoff predictor, Bears (Dec. 28)",
+    "url": "https://atozsports.com/nfl-playoff-predictor/teams/bears/"
+   },
+   {
     "label": "Bleacher Nation: Updated NFC playoff picture (Dec. 26)",
     "url": "https://www.bleachernation.com/bears/2026/12/26/bears-playoff-odds-update/"
    },
@@ -3240,27 +3463,31 @@
  ],
  "teasers": [
   {
-   "text": "The fan play-by-play: how the crowd lived the Franklin play and the onside kick.",
-   "tab": "pulse"
-  },
-  {
-   "text": "Around the North: the Commanders knocked the Vikings out of the division race, and the Chiefs beat the 49ers.",
-   "tab": "today"
-  },
-  {
-   "text": "Kyle Monangai has a sprained MCL, with no ACL or meniscus damage, and could be back for the playoffs.",
+   "text": "Six Bears missed practice Wednesday, and Coby Bryant practiced in full. He could play his first game of the season Sunday.",
    "tab": "injuries"
   },
   {
-   "text": "Lions week is up on the Game tab: their strengths, weaknesses and injuries. Aidan Hutchinson and Penei Sewell are on injured reserve.",
+   "text": "In case you missed it: the 21-19 Christmas win over the Packers put the Bears in the playoffs.",
+   "tab": "today"
+  },
+  {
+   "text": "The first expert picks are in: 6 of 8 score predictions have the Bears, and the average is Bears 27, Lions 24.",
    "tab": "next-game"
+  },
+  {
+   "text": "New power rankings: nine of ten have the Bears third, and NFL.com moved them up to second.",
+   "tab": "stats"
+  },
+  {
+   "text": "Send your score guess for Sunday to the Huddle. Most fans we heard from want the win, not a softer playoff path. It's free.",
+   "tab": "huddle"
   },
   {
    "text": "New on the site: put Lakefront Gridiron on your phone's home screen. Tap Add to home screen at the top of the page.",
    "tab": "today"
   }
  ],
- "updated_label": "Wed Dec 30, 3:48 PM ET",
+ "updated_label": "Wed Dec 30, 6:00 PM ET",
  "kickoff_iso": "2027-01-03T16:25:00-05:00",
  "leaders": {
   "rows": [
@@ -3410,10 +3637,14 @@
  },
  "slobby": {
   "title": "Slobby's corner",
-  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Tuesday he posted NFC North Week 16 Reactions, with the Bears and Lions setting up a title showdown, 9 minutes. Week 16, Christmas with the Enemy, has the four families at Slobby's Christmas party in Chicago, per its description.",
-  "url": "https://www.youtube.com/watch?v=NA8M127moHA",
+  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Wednesday he posted Part 1 of Week 17, Bears vs. Lions: Battle for the North, 8 minutes. On Tuesday came NFC North Week 16 Reactions, with the Bears and Lions setting up a title showdown.",
+  "url": "https://www.youtube.com/watch?v=fAxcFaAacu4",
   "link_text": "Watch the video",
   "buttons": [
+   {
+    "text": "New: Bears vs. Lions, Battle for the North: The Four Families, Week 17, Part 1 (8 min)",
+    "url": "https://www.youtube.com/watch?v=fAxcFaAacu4"
+   },
    {
     "text": "New: NFC North Week 16 Reactions, Bears & Lions Set Up a Title Showdown (9 min)",
     "url": "https://www.youtube.com/watch?v=NA8M127moHA"
@@ -3421,10 +3652,6 @@
    {
     "text": "New: The Four Families, Week 16: Christmas with the Enemy (11 min)",
     "url": "https://www.youtube.com/watch?v=1NQPe42uGEk"
-   },
-   {
-    "text": "New: Every NFL Team Reacts to Week 16 (3 min)",
-    "url": "https://www.youtube.com/watch?v=DcgPtCOeysw"
    }
   ],
   "sources": [
@@ -3677,10 +3904,17 @@
   "items": [
    {
     "day": "Wednesday, Dec 30: Lions week",
+    "title": "Caleb Williams on preparing for the Lions defense",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=_1148LIY6uw",
+    "note": "Quarterback. 11 minutes, posted Wednesday evening."
+   },
+   {
+    "day": "Wednesday, Dec 30: Lions week",
     "title": "Ben Johnson lauds players and support staff for helping the Bears stay focused",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=Lt72pbcZ6ug",
-    "note": "Head coach. 11 minutes, about 6,400 views."
+    "note": "Head coach. 11 minutes, about 16,000 views."
    },
    {
     "day": "Tuesday, Dec 29: Lions week",
@@ -3828,11 +4062,11 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together this week from 774 Bears fan comments and 127 Lions fan comments, out of 1,814 comments we read under 48 videos from Monday to Wednesday, Dec. 28 to 30, through 3:45 PM ET Wednesday. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together this week from 826 Bears fan comments and 151 Lions fan comments, out of 2,044 comments we read under 55 videos from Monday to Wednesday, Dec. 28 to 30, through 5:30 PM ET Wednesday. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "we so good we win doing nothing sometimes, it happens",
-   "who": "A Bears fan, after Micah Parsons said the Bears did nothing to win on Christmas",
-   "url": "https://www.youtube.com/watch?v=Yar6TdSWO_8",
+   "text": "Man where did that regression energy go for my Bears?",
+   "who": "A Bears fan in the comments on The Paul Farrington Show",
+   "url": "https://www.youtube.com/watch?v=lPxiPIobE7s",
    "link_text": "See it on YouTube"
   },
   "bears": {
@@ -3962,25 +4196,25 @@
    },
    {
     "day": "Wed, Dec 30",
-    "line": "Confident. Fans expect to win Sunday and do not want to hear about losing for a better matchup. About a third of these came under two videos that asked fans to cheer.",
-    "n": 245,
-    "pos": 211,
-    "neg": 10,
-    "mixed": 24
+    "line": "Confident. Fans expect to win Sunday and do not want to hear about losing for a better matchup. About a third of the afternoon's comments came under two videos that asked fans to cheer.",
+    "n": 297,
+    "pos": 254,
+    "neg": 13,
+    "mixed": 30
    }
   ],
   "words": [
    {
     "w": "the Lions",
-    "n": 148
-   },
-   {
-    "w": "Zaire Franklin",
-    "n": 138
+    "n": 200
    },
    {
     "w": "the Packers",
-    "n": 126
+    "n": 161
+   },
+   {
+    "w": "Zaire Franklin",
+    "n": 141
    },
    {
     "w": "Kyle Monangai",
@@ -3988,22 +4222,22 @@
    },
    {
     "w": "Caleb Williams",
-    "n": 88
+    "n": 100
+   },
+   {
+    "w": "the refs",
+    "n": 67
    },
    {
     "w": "Ben Johnson",
     "n": 64
    },
    {
-    "w": "the refs",
-    "n": 62
-   },
-   {
     "w": "Matt Milano",
-    "n": 48
+    "n": 50
    }
   ],
-  "words_note": "Counted across the 1,814 comments read this game week.",
+  "words_note": "Counted across the 2,044 comments read this game week.",
   "sources": [
    {
     "label": "Comments under Ben Johnson's and Caleb Williams' press conferences (Bears)",
@@ -4048,6 +4282,18 @@
    {
     "label": "Comments under Lions Talk and The NFL Guys videos (Dec. 30)",
     "url": "https://www.youtube.com/watch?v=rR2VbNckWQo"
+   },
+   {
+    "label": "Hoge & Jahns with Stacey Dales (YouTube, Dec. 30)",
+    "url": "https://www.youtube.com/watch?v=l_FYT-u8cW8"
+   },
+   {
+    "label": "Richard Sherman picks Lions vs. Bears (YouTube, Dec. 29)",
+    "url": "https://www.youtube.com/watch?v=IN23_EJsH08"
+   },
+   {
+    "label": "The Paul Farrington Show (YouTube, Dec. 30)",
+    "url": "https://www.youtube.com/watch?v=lPxiPIobE7s"
    }
   ]
  },
@@ -4269,9 +4515,9 @@
    "fan_pulse.opp.themes|02b3667af6",
    "fan_pulse.opp.themes|7029396ff0",
    "fan_pulse.opp.themes|e09ddfabfb",
-   "fan_pulse.quote|d6bafc03a4",
+   "fan_pulse.quote|afd5cf2170",
    "fan_pulse.trend|2d22d0a38a",
-   "fan_pulse.trend|5087f84e2d",
+   "fan_pulse.trend|3bc44b2ec7",
    "fans.posts.items|72687714ca",
    "fans.posts.items|7f817d16ea",
    "fans.posts.items|a906313024",
@@ -4296,6 +4542,14 @@
    "ir.rows|0ac1b1ec0f",
    "ir.rows|336c87141e",
    "next_game.analysis|a0a53ae267",
+   "next_game.experts.rows|112cc4c68d",
+   "next_game.experts.rows|15dbc0488f",
+   "next_game.experts.rows|1b40c51e1a",
+   "next_game.experts.rows|3316bd7236",
+   "next_game.experts.rows|4100de8956",
+   "next_game.experts.rows|c7e84ed99d",
+   "next_game.experts.rows|d1759b3274",
+   "next_game.experts.rows|d7dcc87d27",
    "next_game.line|65b5efc364",
    "next_game.line|6ed63c95e0",
    "next_game.line|aefdc30a21",
@@ -4305,19 +4559,33 @@
    "next_game.opp_injuries.rows|b169948e10",
    "next_game.opp_injuries.rows|cfe9e755cd",
    "next_game.opp_injuries.rows|d6da8a59c1",
+   "next_game.picks|092180fb00",
+   "next_game.picks|25026931da",
+   "next_game.picks|6a324fada7",
+   "next_game.picks|d8e40142ce",
+   "next_game.picks|dd1fc7e118",
    "next_game.scouting|58388693cf",
    "next_game.snapshot|39e220d361",
    "next_game.snapshot|53eedd0726",
    "next_game.watch|266b6e94bd",
    "next_game.watch|74a243f41d",
    "next_game.watch|7ce30b6cd1",
+   "odds.bears|2d508ed22d",
+   "opinions.national|3abf4cf147",
+   "opinions.national|5b128e8862",
+   "opinions.national|6eb7591510",
+   "opinions.national|9243d0890c",
+   "opinions.spotlight|45ac7babec",
+   "opinions.summary|af3b8e1e05",
+   "overview.consensus|02f8a08f45",
    "overview.needs|2e5cd9115e",
    "overview.needs|313457cabd",
    "overview.needs|cb9e9e50dc",
    "overview.week|75616a6e07",
-   "pressers.items|1dcc596bda",
    "pressers.items|6bceac5b57",
    "pressers.items|930e9b2976",
+   "pressers.items|94886d915e",
+   "pressers.items|d185e837c3",
    "quick_hits|30cabb132c",
    "quick_hits|406fa0efff",
    "quick_hits|414768880a",
@@ -4326,10 +4594,18 @@
    "quick_hits|6a977a607c",
    "quick_hits|72fda6f825",
    "quick_hits|de480f7726",
+   "rankings.rows|0923de5d4c",
+   "rankings.rows|410134f3e2",
+   "rankings.rows|51a5f7609a",
+   "rankings.rows|568a3333e5",
+   "rankings.rows|870c11a7bf",
+   "rankings.rows|8a6335f1bc",
+   "rankings.rows|901afcc704",
+   "rankings.rows|95cce5a772",
    "rooting.rows|1d96f3d2bf",
    "roster.items|964e0ae31f",
    "roster.items|a5548e8eb2",
-   "slobby|95a3e320dc",
+   "slobby|142c69c9a7",
    "standings.division|565ebb6a90",
    "standings.nfc|75a174628e",
    "week_picks|78d40b5bea",

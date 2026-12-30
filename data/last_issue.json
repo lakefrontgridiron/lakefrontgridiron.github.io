@@ -1,132 +1,100 @@
 {
- "date": "2026-12-28",
- "date_label": "Monday, December 28, 2026",
- "issue": 20,
+ "date": "2026-12-30",
+ "date_label": "Wednesday, December 30, 2026",
+ "issue": 21,
  "week_label": "Week 17: Lions week",
- "headline": "Bears 21, Packers 19. The Bears are in the playoffs, and Sunday can decide the North.",
- "dek": "D'Andre Swift tied a team record with his 14th rushing touchdown, and two safeties picked off Jordan Love. Kyle Monangai has a sprained MCL. If the Lions beat the Giants tonight, Sunday's winner at Soldier Field takes the NFC North.",
+ "headline": "Sunday decides the North. Coby Bryant could finally play.",
+ "dek": "The Bears and Lions are both 12-3, and the winner at Soldier Field on Sunday takes the NFC North. The line is Bears by 5.5, per ESPN.",
  "scoreboard": {
   "label": "Final at Soldier Field, Christmas Day",
   "us": "Bears 21",
   "them": "Packers 19",
   "record": "12-3",
-  "division": "1st, NFC North (a half game ahead of the Lions, 11-3)",
+  "division": "1st, NFC North (tied with the Lions at 12-3; the Bears won the first meeting)",
   "seed": "No. 2 (one game behind the 49ers)",
   "streak": "Won 1",
   "next": {
-   "text": "The Lions at Soldier Field, Sunday, Jan. 3, 4:25 PM ET on FOX. Early lines have the Bears favored by about 4."
+   "text": "The Lions at Soldier Field, Sunday, Jan. 3, 4:25 PM ET on FOX. The winner takes the NFC North. Bears by 5.5, per ESPN."
   }
  },
  "overview": {
   "consensus": [
-   "It was ugly, and it counts. Writers in Chicago and nationally agree the Bears won on toughness and a second-half turn to the run, and that the playoff spot is what matters. The worry is a passing game that managed 120 yards, a new center still settling in, and Kyle Monangai likely missing the Lions game. The argument is whether this is a real Super Bowl team or one that keeps getting away with it."
+   "The pick is the Bears, at home, but not by much. Most of the first score predictions and almost every new power ranking have them ahead of Detroit, and the line has moved to Bears by 5.5. The worry is Detroit's pass rush against a line that was missing Jonah Jackson at practice, and Jahmyr Gibbs, who ran for 205 yards on the Bears on Thanksgiving. The argument is how much Detroit's injuries matter: another tackle is out for the season and Brian Branch is in the concussion protocol."
   ],
   "week": [
-   "The Bears beat the Packers 21-19 on Christmas and clinched a playoff spot for the second straight season. D'Andre Swift ran for two touchdowns and tied Walter Payton and Gale Sayers for the team record with 14 rushing scores in a season. Dillon Thieneman and Cam Lewis both came back from injuries and intercepted Jordan Love, and the Packers ran for 33 yards. Green Bay scored with 1:16 left, D'Marco Jackson broke up the two-point try, and T.J. Edwards recovered the onside kick. The cost was Monangai, who has a sprained MCL after Zaire Franklin twisted his leg after a play. There was no flag, and the league is reviewing it. Around the North: the Commanders beat the Vikings 17-10, so Minnesota can no longer win the division, and the Chiefs beat the 49ers 20-9.",
-   "Where it leaves them: 12-3, a half game ahead of Detroit, one game behind San Francisco for the No. 1 seed with two to play. If the Lions beat the Giants tonight, Sunday's game at Soldier Field decides the North. If the Giants win, the Bears could take the division even with a loss Sunday, by beating the Vikings while the Lions lose at Green Bay, per Bears.com. Early lines have the Bears favored by about 4."
+   "Since Monday: the Lions beat the Giants 17-10, so both teams are 12-3 and Sunday's game at Soldier Field decides the NFC North. Six Bears did not practice Wednesday: Kyle Monangai, Jonah Jackson, Kyler Gordon, Jaylon Johnson, Sam Roush and Buddy Johnson. Coby Bryant practiced in full, and the Sun-Times says all signs point to the Bears activating him for his first game of the season. Detroit lost tackle Chris Hubbard for the season, and safety Brian Branch is in the concussion protocol.",
+   "Where it leaves them: 12-3, level with Detroit but ahead on the Thanksgiving win, and one game behind San Francisco for the No. 1 seed with two to play. Win Sunday and the North is theirs. The line has moved to Bears by 5.5, per ESPN."
   ],
   "needs": [
    {
-    "title": "Win the deep ball.",
-    "text": "ESPN counts 26 completions of 30-plus yards allowed by the Bears, tied for the most in the league, and the Packers throw for 263.9 yards a game, second in the NFL. Thieneman is cleared to play, per ESPN's Adam Schefter. Bryant is out."
+    "title": "Stop Gibbs.",
+    "text": "Jahmyr Gibbs ran for 205 yards and 3 touchdowns on the Bears on Thanksgiving. The Bears allow 4.7 yards a carry, 29th. He has a bruised hip and says he will play, per NBC Sports."
    },
    {
-    "title": "Run at the weak spot.",
-    "text": "The Bears run for 135.0 yards a game, sixth. Green Bay allows 129.8, 27th, per TeamRankings."
+    "title": "Keep Caleb upright.",
+    "text": "Detroit leads the NFL with 3.7 sacks a game. Guard Jonah Jackson missed practice Wednesday with a back injury, and tackle Darnell Wright was limited with one."
    },
    {
-    "title": "Keep the pocket clean.",
-    "text": "Buffalo's five sacks were the most anyone has had against the Bears this season. Micah Parsons is back for Green Bay after missing the October game."
+    "title": "Throw on them.",
+    "text": "Detroit allows 237.5 passing yards a game, 28th. Caleb Williams threw for 345 yards there in November."
    }
   ],
   "sources": [
    {
-    "label": "Bears.com: injury update and roster moves (Dec. 24)",
-    "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
+    "label": "Sun-Times: six Bears miss practice (Dec. 30)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/30/bears-report-6-players-miss-practice"
    },
    {
-    "label": "Acme Packing Company: Thieneman passes the concussion protocol, per ESPN's Adam Schefter (Dec. 24)",
-    "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
+    "label": "Shaw Local: Wednesday's Bears injury report (Dec. 30)",
+    "url": "https://www.shawlocal.com/bears/2026/12/30/chicago-bears-injury-report-jonah-jackson-misses-practice-ahead-of-lions-game/"
    },
    {
-    "label": "Bears On SI: Bryant and Scott downgraded to out (Dec. 24)",
-    "url": "https://www.si.com/nfl/bears/onsi/bears-confirm-week-16-statuses-coby-bryant-c-j-gardner-johnson-roster-moves"
+    "label": "Lions On SI: Miller, Hubbard and Cochran (Dec. 29)",
+    "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-injury-updates-blake-miller-chris-hubbard-devin-cochran"
    },
    {
-    "label": "Chicago Sun-Times: Bills rally to beat Bears 34-28",
-    "url": "https://chicago.suntimes.com/bears/2026/12/19/bears-bills-caleb-williams-lead-halft-ime-score-14-9-nfl-dj-moore"
+    "label": "Yahoo Sports: Dan Campbell on Branch, Miller and Cochran (Dec. 30)",
+    "url": "https://sports.yahoo.com/nfl/articles/brian-branch-injury-status-lions-195628560.html"
    },
    {
-    "label": "Shaw Local: 5 big takeaways from the loss",
-    "url": "https://www.shawlocal.com/bears/2026/12/20/5-big-takeaways-from-chicago-bears-34-28-loss-to-the-buffalo-bills/"
+    "label": "NBC Sports: Gibbs says he will play (Dec. 29)",
+    "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/gibbs-says-he-has-bone-bruise-will-play-week-17"
+   },
+   {
+    "label": "ESPN: Week 17 odds (Dec. 30)",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
    },
    {
     "label": "Bears.com: playoff scenarios and standings (Dec. 20)",
     "url": "https://chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
    },
    {
-    "label": "Chicago Sun-Times: sticking points after the loss",
-    "url": "https://chicago.suntimes.com/bears/2026/12/20/sticking-points-linger-for-bears-coming-out-of-34-28-loss-to-bills-with-playoffs-on-horizon"
-   },
-   {
-    "label": "FOX Sports: Bears vs. Bills live updates",
-    "url": "https://www.foxsports.com/live-blog/nfl/bears-vs-bills-live-updates-score"
-   },
-   {
-    "label": "Yahoo Sports: Bills' five sacks, the most against Chicago this season",
-    "url": "https://sports.yahoo.com/nfl/articles/4-takeaways-bills-34-28-191500574.html"
-   },
-   {
-    "label": "Yahoo Sports: Ben Johnson's injury updates",
-    "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-injury-updates-coby-223000685.html"
-   },
-   {
-    "label": "Sports Mockery: the Bears hope Coby Bryant can play",
-    "url": "https://www.sportsmockery.com/chicago-bears/ben-johnson-confirms-the-cavalry-is-on-the-way-for-the-bears-d-and-why-its-crucial/"
-   },
-   {
-    "label": "A to Z Sports: the center spot and the blitz rate (Dec. 17)",
-    "url": "https://atozsports.com/nfl/bears-offensive-problems-center-garrett-bradbury-logan-jones-ben-johnson-press-taylor/"
-   },
-   {
-    "label": "WGN: Bears postgame",
-    "url": "https://wgntv.com/sports/buffalo-bills-beat-chicago-bears/"
-   },
-   {
-    "label": "Heavy: Gardner-Johnson can fill in at safety or the slot",
-    "url": "https://heavy.com/sports/nfl/chicago-bears/kyler-gordon-injury-packers-christmas-nfl-news/"
-   },
-   {
-    "label": "ESPN (AP): Bills 34, Bears 28 recap",
-    "url": "https://www.espn.com/nfl/recap/_/gameId/401873126"
-   },
-   {
-    "label": "ESPN: Bears expected to bring back C.J. Gardner-Johnson",
-    "url": "https://www.espn.com/nfl/story/_/id/50841140/bears-expected-bring-back-cj-gardner-johnson"
-   },
-   {
-    "label": "Shaw Local: what Ben Johnson said Sunday",
-    "url": "https://www.shawlocal.com/bears/2026/12/20/what-chicago-bears-head-coach-ben-johnson-said-sunday-after-losing-to-the-bills/"
-   },
-   {
-    "label": "ProFootballTalk: Bears sign C.J. Gardner-Johnson to practice squad",
-    "url": "https://nbcsports.com/nfl/profootballtalk/rumor-mill/news/bears-sign-c-j-gardner-johnson-to-practice-squad"
-   },
-   {
     "label": "Bears.com: playoff scenarios and standings",
     "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
    },
    {
-    "label": "Chicago Sun-Times: who will be kings of the North",
-    "url": "https://chicago.suntimes.com/bears/2026/12/21/bears-vikings-lions-packers-nfc-north-breaking-down-who-will-be-kings-division-winner-nfl"
+    "label": "ESPN: Lions 17, Giants 10 (Dec. 29)",
+    "url": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants"
    },
    {
-    "label": "Bears On SI: Week 16 playoff clinching scenarios",
-    "url": "https://www.si.com/nfl/bears/onsi/bears-week-16-playoff-clinching-scenarios"
+    "label": "ProFootballTalk: Ben Johnson \"not happy\" with Franklin (Dec. 29)",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-was-not-happy-with-zaire-franklin-grabbing-and-holding-kyle-monangais-leg"
    },
    {
-    "label": "Bleacher Nation: Lions pull even with the Bears",
-    "url": "https://bleachernation.com/bears/2026/12/21/bears-lions-nfc-north-tie"
+    "label": "Sun-Times: the Christmas win over the Packers (Dec. 25)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/25/happy-but-not-content-bears-living-the-good-life-after-beating-packers-21-19-clinching-playoff-spot"
+   },
+   {
+    "label": "TeamRankings: Lions stats",
+    "url": "https://www.teamrankings.com/nfl/team/detroit-lions/stats"
+   },
+   {
+    "label": "TeamRankings: Bears stats",
+    "url": "https://www.teamrankings.com/nfl/team/chicago-bears/stats"
+   },
+   {
+    "label": "Bears.com: Thanksgiving game recap (Nov. 26)",
+    "url": "https://www.chicagobears.com/news/bears-move-into-first-place-in-nfc-north-with-thrilling-comeback-win-over-lions-game-recap"
    }
   ]
  },
@@ -140,7 +108,7 @@
    },
    {
     "label": "Lions",
-    "value": "11-3 after a 27-24 win at Minnesota on Dec. 20, their ninth win in 10 games. They host the Giants on Monday night, Dec. 28, before coming to Chicago."
+    "value": "12-3 after beating the Giants 17-10 on Monday night, their fourth straight win, per ESPN."
    },
    {
     "label": "Bears",
@@ -148,12 +116,12 @@
    },
    {
     "label": "Line",
-    "value": "Bears by 4 to 4.5 at bet365, total 51.5, per Dimers (Monday afternoon, Dec. 28). The line can move after the Lions play the Giants Monday night."
+    "value": "Bears by 5.5, total 49.5, per ESPN (Wednesday, Dec. 30). It opened at Bears by 3.5, per CBS Sports."
    }
   ],
   "scouting": [
    "Record: 11-3 through 14 games. They beat Minnesota 27-24 on Dec. 20 with 7 sacks and 2 interceptions. D.J. Reed returned one 32 yards for the go-ahead score, and Andre Cisco picked off Kirk Cousins with 33 seconds left, per the AP.",
-   "Monday night first: the Lions host the Giants (8-5-1) at 8:15 PM ET on ESPN, favored by 6.5, per the AP. That game is not played yet. After the Bears, Detroit closes at Green Bay on Jan. 10.",
+   "Monday night: the Lions beat the Giants 17-10. Jahmyr Gibbs scored twice, Jared Goff threw for 275 yards, and safety Brian Branch left with a concussion, per ESPN. After the Bears, Detroit closes at Green Bay on Jan. 10.",
    "Coach: Dan Campbell is the first Lions coach with 11 or more wins in three seasons, per the AP. This team started 2-2 with the NFL's worst defense in early October, allowing 31.8 points a game, and has won nine of 10 since.",
    "Last meeting: Bears 39, Lions 35 in Detroit on Thanksgiving. The Bears trailed 35-24 with 8:20 left and won on Caleb Williams' 6-yard touchdown to Rome Odunze with 3 seconds left. Detroit outgained Chicago 549-458, and Jahmyr Gibbs ran for 205 yards and 3 touchdowns, per Bears.com."
   ],
@@ -394,13 +362,43 @@
    ]
   },
   "opp_injuries": {
-   "note": "No report yet. The Lions play the Giants on Monday night, Dec. 28, so they have not put out a practice report for the Bears game. We did not find a date for their first one; look for it Wednesday or Thursday. The players below are hurt per reporting from the Giants week. Their Christmas-week report also listed safety Thomas Harper (ankle) and tackle Giovanni Manu (Achilles) as full participants, per SI.",
+   "note": "The Lions held a walkthrough Wednesday, Dec. 30, and their first report was not posted when we looked at about 3:45 PM ET. Dan Campbell says their first full practice is Thursday. The players below are hurt per reporting through Wednesday.",
    "rows": [
+    {
+     "player": "Brian Branch",
+     "pos": "S",
+     "injury": "Concussion, back",
+     "status": "Reported: Campbell said Wednesday it will be \"down to the wire.\" Tests on his back came back clear, per the AP, but he is in the concussion protocol, his second concussion of the season.",
+     "wed": "-",
+     "thu": "-",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Jahmyr Gibbs",
+     "pos": "RB",
+     "injury": "Hip bruise",
+     "status": "Reported: sat out the last series Monday. He said it is a little bone bruise and he expects to play, per NBC Sports.",
+     "wed": "-",
+     "thu": "-",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Chris Hubbard",
+     "pos": "T",
+     "injury": "Knee",
+     "status": "Reported: hurt Monday against the Giants and out for the season, Campbell said. He had been starting for Penei Sewell at left tackle.",
+     "wed": "-",
+     "thu": "-",
+     "fri": "-",
+     "game": "Not out yet"
+    },
     {
      "player": "Amon-Ra St. Brown",
      "pos": "WR",
      "injury": "Broken rib",
-     "status": "Reported: broke a rib at Minnesota on Dec. 20 and was ruled out after halftime. Did not practice Thursday, Dec. 24. He hopes to play Monday against the Giants, per the AP and SI.",
+     "status": "Reported: playing through a broken rib. He played Monday against the Giants and had 5 catches for 104 yards, per ESPN, and is likely to play Sunday, per Heavy.",
      "wed": "-",
      "thu": "-",
      "fri": "-",
@@ -410,7 +408,7 @@
      "player": "Blake Miller",
      "pos": "T",
      "injury": "Knee",
-     "status": "Reported: out with a long-term knee injury, per the AP. Did not practice Dec. 24 or 25.",
+     "status": "Reported: has not played since Week 14. He has a chance to return this week. Campbell said Wednesday he will know more after Thursday's full practice.",
      "wed": "-",
      "thu": "-",
      "fri": "-",
@@ -440,7 +438,7 @@
      "player": "Devin Cochran",
      "pos": "OL",
      "injury": "Knee",
-     "status": "Reported: limited in practice Dec. 24, per SI.",
+     "status": "Reported: also has a chance to return this week. Campbell sounded a little more hopeful about him than about Miller, per Lions On SI.",
      "wed": "-",
      "thu": "-",
      "fri": "-",
@@ -458,6 +456,34 @@
     }
    ],
    "sources": [
+    {
+     "label": "Yahoo Sports: Dan Campbell on Branch, Miller and Cochran (Dec. 30)",
+     "url": "https://sports.yahoo.com/nfl/articles/brian-branch-injury-status-lions-195628560.html"
+    },
+    {
+     "label": "Lions On SI: Miller, Hubbard and Cochran (Dec. 29)",
+     "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-injury-updates-blake-miller-chris-hubbard-devin-cochran"
+    },
+    {
+     "label": "NBC Sports: Gibbs says he will play (Dec. 29)",
+     "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/gibbs-says-he-has-bone-bruise-will-play-week-17"
+    },
+    {
+     "label": "AP via TSN: Lions get ready for the Bears (Dec. 30)",
+     "url": "https://tsn.ca/nfl/article/lions-get-ready-for-bears-on-short-week-with-even-more-injuries"
+    },
+    {
+     "label": "Yahoo Sports: Branch's second concussion this season (Dec. 29)",
+     "url": "https://sports.yahoo.com/nfl/articles/dan-campbell-provides-injury-updates-054820899.html"
+    },
+    {
+     "label": "ESPN: Lions 17, Giants 10 (Dec. 29)",
+     "url": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants"
+    },
+    {
+     "label": "Heavy: Brian Branch in the concussion protocol (Dec. 29)",
+     "url": "https://heavy.com/sports/nfl/chicago-bears/lions-brian-branch-injury-nfc-north-playoffs-49ers"
+    },
     {
      "label": "Giants On SI: Giants-Lions injury report (Dec. 25)",
      "url": "https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp"
@@ -586,9 +612,9 @@
    }
   ],
   "analysis": [
-   "This is for the division if Detroit beats the Giants on Monday night. The Lions have won nine of 10 and lead the NFL in yards. Gibbs gashed the Bears for 205 yards on Thanksgiving, and Detroit outgained Chicago by 91 yards and still lost.",
+   "This is for the division: Detroit beat the Giants on Monday night, so both teams are 12-3. The Lions lead the NFL in yards. Gibbs gashed the Bears for 205 yards on Thanksgiving, and Detroit outgained Chicago by 91 yards and still lost.",
    "The Bears' openings are in the passing game and the red zone. Detroit is 28th against the pass and 30th at keeping teams out of the end zone, and Williams threw for 345 yards on them last time. The danger is the pass rush: Detroit leads the league in sacks, and a strip-sack gave them a safety in November.",
-   "Injuries matter. Hutchinson is out for the season, Sewell is on injured reserve, and St. Brown is playing through a broken rib if he plays at all. Detroit also has to play Monday night, so the Lions get six days to get ready and the Bears get nine since Christmas."
+   "Injuries matter on both sides. Detroit is without Hutchinson, Sewell and now Chris Hubbard, who had been filling in for Sewell. St. Brown is playing through a broken rib, Gibbs has a bruised hip, and Branch is in the concussion protocol. The Bears had six players miss practice Wednesday. Detroit played Monday night, so the Lions get six days to get ready and the Bears get nine since Christmas."
   ],
   "watch": [
    {
@@ -601,15 +627,15 @@
    },
    {
     "label": "Announcers",
-    "value": "Not named yet."
+    "value": "FOX's top crew: Kevin Burkhardt and Tom Brady, with Erin Andrews and Tom Rinaldi on the sideline, per Bears.com."
    },
    {
     "label": "Radio",
-    "value": "ESPN 1000 is the Bears' radio home, with Jeff Joniak and Tom Thayer. Not yet confirmed for this game."
+    "value": "ESPN Chicago, 1000 AM: Jeff Joniak, Tom Thayer and Jason McKie. Latino Mix 93.5 FM has the Spanish broadcast, per Bears.com."
    },
    {
     "label": "Stream",
-    "value": "FOX One, which has a three-day free trial, per FOX."
+    "value": "FOX One, which has a three-day free trial, per FOX. NFL+ has it in the Chicago area, per Bears.com."
    }
   ],
   "sources": [
@@ -668,24 +694,40 @@
    {
     "label": "TeamRankings: Bears stats",
     "url": "https://www.teamrankings.com/nfl/team/chicago-bears/stats"
+   },
+   {
+    "label": "Sports Illustrated: Lions at Bears odds, FanDuel (Dec. 29)",
+    "url": "https://www.si.com/betting/lions-vs-bears-prediction-odds-spread-injuries-trends-for-nfl-week-17-2026"
+   },
+   {
+    "label": "CBS Sports: Week 17 early odds (Dec. 28)",
+    "url": "https://www.cbssports.com/nfl/news/nfl-week-17-early-odds-bears-lions-patriots-broncos/"
+   },
+   {
+    "label": "ESPN: Lions 17, Giants 10 (Dec. 29)",
+    "url": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants"
+   },
+   {
+    "label": "Bears.com: how to watch Bears-Lions (Dec. 30)",
+    "url": "https://www.chicagobears.com/news/how-to-watch-chicago-bears-detroit-lions-2026-week-17-listen-stream-tv-radio-football-online-nfl"
+   },
+   {
+    "label": "ESPN: Week 17 odds (Dec. 30)",
+    "url": "https://www.espn.com/espn/betting/story/_/id/50901579/2026-nfl-week-17-schedule-odds-point-spreads-totals"
    }
   ],
   "line": [
    {
     "label": "Spread",
-    "value": "Bears by 4 at bet365, per Dimers, Monday afternoon, Dec. 28. Another part of the same page shows 4.5."
+    "value": "Bears by 5.5, per ESPN, Wednesday, Dec. 30. It opened at Bears by 3.5, per CBS Sports, and was 4.5 on Tuesday."
    },
    {
     "label": "Moneyline",
-    "value": "Bears -210, Lions +175 at bet365, in Dimers' odds table."
+    "value": "Bears -229, Lions +190, per ESPN."
    },
    {
     "label": "Total",
-    "value": "51.5 at bet365 (Dec. 28)."
-   },
-   {
-    "label": "Heads up",
-    "value": "The Lions play the Giants Monday night, so expect the line to move. We will check it again Tuesday."
+    "value": "49.5, per ESPN (Dec. 30)."
    }
   ],
   "picks": [
@@ -693,9 +735,140 @@
     "who": "Dimers",
     "text": "Dimers' model gives the Bears a 63.4% chance to win and projects Bears 27, Lions 23.",
     "url": "https://www.dimers.com/nfl/predictions/2026_17_chi_det"
+   },
+   {
+    "who": "ESPN FPI",
+    "text": "ESPN's FPI gives the Bears a 58% chance to win, about 1.9 points better than the Lions, per ESPN on ABC7.",
+    "url": "https://abc7news.com/post/week-17-odds-every-game-bears-early-favorites-lions/20202272/"
+   },
+   {
+    "who": "Covers",
+    "text": "Covers' computer model projects Bears 24, Lions 21, and leans Lions +5.5.",
+    "url": "https://www.covers.com/nfl/ai-predictions-week-17-2026"
+   },
+   {
+    "who": "GordStats",
+    "text": "The GordStats model projects Bears 26, Lions 25, with a 54% chance for the Bears.",
+    "url": "https://www.gordstats.com/nfl/game/401873169/"
+   },
+   {
+    "who": "Cody Williams, FanSided",
+    "text": "Picks the Bears to win and to cover 4.5. No score given.",
+    "url": "https://fansided.com/nfl/nfl-week-17-picks-and-predictions-straight-up-and-ats-lions-bears-giants-cowboys-and-more"
+   },
+   {
+    "who": "Jacey Tine, Sports Brackets",
+    "text": "Picks the Lions to win outright. No score given.",
+    "url": "https://sportsbrackets.net/2026/12/28/2026-nfl-week-17-predictions/"
    }
   ],
-  "bold": []
+  "bold": [],
+  "experts": {
+   "note": "Score predictions read Dec. 30. More come Thursday and Friday, including the Chicago papers and NFL.com. Picks with no score and the models are in the list below.",
+   "rows": [
+    {
+     "who": "Rob Maaddi",
+     "outlet": "AP Pro Picks",
+     "winner": "Bears",
+     "bears": 30,
+     "opp": 23,
+     "url": "https://sports.yahoo.com/betting/articles/pro-picks-bears-beat-lions-192558367.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Tyler Sullivan",
+     "outlet": "CBS Sports",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 21,
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-best-bets-bills-cover-monster-spread-bears-edge-lions/"
+    },
+    {
+     "who": "John Breech",
+     "outlet": "CBS Sports",
+     "winner": "Lions",
+     "bears": 24,
+     "opp": 27,
+     "url": "https://www.newsbreak.com/cbs-sports-1740733/5097226955753-nfl-week-17-picks-and-score-predictions-lions-stun-bears-in-nfc-north-title-game-jets-shock-vikings",
+     "via": "as carried by NewsBreak"
+    },
+    {
+     "who": "Steve Silverman",
+     "outlet": "ClutchPoints",
+     "winner": "Bears",
+     "bears": 28,
+     "opp": 24,
+     "url": "https://sports.yahoo.com/nfl/articles/lions-vs-bears-bold-predictions-171720763.html",
+     "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Tom McNeil",
+     "outlet": "VegasOdds",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 24,
+     "url": "https://www.vegasodds.com/nfl/picks/lions-vs-bears/"
+    },
+    {
+     "who": "Payton Matthews",
+     "outlet": "Sports Interaction",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 23,
+     "url": "https://news.sportsinteraction.com/nfl/story/lions-vs-bears-odds-prediction-010327-216167"
+    },
+    {
+     "who": "Tom Dutton",
+     "outlet": "Squawka",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 24,
+     "url": "https://www.squawka.com/us/nfl/nfl-news/lions-vs-bears-prediction-picks-week-17/"
+    },
+    {
+     "who": "Loot Levinson",
+     "outlet": "Predictem",
+     "winner": "Lions",
+     "bears": 24,
+     "opp": 27,
+     "url": "https://www.predictem.com/nfl/lions-at-bears-nfl-prediction-week-17-division-showdown/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "AP Pro Picks, on Yahoo Sports (Dec. 30)",
+     "url": "https://sports.yahoo.com/betting/articles/pro-picks-bears-beat-lions-192558367.html"
+    },
+    {
+     "label": "CBS Sports: Tyler Sullivan, Week 17 picks (Dec. 30)",
+     "url": "https://www.cbssports.com/nfl/news/nfl-week-17-picks-best-bets-bills-cover-monster-spread-bears-edge-lions/"
+    },
+    {
+     "label": "CBS Sports: John Breech, Week 17 picks, on NewsBreak (Dec. 29)",
+     "url": "https://www.newsbreak.com/cbs-sports-1740733/5097226955753-nfl-week-17-picks-and-score-predictions-lions-stun-bears-in-nfc-north-title-game-jets-shock-vikings"
+    },
+    {
+     "label": "ClutchPoints: Lions vs. Bears bold predictions, on Yahoo Sports (Dec. 29)",
+     "url": "https://sports.yahoo.com/nfl/articles/lions-vs-bears-bold-predictions-171720763.html"
+    },
+    {
+     "label": "VegasOdds: Lions vs. Bears picks (Dec. 29)",
+     "url": "https://www.vegasodds.com/nfl/picks/lions-vs-bears/"
+    },
+    {
+     "label": "Sports Interaction: Lions vs. Bears prediction",
+     "url": "https://news.sportsinteraction.com/nfl/story/lions-vs-bears-odds-prediction-010327-216167"
+    },
+    {
+     "label": "Squawka: Lions vs. Bears prediction",
+     "url": "https://www.squawka.com/us/nfl/nfl-news/lions-vs-bears-prediction-picks-week-17/"
+    },
+    {
+     "label": "Predictem: Lions at Bears prediction (Dec. 30)",
+     "url": "https://www.predictem.com/nfl/lions-at-bears-nfl-prediction-week-17-division-showdown/"
+    }
+   ]
+  }
  },
  "coach": [
   {
@@ -774,14 +947,14 @@
  ],
  "numbers_note": "Sources: the ESPN box score, Bears.com (recap and the safeties story) and ESPN's game story.",
  "injuries": {
-  "note": "No report yet for the Lions game. The Bears' first practice report of the week is expected Wednesday, Dec. 30. The players below are hurt per reporting since the Packers game, or were out for it. Game status comes with the final report, likely Friday.",
+  "note": "The first report of the week is out. Six Bears did not practice Wednesday, Dec. 30, three were limited, and Coby Bryant and Zavier Scott practiced in full, per Shaw Local and the Sun-Times. Bryant and Scott are still on injured reserve and must be activated to play. Game status comes with the final report, likely Friday.",
   "rows": [
    {
     "player": "Kyle Monangai",
     "pos": "RB",
     "injury": "Knee, sprained MCL",
-    "status": "Reported: hurt late in the Packers game. Ian Rapoport reports no ACL or meniscus damage. Likely out for the rest of the regular season, could be back for the playoffs.",
-    "wed": "-",
+    "status": "The Bears expect him to miss at least this game, per the Sun-Times. He could be back for the playoffs.",
+    "wed": "DNP",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
@@ -790,8 +963,8 @@
     "player": "Jonah Jackson",
     "pos": "G",
     "injury": "Back",
-    "status": "Reported: left the Packers game with a back injury, per the Sun-Times. No update from the team yet.",
-    "wed": "-",
+    "status": "Left the Packers game. Ben Johnson has called him day to day.",
+    "wed": "DNP",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
@@ -800,18 +973,28 @@
     "player": "Kyler Gordon",
     "pos": "CB",
     "injury": "Hamstring",
-    "status": "Reported: missed the Packers game.",
-    "wed": "-",
+    "status": "Johnson said he will be \"a little bit longer,\" per Shaw Local.",
+    "wed": "DNP",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
    },
    {
-    "player": "Clark Phillips III",
+    "player": "Jaylon Johnson",
     "pos": "CB",
-    "injury": "Knee",
-    "status": "Reported: missed the Packers and Bills games.",
-    "wed": "-",
+    "injury": "Illness",
+    "status": "New on the report this week.",
+    "wed": "DNP",
+    "thu": "-",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Sam Roush",
+    "pos": "TE",
+    "injury": "Kidney",
+    "status": "New on the report this week.",
+    "wed": "DNP",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
@@ -820,14 +1003,72 @@
     "player": "Buddy Johnson",
     "pos": "LB",
     "injury": "Hamstring",
-    "status": "Reported: missed the Packers game.",
-    "wed": "-",
+    "status": "Missed the Packers game.",
+    "wed": "DNP",
+    "thu": "-",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Dillon Thieneman",
+    "pos": "S",
+    "injury": "Hamstring",
+    "status": "New on the report this week. He came back from a concussion on Christmas and had an interception.",
+    "wed": "Limited",
+    "thu": "-",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Darnell Wright",
+    "pos": "T",
+    "injury": "Back",
+    "status": "New on the report this week.",
+    "wed": "Limited",
+    "thu": "-",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Clark Phillips III",
+    "pos": "CB",
+    "injury": "Knee",
+    "status": "Back at practice after missing two games.",
+    "wed": "Limited",
+    "thu": "-",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Coby Bryant",
+    "pos": "S",
+    "injury": "Knee",
+    "status": "Johnson said he could \"potentially\" play his first game of the season Sunday, per Shaw Local. The Sun-Times says all signs point to the Bears activating him.",
+    "wed": "Full",
+    "thu": "-",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Zavier Scott",
+    "pos": "RB",
+    "injury": "Thumb",
+    "status": "His practice window is open.",
+    "wed": "Full",
     "thu": "-",
     "fri": "-",
     "game": "Not out yet"
    }
   ],
   "sources": [
+   {
+    "label": "Shaw Local: Wednesday's Bears injury report (Dec. 30)",
+    "url": "https://www.shawlocal.com/bears/2026/12/30/chicago-bears-injury-report-jonah-jackson-misses-practice-ahead-of-lions-game/"
+   },
+   {
+    "label": "Sun-Times: six Bears miss practice (Dec. 30)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/30/bears-report-6-players-miss-practice"
+   },
    {
     "label": "FOX 32: Monangai's diagnosis, per Ian Rapoport (Dec. 27)",
     "url": "https://www.fox32chicago.com/sports/chicago-bears-get-best-case-scenario-rb-kyle-monangai-after-injury-scare"
@@ -849,6 +1090,14 @@
  "roster": {
   "title": "Roster moves and team news",
   "items": [
+   {
+    "text": "Tuesday, Dec. 29: the Bears had 15 players in for a tryout at Halas Hall, per Bleacher Nation. One was receiver Tahj Washington, who caught passes from Caleb Williams for two seasons at USC.",
+    "url": "https://www.bleachernation.com/bears/2026/12/29/bears-matt-milano/"
+   },
+   {
+    "text": "Tuesday, Dec. 29: the Bears signed linebacker Matt Milano to the practice squad, ESPN's Adam Schefter reports, per TSN. Milano was a first-team All-Pro with the Bills in 2022. The move was not yet on Bears.com's transactions page Tuesday evening.",
+    "url": "https://www.tsn.ca/nfl/article/report-ex-bills-all-pro-lb-milano-signs-with-bears-on-practice-squad-n1-50912996/"
+   },
    {
     "text": "Thursday, Dec. 24: Dillon Thieneman passed the concussion protocol and has no game status for Friday, ESPN's Adam Schefter reports, per Acme Packing Company.",
     "url": "https://www.acmepackingcompany.com/green-bay-packers-news/91508/dillon-thieneman-passes-concussion-protocol"
@@ -1038,20 +1287,28 @@
    {
     "label": "Bears.com roster moves",
     "url": "https://www.chicagobears.com/news/roster-moves"
+   },
+   {
+    "label": "TSN (ESPN report): Bears sign Matt Milano to the practice squad (Dec. 29)",
+    "url": "https://www.tsn.ca/nfl/article/report-ex-bills-all-pro-lb-milano-signs-with-bears-on-practice-squad-n1-50912996/"
+   },
+   {
+    "label": "Bleacher Nation: Milano signs, 15 players try out (Dec. 29)",
+    "url": "https://www.bleachernation.com/bears/2026/12/29/bears-matt-milano/"
    }
   ]
  },
  "opinions": {
   "summary": {
-   "agree": "It was ugly, but it counts. Writers in Chicago and nationally agree the Bears won on toughness and a second-half turn to the run, with D'Andre Swift and Kyle Monangai combining for 117 yards, and that the playoff spot is what matters.",
-   "worry": "The passing game and the next week. Caleb Williams threw for 120 yards, new center Logan Jones had several high snaps, and Monangai is likely out for the Lions game with a sprained MCL.",
-   "argument": "Whether this is a true Super Bowl team. Sportsnaut's Matt Johnson says the games against Miami and Green Bay and the second half in Buffalo raise doubts. Others, like the Bleacher Report and SI writers, point to a team that keeps finding ways to win."
+   "agree": "Most writers make the Bears the pick at home. Of the first eight score predictions we read, six have the Bears, and new power rankings have them ahead of Detroit almost everywhere. Sports Illustrated's Conor Orr calls them battle-tested and thinks they reach the Super Bowl.",
+   "worry": "Detroit's pass rush against a banged-up line. The Lions lead the NFL with 3.7 sacks a game, guard Jonah Jackson missed practice Wednesday and tackle Darnell Wright was limited. Jahmyr Gibbs ran for 205 yards on the Bears on Thanksgiving.",
+   "argument": "Whether the Lions can win with their injuries. CBS Sports' John Breech picks Detroit 27-24 anyway. FanSided's Jason La Canfora keeps the Bears third but questions Ben Johnson's late change at center."
   },
   "spotlight": {
-   "who": "Jason Lieser, Chicago Sun-Times",
-   "text": "He says the Lions game is close to a playoff game, so Ben Johnson should take more risk than usual. With Monangai out, he would lean on Swift and add designed runs for Williams.",
-   "why": "Most of the week's writing looks back at Christmas. He is the one voice already laying out a plan for Detroit, and he asks the coach to change how he calls the game, not just who carries the ball.",
-   "url": "https://chicago.suntimes.com/bears/2026/12/27/problem-solving-never-stops-for-bears-coach-ben-johnson-who-now-faces-a-new-puzzle-at-running-back"
+   "who": "John Breech, CBS Sports",
+   "text": "He picks the Lions to win 27-24 at Soldier Field, one of only two score picks we read that go against the Bears. He also says he may change the pick if Jahmyr Gibbs is hobbled.",
+   "why": "Most of the week's picks have the Bears by a field goal or more. He is one of two writers we read who pick Detroit, and the only one who says what would change his mind.",
+   "url": "https://www.newsbreak.com/cbs-sports-1740733/5097226955753-nfl-week-17-picks-and-score-predictions-lions-stun-bears-in-nfc-north-title-game-jets-shock-vikings"
   },
   "interesting": [
    {
@@ -1065,6 +1322,26 @@
   ],
   "national": [
    {
+    "who": "Conor Orr, Sports Illustrated",
+    "text": "Moves the Bears up to third and calls them hardened and battle-tested. He points out they lead the league in wins over last year's playoff teams.",
+    "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+   },
+   {
+    "who": "Nick Shook, NFL.com",
+    "text": "Has the Bears second, behind only the Bills, and credits the team's culture for the win over Green Bay.",
+    "url": "https://www.nfl.com/news/nfl-power-rankings-week-17-2026-nfl-season"
+   },
+   {
+    "who": "Jason La Canfora, FanSided",
+    "text": "Keeps the Bears third but says the Christmas win was closer than it had to be, and questions the late change at center.",
+    "url": "https://fansided.com/nfl/nfl-power-rankings-entering-week-17-bears-bills-chiefs-among-the-8-real-super-bowl-contenders"
+   },
+   {
+    "who": "Rob Maaddi, AP",
+    "text": "Picks Bears 30, Lions 23 in this week's AP Pro Picks.",
+    "url": "https://sports.yahoo.com/betting/articles/pro-picks-bears-beat-lions-192558367.html"
+   },
+   {
     "who": "Courtney Cronin and Rob Demovsky, ESPN",
     "text": "Call it a wild win. Love's touchdown with 1:16 left made it 21-19, D'Marco Jackson broke up the two-point try and the Bears recovered the onside kick. ESPN Analytics gave the Packers a 5.4 percent playoff chance after the loss.",
     "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love"
@@ -1073,21 +1350,6 @@
     "who": "Gilberto Manzano, Sports Illustrated",
     "text": "Puts the Bears under the good of Week 16 for the toughness of their bounce-back win. Zaire Franklin's late hit on Monangai is his ugly.",
     "url": "https://www.si.com/nfl/nfl-week-16-good-bad-ugly-bears-toughness-christmas-day"
-   },
-   {
-    "who": "Anne Erickson, The Sporting News",
-    "text": "Credits one change: the Bears went back to the run in the second half. Swift and Monangai had 117 yards and two scores on 32 carries.",
-    "url": "https://sports.yahoo.com/nfl/articles/ben-johnsons-bears-made-1-014729475.html"
-   },
-   {
-    "who": "Maurice Moton, Bleacher Report",
-    "text": "Says the Bears bounced back from Buffalo and stay in the race for the North, and that the Detroit game will likely decide the division.",
-    "url": "https://bleacherreport.com/articles/25549864-br-experts-week-17-nfl-power-rankings"
-   },
-   {
-    "who": "Matt Johnson, Sportsnaut",
-    "text": "Likes the healthier secondary and the good news on Monangai, but says the Miami and Green Bay games and the second half in Buffalo raise doubts next to the other contenders.",
-    "url": "https://sportsnaut.com/nfl/week-17-nfl-power-rankings-2026"
    }
   ],
   "chicago": [
@@ -1132,7 +1394,7 @@
   ]
  },
  "standings": {
-  "note": "As of Monday, Dec. 28, before the Giants play at Detroit tonight. What changed for the Bears: they beat the Packers and clinched a playoff spot. The Vikings lost to Washington and can no longer win the North, and the 49ers lost at Kansas City, so the Bears are one game back for the No. 1 seed. Per Bears.com.",
+  "note": "As of Tuesday, Dec. 29, after the Lions beat the Giants 17-10 on Monday night. What changed for the Bears: the Lions are 12-3 too, so Sunday's game decides the NFC North. The Bears lead the division for now because they won the Thanksgiving game. Seeds from Sports Illustrated.",
   "division": [
    {
     "team": "Bears",
@@ -1140,7 +1402,7 @@
    },
    {
     "team": "Lions",
-    "rec": "11-3"
+    "rec": "12-3"
    },
    {
     "team": "Vikings",
@@ -1164,18 +1426,18 @@
    },
    {
     "seed": "3",
-    "team": "Giants",
-    "rec": "8-5-1"
-   },
-   {
-    "seed": "4",
     "team": "Panthers",
     "rec": "9-6"
    },
    {
+    "seed": "4",
+    "team": "Giants",
+    "rec": "8-6-1"
+   },
+   {
     "seed": "5",
     "team": "Lions",
-    "rec": "11-3"
+    "rec": "12-3"
    },
    {
     "seed": "6",
@@ -1193,23 +1455,27 @@
    {
     "label": "Bears.com: up-to-date playoff scenarios (Dec. 27)",
     "url": "https://www.chicagobears.com/news/chicago-bears-playoff-scenarios-standings-2026-wild-card-nfc-north-division"
+   },
+   {
+    "label": "Sports Illustrated: NFL playoff picture after Week 16 (Dec. 29)",
+    "url": "https://www.si.com/nfl/2026-nfl-playoff-picture-week-16-whos-in-whos-out"
    }
   ]
  },
  "rankings": {
-  "note": "Where national outlets rank the Bears, week by week. All ten Week 16 lists are in, posted Dec. 21 to Dec. 23 after the loss in Buffalo. Eight have the Bears third and two have them fourth. Every list we could open has the 49ers first and the Bills second. The NFL.com, ProFootballTalk, CBS Sports, Sports Illustrated, Yahoo Sports and FOX Sports ranks are from their own pages, and so is Tom Brady's list. ESPN's is from a copy on ABC7's site and USA Today's from a syndicated copy. The Athletic's is as listed by Bears Wire and Windy City Gridiron; we could not open that page ourselves. Read Thursday, Dec. 24.",
+  "note": "Where national outlets rank the Bears, week by week. The Week 17 lists came out Dec. 28 to Dec. 30, after the Christmas win over the Packers. Nine have the Bears third and NFL.com has them second. Every list in the table that we read ourselves has the Lions fourth. The Yahoo Sports, ESPN, ProFootballTalk, NFL.com, CBS Sports, FOX Sports and Sports Illustrated ranks are from their own pages, and so is Tom Brady's list. The Athletic's and USA Today's are as listed in an SB Nation roundup on Yahoo Sports; we could not open those pages ourselves. Read Wednesday, Dec. 30.",
   "headers": [
    "Outlet",
-   "This week (Wk 16)",
-   "Last week (Wk 15)",
+   "This week (Wk 17)",
+   "Last week (Wk 16)",
    "Change"
   ],
   "rows": [
    [
     "Yahoo Sports",
     "3",
-    "2",
-    "Down 1"
+    "3",
+    "No change"
    ],
    [
     "ESPN",
@@ -1220,20 +1486,20 @@
    [
     "ProFootballTalk",
     "3",
-    "2",
-    "Down 1"
-   ],
-   [
-    "NFL.com",
-    "3",
     "3",
     "No change"
    ],
    [
-    "CBS Sports",
-    "4",
+    "NFL.com",
     "2",
-    "Down 2"
+    "3",
+    "Up 1"
+   ],
+   [
+    "CBS Sports",
+    "3",
+    "4",
+    "Up 1"
    ],
    [
     "The Athletic",
@@ -1244,30 +1510,82 @@
    [
     "FOX Sports (Ralph Vacchiano)",
     "3",
-    "2",
-    "Down 1"
+    "3",
+    "No change"
    ],
    [
     "Sports Illustrated",
-    "4",
     "3",
-    "Down 1"
+    "4",
+    "Up 1"
    ],
    [
     "USA Today",
     "3",
-    "2",
-    "Down 1"
+    "3",
+    "No change"
    ],
    [
     "Tom Brady, FOX Sports",
     "3",
-    "2",
-    "Down 1"
+    "3",
+    "No change"
    ]
   ],
-  "after": "NFL.com's Nick Shook kept the Bears third and wrote that a close road loss to the No. 2 team did not earn a drop. CBS Sports' Pete Prisco dropped them to fourth and pointed to all the injuries on defense. Sports Illustrated's Conor Orr also has them fourth, behind the Lions, and called the secondary a real worry. ProFootballTalk's Mike Florio dropped them to third and noted they went from division leader to a possible wild card in one week. ESPN kept them third and named left tackle as the top need for next season. The Athletic kept them third and named secondary help as the Bears' holiday wish, per Bears Wire. Tom Brady ranks only ten teams and names each list for the week just played, so his Week 15 list sits in the Week 16 column. It has the 49ers first, the Bills second and the Bears third, down one. He praised Caleb Williams and said he does not think the Bears are going anywhere. The video below is his Week 15 list. Earlier in the week, The Sporting News and the Arizona Republic had the Bears third and Bleacher Report's experts had them fourth. Two early Week 17 lists were out Monday: Bleacher Report has the Bears fourth again, and Sportsnaut dropped them from third to fourth. The rest come Tuesday and Wednesday.",
+  "after": "NFL.com's Nick Shook moved the Bears up to second, behind the Bills, and credited the team's culture for the win over Green Bay. CBS Sports' Pete Prisco and Sports Illustrated's Conor Orr both moved them up from fourth to third. Orr called them battle-tested and thinks they reach the Super Bowl. ProFootballTalk's Mike Florio kept them third and noted the division comes down to Sunday. ESPN kept them third and named Dillon Thieneman as their best rookie. Yahoo Sports' Frank Schwab kept them third. Tom Brady ranks only ten teams and names each list for the week just played, so his Week 16 list sits in the Week 17 column. He has the Bills first, the 49ers second, the Bears third and the Lions fourth, and said the Bears got their revenge on Green Bay even though Caleb Williams did not have his best day. The video below is his Week 16 list. Other Week 17 lists: Bleacher Report has the Bears fourth, behind the Lions, and Sportsnaut, ClutchPoints, FanSided and theScore have them third.",
   "sources": [
+   {
+    "label": "Yahoo Sports: Frank Schwab's Week 17 power rankings",
+    "url": "https://sports.yahoo.com/nfl/article/nfl-power-rankings-entering-week-17-one-ugly-loss-for-49ers-doesnt-change-their-status-atop-the-league-044308577.html"
+   },
+   {
+    "label": "ESPN: Week 17 power rankings",
+    "url": "https://www.espn.com/nfl/story/_/id/50902208/nfl-power-rankings-week-17-teams-best-rookies"
+   },
+   {
+    "label": "ProFootballTalk, Week 17",
+    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/pfts-week-17-2026-nfl-power-rankings"
+   },
+   {
+    "label": "NFL.com: Nick Shook's Week 17 power rankings",
+    "url": "https://www.nfl.com/news/nfl-power-rankings-week-17-2026-nfl-season"
+   },
+   {
+    "label": "CBS Sports: Pete Prisco's Week 17 power rankings",
+    "url": "https://www.cbssports.com/nfl/news/priscos-nfl-week-17-power-rankings-seahawks-49ers-super-bowl/"
+   },
+   {
+    "label": "FOX Sports: Ralph Vacchiano's Week 17 power rankings",
+    "url": "https://www.foxsports.com/stories/nfl/2026-nfl-power-rankings-week-17"
+   },
+   {
+    "label": "Sports Illustrated: Conor Orr's Week 17 power rankings",
+    "url": "https://www.si.com/nfl/conor-orr-week-17-nfl-power-rankings-49ers-remain-on-top"
+   },
+   {
+    "label": "FOX Sports: Tom Brady's Week 16 power rankings (Dec. 30)",
+    "url": "https://www.foxsports.com/stories/nfl/tom-bradys-nfl-power-rankings-bills-49ers-bears-lions-jaguars-chiefs-seahawks"
+   },
+   {
+    "label": "Windy City Gridiron, on Yahoo Sports: Week 17 power rankings roundup (The Athletic and USA Today ranks)",
+    "url": "https://sports.yahoo.com/nfl/articles/chicago-bears-week-17-power-003915004.html"
+   },
+   {
+    "label": "Athlon Sports, on Yahoo Sports: Week 17 power rankings roundup",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-power-rankings-roundup-week-170000753.html"
+   },
+   {
+    "label": "ClutchPoints: Week 17 power rankings",
+    "url": "https://clutchpoints.com/nfl/nfl-stories/clutchpoints-nfl-power-rankings-week-17-two-horse-race-nfc-north-title"
+   },
+   {
+    "label": "FanSided: Week 17 power rankings",
+    "url": "https://fansided.com/nfl/nfl-power-rankings-entering-week-17-bears-bills-chiefs-among-the-8-real-super-bowl-contenders"
+   },
+   {
+    "label": "theScore: Week 17 power rankings",
+    "url": "https://www.thescore.com/nfl/news/3694237/nfl-power-rankings-week-17-every-teams-signature-win"
+   },
    {
     "label": "NFL.com: Nick Shook's Week 16 power rankings",
     "url": "https://www.nfl.com/news/nfl-power-rankings-week-16-2026-nfl-season"
@@ -1451,10 +1769,10 @@
   ],
   "video": {
    "heading": "Watch: Tom Brady's power rankings",
-   "title": "Tom Brady's Week 15 NFL Power Rankings",
+   "title": "Tom Brady's Week 16 NFL Power Rankings",
    "channel": "FOX Sports",
-   "url": "https://www.youtube.com/watch?v=mR-Bo2JD79c",
-   "note": "His top ten going into Week 16, posted Wednesday, Dec. 23. 6 minutes, 547,962 views on Dec. 24."
+   "url": "https://www.youtube.com/watch?v=7is38PRzY1g",
+   "note": "His top ten going into Week 17, posted Wednesday, Dec. 30. 9 minutes, 25,362 views on Dec. 30."
   }
  },
  "nerd": {
@@ -1491,7 +1809,7 @@
   "games": [
    {
     "date": "Sun Jan 3",
-    "game": "vs. Lions (11-3)",
+    "game": "vs. Lions (12-3)",
     "time": "4:25 PM"
    },
    {
@@ -1500,7 +1818,7 @@
     "time": "TBD"
    }
   ],
-  "note": "If the Lions beat the Giants Monday night, the winner of Sunday's game takes the NFC North, per Bears.com. The Vikings can no longer win the division."
+  "note": "The Lions beat the Giants Monday night, so the winner of Sunday's game takes the NFC North, per ESPN. The Vikings can no longer win the division."
  },
  "videos": [
   {
@@ -1578,8 +1896,18 @@
    "link_text": "Bears.com"
   }
  ],
- "question": "Lions at Soldier Field on Sunday, and the NFC North could be on the line. What's your score? Reply to this email.",
+ "question": "Who's your game ball pick for Sunday, the one Bear who wins it against the Lions? Reply to this email.",
  "archive": [
+  [
+   "2026-12-30",
+   "Wed Dec 30: Sunday decides the North. Coby Bryant could finally play.",
+   "Week 17 vs Lions"
+  ],
+  [
+   "2026-12-29",
+   "Tue Dec 29: The Lions won Monday, so Sunday at Soldier Field decides the NFC North.",
+   "Week 17 vs Lions"
+  ],
   [
    "2026-12-28",
    "Mon Dec 28: Bears 21, Packers 19. The Bears are in the playoffs, and Sunday can decide the North.",
@@ -1703,20 +2031,62 @@
  ],
  "hq_url": "https://lakefrontgridiron.com",
  "countdown": "Lions Sunday, 4:25 PM ET",
- "countdown_days": "6 days",
+ "countdown_days": "4 days",
  "countdown_label": "vs Lions, Soldier Field, Sun Jan 3, 4:25 PM ET",
  "quick_hits": [
+  {
+   "who": "Sun-Times",
+   "text": "Six Bears missed practice Wednesday: Monangai, Jonah Jackson, Gordon, Jaylon Johnson, Roush and Buddy Johnson. Thieneman (hamstring) and Wright (back) were limited.",
+   "url": "https://chicago.suntimes.com/bears/2026/12/30/bears-report-6-players-miss-practice",
+   "link_text": "Sun-Times"
+  },
+  {
+   "who": "Shaw Local",
+   "text": "Coby Bryant practiced in full, and Ben Johnson said he could \"potentially\" play his first game of the season against the Lions.",
+   "url": "https://www.shawlocal.com/bears/2026/12/30/chicago-bears-injury-report-jonah-jackson-misses-practice-ahead-of-lions-game/",
+   "link_text": "Shaw Local"
+  },
+  {
+   "who": "Lions On SI",
+   "text": "Lions tackle Chris Hubbard is out for the season with a knee injury from Monday night. He had been filling in for Penei Sewell.",
+   "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-injury-updates-blake-miller-chris-hubbard-devin-cochran",
+   "link_text": "Lions On SI"
+  },
+  {
+   "who": "Yahoo Sports",
+   "text": "Dan Campbell says Brian Branch will be \"down to the wire\" for Sunday. He is in the concussion protocol.",
+   "url": "https://sports.yahoo.com/nfl/articles/brian-branch-injury-status-lions-195628560.html",
+   "link_text": "Yahoo Sports"
+  },
+  {
+   "who": "NBC Sports",
+   "text": "Jahmyr Gibbs has a bruised hip and says he will play Sunday. He sat out the last series against the Giants.",
+   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/gibbs-says-he-has-bone-bruise-will-play-week-17",
+   "link_text": "NBC Sports"
+  },
+  {
+   "who": "ESPN",
+   "text": "The Lions beat the Giants 17-10 on Monday night and are 12-3, tied with the Bears. Sunday's winner takes the NFC North. Amon-Ra St. Brown played through a broken rib and had 104 receiving yards.",
+   "url": "https://www.espn.com/nfl/story/_/id/50905519/2026-nfl-week-16-detroit-lions-new-york-giants",
+   "link_text": "ESPN"
+  },
+  {
+   "who": "ProFootballTalk",
+   "text": "Zaire Franklin was not suspended for the Monangai play. Ben Johnson said Tuesday he understands why players on the sideline got upset.",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ben-johnson-was-not-happy-with-zaire-franklin-grabbing-and-holding-kyle-monangais-leg",
+   "link_text": "ProFootballTalk"
+  },
+  {
+   "who": "TSN",
+   "text": "The Bears signed former All-Pro linebacker Matt Milano to the practice squad, ESPN's Adam Schefter reports. He is 32 and spent nine seasons with the Bills.",
+   "url": "https://www.tsn.ca/nfl/article/report-ex-bills-all-pro-lb-milano-signs-with-bears-on-practice-squad-n1-50912996/",
+   "link_text": "TSN"
+  },
   {
    "who": "Bleacher Nation",
    "text": "Kyle Monangai has a sprained MCL. His ACL and meniscus are fine, Ian Rapoport reports, and he is expected back in three to four weeks, with a good chance he is ready for the playoffs.",
    "url": "https://bleachernation.com/bears/2026/12/28/kyle-monangai-timetable",
    "link_text": "Bleacher Nation"
-  },
-  {
-   "who": "Field Level Media",
-   "text": "No flag on Zaire Franklin for twisting Monangai's leg after the whistle. Franklin said, \"I didn't twist anybody's leg.\" Rapoport says the NFL is reviewing the play but he does not expect a suspension.",
-   "url": "https://fieldlevelmedia.com/news/bears-rb-kyle-monangai-hurt-packers-lb-zaire-franklin-denies-dirty-play/",
-   "link_text": "Field Level Media"
   },
   {
    "who": "ESPN",
@@ -1725,28 +2095,10 @@
    "link_text": "ESPN"
   },
   {
-   "who": "ESPN",
-   "text": "Rookie Logan Jones started at center over Garrett Bradbury. Caleb Williams had to handle at least four high snaps.",
-   "url": "https://www.espn.com/nfl/story/_/id/50878714/bears-caleb-williams-packers-jordan-love",
-   "link_text": "ESPN"
-  },
-  {
    "who": "Bears On SI",
    "text": "Dillon Thieneman came back from a concussion and got his fifth interception of the season. Cam Lewis came back from an ankle injury to pick off Love to start the second half.",
    "url": "https://www.si.com/nfl/bears/onsi/winners-and-losers-from-the-chicago-bears-week-16-win-over-the-packers",
    "link_text": "Bears On SI"
-  },
-  {
-   "who": "Bears.com",
-   "text": "The win clinched a playoff berth and put the Bears (12-3) a half game ahead of the Lions (11-3) in the NFC North.",
-   "url": "https://www.chicagobears.com/news/game-recap-bears-take-down-packers-in-christmas-day-showdown",
-   "link_text": "Bears.com"
-  },
-  {
-   "who": "Sun-Times",
-   "text": "Right guard Jonah Jackson left the game with a back injury. The team has not said how serious it is.",
-   "url": "https://chicago.suntimes.com/bears/2026/12/25/happy-but-not-content-bears-living-the-good-life-after-beating-packers-21-19-clinching-playoff-spot",
-   "link_text": "Sun-Times"
   }
  ],
  "ir": {
@@ -1768,7 +2120,7 @@
     "player": "Coby Bryant",
     "pos": "S",
     "injury": "Knee",
-    "back": "Not activated for the Packers game. His 21-day practice window opened Dec. 16 and runs out Wednesday, Jan. 6, per Windy City Gridiron, so the Bears have to activate him by then for him to play this season. He hurt his knee on Aug. 3 and has not played this season."
+    "back": "Practiced in full Wednesday, Dec. 30, and the Sun-Times says all signs point to the Bears activating him for the Lions game. His 21-day practice window opened Dec. 16 and runs out Wednesday, Jan. 6, per Windy City Gridiron. He hurt his knee on Aug. 3 and has not played this season."
    },
    {
     "player": "Devin Bush",
@@ -1792,7 +2144,7 @@
     "player": "Zavier Scott",
     "pos": "RB",
     "injury": "Wrist (listed as thumb on this week's report)",
-    "back": "Not activated for the Packers game. His 21-day practice window opened Tuesday, Dec. 22, per Yardbarker and Pro Football Rumors, and he practiced in full all week."
+    "back": "Practiced in full Wednesday, Dec. 30, per Shaw Local. Not activated for the Packers game. His 21-day practice window opened Tuesday, Dec. 22, per Yardbarker and Pro Football Rumors."
    },
    {
     "player": "Dayo Odeyingbo",
@@ -1832,6 +2184,14 @@
    }
   ],
   "sources": [
+   {
+    "label": "Sun-Times: six Bears miss practice (Dec. 30)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/30/bears-report-6-players-miss-practice"
+   },
+   {
+    "label": "Shaw Local: Wednesday's Bears injury report (Dec. 30)",
+    "url": "https://www.shawlocal.com/bears/2026/12/30/chicago-bears-injury-report-jonah-jackson-misses-practice-ahead-of-lions-game/"
+   },
    {
     "label": "Bears.com: injury update and roster moves (Dec. 24)",
     "url": "https://chicagobears.com/news/injury-update-colston-loveland-among-three-key-bears-players-expected-to-return-against-packers"
@@ -1970,7 +2330,8 @@
    13,
    14,
    15,
-   16
+   16,
+   17
   ],
   "series": {
    "Yahoo": [
@@ -1984,6 +2345,7 @@
     3,
     2,
     2,
+    3,
     3
    ],
    "ESPN": [
@@ -1996,6 +2358,7 @@
     4,
     3,
     2,
+    3,
     3,
     3
    ],
@@ -2010,6 +2373,7 @@
     3,
     2,
     2,
+    3,
     3
    ],
    "NFL.com": [
@@ -2023,7 +2387,8 @@
     4,
     2,
     3,
-    3
+    3,
+    2
    ],
    "Tom Brady": [
     null,
@@ -2036,6 +2401,7 @@
     1,
     1,
     2,
+    3,
     3
    ]
   }
@@ -2608,27 +2974,27 @@
    },
    {
     "label": "Win the NFC North",
-    "pct": 46.8,
-    "odds": "+114",
-    "src": "ESPN's FPI, Dec. 26, per Bleacher Nation (odds converted). The Athletic's model has 55% and FTN has 47.8%, same article. A to Z Sports' model has 64% as of Dec. 27."
+    "pct": 52,
+    "odds": "-108",
+    "src": "ESPN's FPI, Dec. 29, per Bears On SI (odds converted; the Lions are at 42%). Sportsbooks have the Bears favored: -215 at DraftKings and -250 at FanDuel, Dec. 29. A to Z Sports' model has 61% as of Dec. 28."
    },
    {
     "label": "Get the NFC's No. 1 seed",
-    "pct": 3,
-    "odds": "+3233",
-    "src": "ESPN's FPI, Dec. 28, after the 49ers' loss, per Bears On SI (odds converted). The Athletic had 4% and FTN 2.3% on Dec. 26, per Bleacher Nation."
+    "pct": 2,
+    "odds": "+4900",
+    "src": "ESPN's FPI, Dec. 29, per Bears On SI (odds converted). The Athletic's playoff simulator has 9%, per Bleacher Nation, and A to Z Sports has 8%. The 49ers lead the Bears by one game with two to play."
    },
    {
     "label": "Win the NFC",
-    "pct": 11.2,
-    "odds": "+793",
-    "src": "ESPN's FPI chance to reach the Super Bowl, Dec. 26, per Bleacher Nation (odds converted). FTN has 13.9%. No sportsbook price found."
+    "pct": 18.9,
+    "odds": "+430",
+    "src": "DraftKings, Dec. 29, per Bear Goggles On (chance converted from the price)."
    },
    {
     "label": "Win the Super Bowl",
-    "pct": 5.0,
-    "odds": "+1900",
-    "src": "ESPN's FPI, Dec. 26, per Bleacher Nation (odds converted). FTN has 7.6%. No sportsbook price found."
+    "pct": 10.7,
+    "odds": "+830",
+    "src": "DraftKings, Dec. 29, per Bear Goggles On (chance converted from the price). FanDuel has +850, per FOX Sports (Dec. 30). A to Z Sports' model has 10% as of Dec. 28."
    }
   ],
   "trend": [
@@ -2686,9 +3052,14 @@
     "label": "Dec 26",
     "playoff": 100,
     "division": 46.8
+   },
+   {
+    "label": "Dec 29",
+    "playoff": 100,
+    "division": 52
    }
   ],
-  "trend_note": "Oct. 16 and Nov. 12 from ESPN's FPI; Nov. 24, Nov. 27 and Dec. 1 from Next Gen Stats on NFL.com; Dec. 7 from ESPN's FPI, as reported by Bears On SI. Dec. 9 from ESPN Analytics, as reported by Athlon Sports. Dec. 17 from ESPN's FPI, as reported by Bleacher Nation, read before Thursday night's game. Different models, so read the trend, not the exact step. Dec. 21: the division chance from ESPN's FPI, per Bleacher Nation; the playoff chance is greater than 99% per The Athletic and NFL.com. Dec. 22: ESPN Analytics, per Bears On SI (playoff chance greater than 99%).",
+  "trend_note": "Oct. 16 and Nov. 12 from ESPN's FPI; Nov. 24, Nov. 27 and Dec. 1 from Next Gen Stats on NFL.com; Dec. 7 from ESPN's FPI, as reported by Bears On SI. Dec. 9 from ESPN Analytics, as reported by Athlon Sports. Dec. 17 from ESPN's FPI, as reported by Bleacher Nation, read before Thursday night's game. Different models, so read the trend, not the exact step. Dec. 21: the division chance from ESPN's FPI, per Bleacher Nation; the playoff chance is greater than 99% per The Athletic and NFL.com. Dec. 22: ESPN Analytics, per Bears On SI (playoff chance greater than 99%). Dec. 29: ESPN's FPI, per Bears On SI; the playoff spot is clinched.",
   "divisions": [
    {
     "name": "NFC North",
@@ -2925,6 +3296,30 @@
   "note": "All lists are DraftKings prices from ESPN's odds story updated Monday, Dec. 22, at 2 PM ET. On that page the Bears were +450 to win the NFC and +115 to win the North, with the Lions +134 and the Vikings +475. Each price shows the percent chance it implies. Sportsbook prices include a house cut, so each list adds up to more than 100%.",
   "sources": [
    {
+    "label": "Bears On SI, on Yahoo Sports: updated NFC North and No. 1 seed chances (Dec. 29)",
+    "url": "https://sports.yahoo.com/nfl/articles/bears-updated-nfc-north-no-173139282.html"
+   },
+   {
+    "label": "FanDuel Research: NFC North odds update (Dec. 29)",
+    "url": "https://www.fanduel.com/research/nfc-north-odds-update-bears-lions-dec-29"
+   },
+   {
+    "label": "Bear Goggles On: Bears Super Bowl chances and DraftKings odds (Dec. 29)",
+    "url": "https://beargoggleson.com/bears-super-bowl-chances-breaking-down-most-realistic-scenarios-after-week-16"
+   },
+   {
+    "label": "FOX Sports, as carried by 99.9 FM: updated Super Bowl odds (Dec. 30)",
+    "url": "https://www.jammin999fm.com/2026/12/30/updated-super-bowl-odds-before-week-17-who-to-buy-who-to-sell-and-what-week-16-changed/"
+   },
+   {
+    "label": "Bleacher Nation: Bears notes, The Athletic simulator (Dec. 29)",
+    "url": "https://www.bleachernation.com/bears/2026/12/29/bears-notes-dec-29-2026/"
+   },
+   {
+    "label": "A to Z Sports: NFL playoff predictor, Bears (Dec. 28)",
+    "url": "https://atozsports.com/nfl-playoff-predictor/teams/bears/"
+   },
+   {
     "label": "Bleacher Nation: Updated NFC playoff picture (Dec. 26)",
     "url": "https://www.bleachernation.com/bears/2026/12/26/bears-playoff-odds-update/"
    },
@@ -3068,27 +3463,31 @@
  ],
  "teasers": [
   {
-   "text": "The fan play-by-play: how the crowd lived the Franklin play and the onside kick.",
-   "tab": "pulse"
-  },
-  {
-   "text": "Around the North: the Commanders knocked the Vikings out of the division race, and the Chiefs beat the 49ers.",
-   "tab": "today"
-  },
-  {
-   "text": "Kyle Monangai has a sprained MCL, with no ACL or meniscus damage, and could be back for the playoffs.",
+   "text": "Six Bears missed practice Wednesday, and Coby Bryant practiced in full. He could play his first game of the season Sunday.",
    "tab": "injuries"
   },
   {
-   "text": "Lions week is up on the Game tab: their strengths, weaknesses and injuries. Aidan Hutchinson and Penei Sewell are on injured reserve.",
+   "text": "In case you missed it: the 21-19 Christmas win over the Packers put the Bears in the playoffs.",
+   "tab": "today"
+  },
+  {
+   "text": "The first expert picks are in: 6 of 8 score predictions have the Bears, and the average is Bears 27, Lions 24.",
    "tab": "next-game"
+  },
+  {
+   "text": "New power rankings: nine of ten have the Bears third, and NFL.com moved them up to second.",
+   "tab": "stats"
+  },
+  {
+   "text": "Send your score guess for Sunday to the Huddle. Most fans we heard from want the win, not a softer playoff path. It's free.",
+   "tab": "huddle"
   },
   {
    "text": "New on the site: put Lakefront Gridiron on your phone's home screen. Tap Add to home screen at the top of the page.",
    "tab": "today"
   }
  ],
- "updated_label": "Mon Dec 28, 5:30 PM ET",
+ "updated_label": "Wed Dec 30, 6:00 PM ET",
  "kickoff_iso": "2027-01-03T16:25:00-05:00",
  "leaders": {
   "rows": [
@@ -3208,9 +3607,9 @@
    },
    {
     "game": "Giants at Lions",
-    "time": "Not played yet: Monday, Dec. 28, 8:15 PM ET, ESPN and ABC",
+    "time": "Final: Lions 17, Giants 10 (Monday)",
     "root": "Giants",
-    "why": "If the Lions win, Sunday's Bears-Lions winner takes the North. If the Giants win, the Bears could win it even with a loss Sunday, by beating the Vikings while the Lions lose at Green Bay."
+    "why": "Hurt. The Lions are 12-3, tied with the Bears, so Sunday's Bears-Lions winner takes the North."
    }
   ],
   "sources": [
@@ -3223,8 +3622,8 @@
     "url": "https://www.espn.com/nfl/game/_/gameId/401873153"
    },
    {
-    "label": "ESPN game page: Giants at Lions",
-    "url": "https://www.espn.com/nfl/game/_/gameId/401873155"
+    "label": "ESPN: Lions 17, Giants 10",
+    "url": "https://www.espn.com/nfl/recap?gameId=401873155"
    },
    {
     "label": "Bears.com: up-to-date playoff scenarios (Dec. 27)",
@@ -3238,21 +3637,21 @@
  },
  "slobby": {
   "title": "Slobby's corner",
-  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. Week 16, Christmas with the Enemy, has the four families at Slobby's Christmas party in Chicago, per its description. It runs 11 minutes. On Monday he also posted Every NFL Team Reacts to Week 16.",
-  "url": "https://www.youtube.com/watch?v=1NQPe42uGEk",
+  "text": "Slobby the Bear makes The Four Families, a weekly series about the NFC North race. On Wednesday he posted Part 1 of Week 17, Bears vs. Lions: Battle for the North, 8 minutes. On Tuesday came NFC North Week 16 Reactions, with the Bears and Lions setting up a title showdown.",
+  "url": "https://www.youtube.com/watch?v=fAxcFaAacu4",
   "link_text": "Watch the video",
   "buttons": [
    {
+    "text": "New: Bears vs. Lions, Battle for the North: The Four Families, Week 17, Part 1 (8 min)",
+    "url": "https://www.youtube.com/watch?v=fAxcFaAacu4"
+   },
+   {
+    "text": "New: NFC North Week 16 Reactions, Bears & Lions Set Up a Title Showdown (9 min)",
+    "url": "https://www.youtube.com/watch?v=NA8M127moHA"
+   },
+   {
     "text": "New: The Four Families, Week 16: Christmas with the Enemy (11 min)",
     "url": "https://www.youtube.com/watch?v=1NQPe42uGEk"
-   },
-   {
-    "text": "New: Every NFL Team Reacts to Week 16 (3 min)",
-    "url": "https://www.youtube.com/watch?v=DcgPtCOeysw"
-   },
-   {
-    "text": "New: The Four Families, Week 15: The North at War (20 min)",
-    "url": "https://www.youtube.com/watch?v=SjSzH29U0Tc"
    }
   ],
   "sources": [
@@ -3452,8 +3851,32 @@
   },
   "posts": {
    "title": "What fans are saying",
-   "note": "From the comments on YouTube, read Monday, Dec. 28. A YouTube link opens the video, and the comment is under it.",
+   "note": "From the comments on YouTube, read Monday to Wednesday, Dec. 28 to 30. A YouTube link opens the video, and the comment is under it.",
    "items": [
+    {
+     "who": "A Bears fan in the comments on Bears Now",
+     "text": "Is tired of hearing the Bears should lose Sunday for a better matchup: \"We are the best, so let's show it\"",
+     "url": "https://www.youtube.com/watch?v=ocQQc4AraAA",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "A Bears fan in the comments on the Bears' channel",
+     "text": "Is going to a first NFL game Sunday and plans to bring a broom, to sweep the Lions.",
+     "url": "https://www.youtube.com/watch?v=rzXPLSyuUeM",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "A Bears fan in the comments on Bears Now",
+     "text": "Wants Dillon Thieneman in the rookie of the year talk: \"how is this getting overlooked\"",
+     "url": "https://www.youtube.com/watch?v=m9G2KgNzLAw",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "A Lions fan in the comments on Slobby the Bear",
+     "text": "Said Sunday would be a great game if Detroit weren't missing so many key players, Brian Branch now among them.",
+     "url": "https://www.youtube.com/watch?v=NA8M127moHA",
+     "link_text": "See it on YouTube"
+    },
     {
      "who": "A Bears fan in the comments on the Bears' channel",
      "text": "The most liked holiday joke: Thanksgiving, check. Christmas, check. \"Valentine's Day Incoming\", meaning the Super Bowl.",
@@ -3462,32 +3885,8 @@
     },
     {
      "who": "A Bears fan in the comments on Bears Now",
-     "text": "Called Monangai's diagnosis the best case and asked the Bears to rest him until the playoffs.",
-     "url": "https://www.youtube.com/watch?v=WaqvHi1VHas",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on Bears Now",
      "text": "Said the rookie center's high snaps were nerves: \"Snapping is fixable just needs to get some reps with Caleb.\"",
      "url": "https://www.youtube.com/watch?v=Q7hzbY789tI",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on the NFL's highlights",
-     "text": "\"CRAZY win for the Bears on Christmas!!! We're in the playoffs again!!!\"",
-     "url": "https://www.youtube.com/watch?v=Axi2ZDD1OlE",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Packers fan in the comments on the NFL's highlights",
-     "text": "\"GG Bears from a Packers fan. Merry Christmas!\"",
-     "url": "https://www.youtube.com/watch?v=Axi2ZDD1OlE",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on the Bears' channel",
-     "text": "Loved Caleb Williams' king-style coat at the podium. A lot of fans had fun with it.",
-     "url": "https://www.youtube.com/watch?v=Vh8HpIlb6Zw",
      "link_text": "See it on YouTube"
     }
    ]
@@ -3501,28 +3900,56 @@
  },
  "pressers": {
   "title": "Press conferences",
-  "note": "After the Packers game, from the Bears' official channel, newest first. Views read Monday, Dec. 28. Lions week press conferences start this week.",
+  "note": "After the Packers game and into Lions week, from the Bears' official channel, newest first. Views read Wednesday, Dec. 30.",
   "items": [
+   {
+    "day": "Wednesday, Dec 30: Lions week",
+    "title": "Caleb Williams on preparing for the Lions defense",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=_1148LIY6uw",
+    "note": "Quarterback. 11 minutes, posted Wednesday evening."
+   },
+   {
+    "day": "Wednesday, Dec 30: Lions week",
+    "title": "Ben Johnson lauds players and support staff for helping the Bears stay focused",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=Lt72pbcZ6ug",
+    "note": "Head coach. 11 minutes, about 16,000 views."
+   },
+   {
+    "day": "Tuesday, Dec 29: Lions week",
+    "title": "Ben Johnson on Bears-Lions: 'There's an excitement level with a game like this'",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=rzXPLSyuUeM",
+    "note": "Head coach. 14 minutes, 99,499 views."
+   },
+   {
+    "day": "Tuesday, Dec 29: Lions week",
+    "title": "Kalif Raymond and Austin Booker on the Lions",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=VZPZpM20vLE",
+    "note": "Receiver and defensive end. 9 minutes, 26,374 views."
+   },
    {
     "day": "Friday, Dec 25: after the Packers game",
     "title": "Bears postgame locker room interviews",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=bykGGkHYey8",
-    "note": "Players in the locker room. 20 minutes, 65,247 views."
+    "note": "Players in the locker room. 20 minutes, about 68,000 views."
    },
    {
     "day": "Friday, Dec 25: after the Packers game",
     "title": "Caleb Williams on the rivalry win: 'We are in a position to control our own destiny'",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=Vh8HpIlb6Zw",
-    "note": "Quarterback. 8 minutes, 72,734 views."
+    "note": "Quarterback. 8 minutes, about 76,000 views."
    },
    {
     "day": "Friday, Dec 25: after the Packers game",
     "title": "Ben Johnson on the 21-19 Christmas Day win",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=7Mzo3SQa014",
-    "note": "Head coach. 9 minutes, 107,924 views."
+    "note": "Head coach. 9 minutes, about 111,000 views."
    }
   ],
   "sources": [
@@ -3572,7 +3999,42 @@
    }
   ]
  },
- "week_picks": [],
+ "week_picks": [
+  {
+   "title": "Chicago Bears News On Dillon Thieneman & Coby Bryant + Zaire Franklin NOT EXPECTED To Get Suspended",
+   "channel": "Bears Now by Chat Sports, YouTube",
+   "url": "https://www.youtube.com/watch?v=m9G2KgNzLAw",
+   "note": "Tuesday's pick. 15 minutes. 39,764 views when read Tuesday evening. Posted Monday evening.",
+   "why": "The most watched all-Bears video since Monday evening's update. Harrison Graham covers the report that Zaire Franklin would not be suspended, which held up on Tuesday, plus news on Dillon Thieneman and Coby Bryant, per its title.",
+   "crowd": {
+    "n": 40,
+    "line": "Mostly about Dillon Thieneman. Fans want him in the rookie of the year talk and thanked the Vikings for passing on him. The rest were angry the league let Franklin off.",
+    "pushback": null,
+    "show_line": "3 comments praised the channel and its host; none were negative.",
+    "bears_pos": 17,
+    "bears_neg": 3,
+    "show_pos": 3,
+    "show_neg": 0
+   }
+  },
+  {
+   "title": "HUGE Kyle Monangai injury update from Ian Rapoport",
+   "channel": "Bears Now by Chat Sports, YouTube",
+   "url": "https://www.youtube.com/watch?v=WaqvHi1VHas",
+   "note": "Monday's pick. 12 minutes. 89,260 views when read Monday evening. Posted Sunday morning.",
+   "why": "The biggest Bears news since Christmas is Kyle Monangai's knee, and this is the most watched video on it. Harrison Graham walks through Ian Rapoport's report that Monangai has an MCL sprain and could be back for the playoffs, per the video's description.",
+   "crowd": {
+    "n": 40,
+    "line": "Relief. Most called it the best case and want him rested until the playoffs. Several said Zaire Franklin should still be punished.",
+    "pushback": null,
+    "show_line": "Few comments on the show itself: 2 thanked the host for the update and 1 said he was too doubtful about Monangai's return.",
+    "bears_pos": 21,
+    "bears_neg": 1,
+    "show_pos": 2,
+    "show_neg": 1
+   }
+  }
+ ],
  "replay": {
   "title": "Rewatch the game",
   "note": "Packers at Bears, Christmas Day. The full game was not on the NFL's channel when we looked Monday.",
@@ -3600,69 +4062,17 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together from 380 Bears fan comments and 19 Lions fan comments, out of 1,031 comments we read under 21 videos about the Packers game and the Lions game, read Monday, Dec. 28, through 5:15 PM ET. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together this week from 826 Bears fan comments and 151 Lions fan comments, out of 2,044 comments we read under 55 videos from Monday to Wednesday, Dec. 28 to 30, through 5:30 PM ET Wednesday. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "Thanksgiving ✅️ Christmas ✅️ Valentine's Day Incoming",
-   "who": "A Bears fan in the comments under Ben Johnson's postgame press conference",
-   "url": "https://www.youtube.com/watch?v=7Mzo3SQa014",
+   "text": "Man where did that regression energy go for my Bears?",
+   "who": "A Bears fan in the comments on The Paul Farrington Show",
+   "url": "https://www.youtube.com/watch?v=lPxiPIobE7s",
    "link_text": "See it on YouTube"
   },
   "bears": {
    "title": "What Bears fans are saying",
-   "mood": "Thrilled to be in the playoffs, furious about the Monangai play, and already looking at Detroit.",
+   "mood": "Confident about Sunday, glad to have Matt Milano, and tired of hearing that a loss might help.",
    "themes": [
-    {
-     "title": "Angry about the Monangai play",
-     "text": "The biggest topic by far. Fans say Zaire Franklin twisted Kyle Monangai's leg after the play on purpose, want a fine or a suspension, and can't believe there was no flag. A few Packers fans agreed it was wrong.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=-fqsGe9VpQM",
-       "text": "CHGO locker room (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=Axi2ZDD1OlE",
-       "text": "NFL highlights (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Relief on Monangai",
-     "text": "A wave of 25 posts and get-well wishes turned to relief when Ian Rapoport reported a sprained MCL. Most fans want him rested until the playoffs.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=WaqvHi1VHas",
-       "text": "Bears Now on the injury news (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=Q7hzbY789tI",
-       "text": "Bears Now fan reaction (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Give the rookie center time",
-     "text": "Most fans who mentioned Logan Jones say the high snaps were nerves that reps with Caleb Williams will fix, and that his blocking helped the run game. A few want Garrett Bradbury back.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=Q7hzbY789tI",
-       "text": "Bears Now (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=Vh8HpIlb6Zw",
-       "text": "Caleb Williams' press conference (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Caleb split the room",
-     "text": "Many praised Williams for running a run-first plan and making smart checks. About as many say he held the ball, took drive-killing sacks and has to solve the blitz before January.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=LjzEefSNGMU",
-       "text": "All Things QB film breakdown (comments)"
-      }
-     ]
-    },
     {
      "title": "Beat the Lions, win the North",
      "text": "Bears fans already have Sunday circled. Home field and extra rest come up a lot, and the score guesses so far have the Bears winning.",
@@ -3676,34 +4086,90 @@
        "text": "ChicagoFratBear (comments)"
       }
      ]
+    },
+    {
+     "title": "Do not even think about losing on purpose",
+     "text": "Some people say a loss Sunday would set up an easier playoff game. One of the most liked comments we read Wednesday called that a pathetic mindset, and others agreed. A few would still rather rest hurt players than risk another injury.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=ocQQc4AraAA",
+       "text": "Bears Now (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Welcome, Matt Milano",
+     "text": "Fans like adding a former All-Pro for the stretch run. Most call him depth with upside. A few point to his age and injuries and wonder how soon he will be in game shape.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=oAFM1JMeRhE",
+       "text": "Bears Now (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=ONYgQFvbwwY",
+       "text": "Just Another Year Chicago (comments)"
+      }
+     ]
+    },
+    {
+     "title": "No suspension, and fans are furious",
+     "text": "When word came that Zaire Franklin would not be suspended, the comments filled with anger at the league. Many brought up the comp picks the Bears did not get and said the NFL treats the Bears unfairly. A few said the players will remember it next season.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Hv0IOF9GRtE",
+       "text": "Just Another Year Chicago (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=m9G2KgNzLAw",
+       "text": "Bears Now (comments)"
+      }
+     ]
     }
    ]
   },
   "opp": {
    "title": "Bulletin board material: what Lions fans are saying",
-   "mood": "Sure the North is theirs, with a little respect for the Bears' run.",
+   "mood": "Worried about Brian Branch and the offensive line, and split on whether losing Sunday would be so bad.",
    "themes": [
     {
-     "title": "The North is ours",
-     "text": "A few Lions fans under a Bears video say the division title belongs to Detroit, and that the Bears can't stop Jahmyr Gibbs.",
+     "title": "Worried about the injury list",
+     "text": "Most Lions fan talk on Tuesday was about injuries: prayers for Branch, worry about the offensive line, and a few who would rather rest starters if the seed is safe.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=FhJLUGJxYug",
-       "text": "ChicagoFratBear (comments)"
+       "url": "https://www.youtube.com/watch?v=_X-G_FFjf20",
+       "text": "Lions Talk (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=NA8M127moHA",
+       "text": "Slobby the Bear (comments)"
       }
      ]
     },
     {
-     "title": "Some respect, and some grumbling",
-     "text": "Before Christmas one Lions fan said the Bears were on a heater and would win by about 10. After it, another joked the Bears get all the holiday TV games, and one expects a road playoff trip.",
+     "title": "Maybe the 5 seed is fine",
+     "text": "Several Lions fans say a wild card spot could bring an easier first game than the 2 seed. Others want nothing but the win. One said they have never wanted to beat Chicago this badly.",
      "links": [
       {
-       "url": "https://www.youtube.com/watch?v=xNEx70TkHmg",
-       "text": "Locked On Lions (comments)"
+       "url": "https://www.youtube.com/watch?v=MLFHzFPY6Yk",
+       "text": "Lions Talk, playoff seeding (comments)"
       },
       {
-       "url": "https://www.youtube.com/watch?v=cqyOo28iRYo",
-       "text": "Lions Talk (comments)"
+       "url": "https://www.youtube.com/watch?v=rR2VbNckWQo",
+       "text": "Lions Talk, injury news (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Ready for another shot",
+     "text": "After the win over the Giants, fans in the Lions' own comments turned to Chicago right away. Several called Sunday a chance to take the North back.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=oNUU5iad7I4",
+       "text": "Lions highlights (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=2nAl8TDmxt4",
+       "text": "Dan Campbell's press conference (comments)"
       }
      ]
     }
@@ -3719,43 +4185,59 @@
     "pos": 293,
     "neg": 53,
     "mixed": 34
+   },
+   {
+    "day": "Tue, Dec 29",
+    "line": "Title-game week: excited and confident at home, and angry the NFL did not suspend Franklin.",
+    "n": 149,
+    "pos": 120,
+    "neg": 9,
+    "mixed": 20
+   },
+   {
+    "day": "Wed, Dec 30",
+    "line": "Confident. Fans expect to win Sunday and do not want to hear about losing for a better matchup. About a third of the afternoon's comments came under two videos that asked fans to cheer.",
+    "n": 297,
+    "pos": 254,
+    "neg": 13,
+    "mixed": 30
    }
   ],
   "words": [
    {
-    "w": "Zaire Franklin",
-    "n": 109
-   },
-   {
-    "w": "Kyle Monangai",
-    "n": 99
+    "w": "the Lions",
+    "n": 200
    },
    {
     "w": "the Packers",
-    "n": 82
+    "n": 161
+   },
+   {
+    "w": "Zaire Franklin",
+    "n": 141
+   },
+   {
+    "w": "Kyle Monangai",
+    "n": 121
    },
    {
     "w": "Caleb Williams",
-    "n": 70
+    "n": 100
    },
    {
     "w": "the refs",
-    "n": 56
-   },
-   {
-    "w": "the Lions",
-    "n": 25
+    "n": 67
    },
    {
     "w": "Ben Johnson",
-    "n": 23
+    "n": 64
    },
    {
-    "w": "Logan Jones",
-    "n": 22
+    "w": "Matt Milano",
+    "n": 50
    }
   ],
-  "words_note": "Counted across the 1,031 comments read this game week.",
+  "words_note": "Counted across the 2,044 comments read this game week.",
   "sources": [
    {
     "label": "Comments under Ben Johnson's and Caleb Williams' press conferences (Bears)",
@@ -3772,6 +4254,46 @@
    {
     "label": "Comments under Lions fan videos (Locked On Lions, Lions Talk)",
     "url": "https://www.youtube.com/watch?v=xNEx70TkHmg"
+   },
+   {
+    "label": "Comments under Bears Now, Just Another Year Chicago and 104.3 The Score videos (Dec. 29)",
+    "url": "https://www.youtube.com/watch?v=gPj0gUIdM7s"
+   },
+   {
+    "label": "Comments under Ben Johnson's Tuesday press conference and Bears Weekly (Bears)",
+    "url": "https://www.youtube.com/watch?v=rzXPLSyuUeM"
+   },
+   {
+    "label": "Comments under First Things First and Slobby the Bear",
+    "url": "https://www.youtube.com/watch?v=NA8M127moHA"
+   },
+   {
+    "label": "Comments under the Lions' highlights, Dan Campbell's press conference and Lions Talk",
+    "url": "https://www.youtube.com/watch?v=oNUU5iad7I4"
+   },
+   {
+    "label": "Comments under Bears Now, Just Another Year Chicago, ChicagoFratBear and 104.3 The Score videos (Dec. 30)",
+    "url": "https://www.youtube.com/watch?v=ocQQc4AraAA"
+   },
+   {
+    "label": "Comments under the Bears' press conferences and Bears, etc. (Dec. 30)",
+    "url": "https://www.youtube.com/watch?v=VZPZpM20vLE"
+   },
+   {
+    "label": "Comments under Lions Talk and The NFL Guys videos (Dec. 30)",
+    "url": "https://www.youtube.com/watch?v=rR2VbNckWQo"
+   },
+   {
+    "label": "Hoge & Jahns with Stacey Dales (YouTube, Dec. 30)",
+    "url": "https://www.youtube.com/watch?v=l_FYT-u8cW8"
+   },
+   {
+    "label": "Richard Sherman picks Lions vs. Bears (YouTube, Dec. 29)",
+    "url": "https://www.youtube.com/watch?v=IN23_EJsH08"
+   },
+   {
+    "label": "The Paul Farrington Show (YouTube, Dec. 30)",
+    "url": "https://www.youtube.com/watch?v=lPxiPIobE7s"
    }
   ]
  },
@@ -3827,7 +4349,7 @@
  ],
  "fan_pbp": {
   "title": "Fan play-by-play: Bears 21, Packers 19",
-  "today": true,
+  "today": false,
   "note": "The game the way fans told it afterward. What fans said about each big moment, from the comments under the NFL's highlights and its final-minutes clip, the Bears' highlights and three Packers fan reaction videos, read Monday. The Bears Now live chat replay was not read. People are described, never named. It is the fans' view, not a poll and not ours.",
   "moments": [
    {
@@ -3901,53 +4423,53 @@
  },
  "fresh": {
   "title": "Fresh from your channels",
-  "note": "The newest Bears video from each channel you follow, and for the official channel its newest video that is not a press conference. Read Monday evening, Dec. 28.",
+  "note": "The newest Bears video from each channel you follow, and for the official channel its newest video that is not a press conference. Read Wednesday afternoon, Dec. 30.",
   "items": [
    {
-    "title": "1920 Football Drive: Monsters Across the Pond | 40 Years of the Chicago Bears in the UK",
+    "title": "Ben Johnson on Bears finding different ways to win | Bears, etc. Podcast",
     "channel": "Chicago Bears, YouTube",
-    "url": "https://www.youtube.com/watch?v=tSeLEJdVWhg",
-    "note": "17 minutes, 12,924 views. Posted Monday morning."
+    "url": "https://www.youtube.com/watch?v=Xs3jZ7m7Zl4",
+    "note": "40 minutes, 5,076 views. Posted Wednesday morning. A viewer says Johnson comes on at 7:15."
    },
    {
-    "title": "Chicago Bears Get A DOUBLE DOSE OF GREAT NEWS After NFL Week 16",
+    "title": "MAJOR Chicago Bears & Detroit Lions Injuries To Watch Before NFL Week 17",
     "channel": "Bears Now by Chat Sports, YouTube",
-    "url": "https://www.youtube.com/watch?v=sfl3w1rQZJ0",
-    "note": "11 minutes, 50,645 views. Posted Monday.",
+    "url": "https://www.youtube.com/watch?v=ocQQc4AraAA",
+    "note": "13 minutes, 21,704 views. Posted Wednesday morning, before the practice report.",
     "crowd": {
-     "n": 67,
-     "line": "Most answered the channel's poll with CHI (15 to 1) and said the Bears take the North on Jan 3 with home field and extra rest. Others wanted Franklin punished, asked who carries the ball with Monangai hurt, and wondered if a lower seed means an easier road.",
-     "pushback": "Three said the injury report the video cited comes from a reporter close to Franklin's agent and downplays the play.",
-     "show_line": "2 comments praised the channel and 1 said the captions get player names wrong; 6 rows were the channel's own promos or ads.",
-     "bears_pos": 32,
-     "bears_neg": 2,
+     "n": 55,
+     "line": "Asked to rate their confidence from 1 to 10, 14 of the 16 fans who gave a number said 7 or higher. The worry is injuries.",
+     "pushback": null,
+     "show_line": "2 comments were kind to the host and 1 did not like the gambling ads.",
+     "bears_pos": 29,
+     "bears_neg": 4,
      "show_pos": 2,
      "show_neg": 1
     }
    },
    {
-    "title": "BIG Bears Roster Moves & News | Jonah Jackson Injury Update + New RG & Coby Bryant",
+    "title": "NEW Bears Rosters Moves | 2 BIG Veterans WRs + Former USC Stars Join Bears for A Tryout | News",
     "channel": "Just Another Year Chicago, YouTube",
-    "url": "https://www.youtube.com/watch?v=GgQWmRkByW8",
-    "note": "10 minutes, 17,094 views. Posted Monday."
+    "url": "https://www.youtube.com/watch?v=ZCzyviynlCg",
+    "note": "10 minutes, 9,917 views. Posted Wednesday."
    },
    {
-    "title": "Ben Johnson has raised the bar so high for Bears that best reference points are the M...",
+    "title": "Cynthia Frelund previews Bears-Lions, talks Jeffery Simmons' Defensive Player of the Year case",
     "channel": "104.3 The Score, YouTube",
-    "url": "https://www.youtube.com/watch?v=lXSOlRDpSNU",
-    "note": "14 minutes, 1,008 views. Posted Monday afternoon."
+    "url": "https://www.youtube.com/watch?v=VDv6yFV_XhA",
+    "note": "17 minutes, 221 views half an hour after it went up. Posted Wednesday afternoon."
    },
    {
-    "title": "NFL MUST Punish Zaire Franklin?! + Monangai Injury Update!",
+    "title": "Devin Hester: Bears Are FINDING Ways to WIN Just Like 2006!",
     "channel": "ESPN Chicago, YouTube",
-    "url": "https://www.youtube.com/watch?v=x8z6wa26M5o",
-    "note": "22 minutes, 951 views. Posted Monday afternoon."
+    "url": "https://www.youtube.com/watch?v=D3j6AKGJtXI",
+    "note": "13 minutes, 1,829 views. Posted Tuesday."
    },
    {
-    "title": "Bills favorites vs Broncos, Steelers vs Panthers, Will Caleb Williams outduel Jordan Love?",
+    "title": "Chiefs reappear, 49ers fall, Bengals rise, Are the Bills or Bears the best team in the NFL?",
     "channel": "First Things First, YouTube",
-    "url": "https://www.youtube.com/watch?v=M0yU5e1zOXU",
-    "note": "31 minutes, 203,697 views. Posted Christmas Eve."
+    "url": "https://www.youtube.com/watch?v=5Psj-xBg_XE",
+    "note": "24 minutes, 158,447 views. Posted Tuesday. Danny Parkins' top ten teams, the Bears among them; the show then turns to basketball."
    },
    {
     "title": "Packers vs Bears: A MUST-WATCH Christmas Showdown!",
@@ -3964,27 +4486,130 @@
   ]
  },
  "daily_video": {
-  "title": "HUGE Kyle Monangai injury update from Ian Rapoport",
+  "title": "JUST IN: Chicago Bears Sign Former All-Pro + Ben Johnson SOUNDS OFF On Zaire Franklin",
   "channel": "Bears Now by Chat Sports, YouTube",
-  "url": "https://www.youtube.com/watch?v=WaqvHi1VHas",
-  "note": "12 minutes. 89,260 views when read Monday evening. Posted Sunday morning.",
-  "why": "The biggest Bears news since Christmas is Kyle Monangai's knee, and this is the most watched video on it. Harrison Graham walks through Ian Rapoport's report that Monangai has an MCL sprain and could be back for the playoffs, per the video's description.",
-  "picked": "2026-12-28",
+  "url": "https://www.youtube.com/watch?v=oAFM1JMeRhE",
+  "note": "15 minutes. 50,077 views when read Wednesday afternoon. Posted Tuesday evening.",
+  "why": "The most watched all-Bears video since Tuesday's update, not counting press conferences. Harrison Graham covers the Matt Milano signing and what Ben Johnson said about the play that hurt Kyle Monangai, per its description.",
+  "picked": "2026-12-30",
   "crowd": {
-   "n": 40,
-   "line": "Relief. Most called it the best case and want him rested until the playoffs. Several said Zaire Franklin should still be punished.",
+   "n": 53,
+   "line": "Fans mostly like the Milano signing as cheap depth, with a few worried about his age and injuries. Many of the other comments were still angry that Zaire Franklin was not suspended.",
    "pushback": null,
-   "show_line": "Few comments on the show itself: 2 thanked the host for the update and 1 said he was too doubtful about Monangai's return.",
-   "bears_pos": 21,
-   "bears_neg": 1,
-   "show_pos": 2,
-   "show_neg": 1
+   "show_line": "No comment we read rated the show itself.",
+   "bears_pos": 13,
+   "bears_neg": 3,
+   "show_pos": 0,
+   "show_neg": 0
   }
  },
  "_new": {
-  "date": "2026-12-28",
-  "on": false,
-  "since": "Fri, Dec 25",
-  "keys": []
+  "date": "2026-12-30",
+  "on": true,
+  "since": "Mon, Dec 28",
+  "keys": [
+   "daily_video|1c2c7c8f82",
+   "fan_pulse.bears.themes|03a4254557",
+   "fan_pulse.bears.themes|8b3f5cb43f",
+   "fan_pulse.bears.themes|d0c5cccd38",
+   "fan_pulse.opp.themes|02b3667af6",
+   "fan_pulse.opp.themes|7029396ff0",
+   "fan_pulse.opp.themes|e09ddfabfb",
+   "fan_pulse.quote|afd5cf2170",
+   "fan_pulse.trend|2d22d0a38a",
+   "fan_pulse.trend|3bc44b2ec7",
+   "fans.posts.items|72687714ca",
+   "fans.posts.items|7f817d16ea",
+   "fans.posts.items|a906313024",
+   "fans.posts.items|af6b49c58f",
+   "fresh.items|49597583af",
+   "fresh.items|4b59b84c4e",
+   "fresh.items|936b98b9ab",
+   "fresh.items|a30e99a5f3",
+   "fresh.items|a747132347",
+   "fresh.items|dc4038f0bc",
+   "injuries.rows|20dee73579",
+   "injuries.rows|2e607a1c9a",
+   "injuries.rows|45803f1a14",
+   "injuries.rows|509ecf3479",
+   "injuries.rows|6eca1f15e5",
+   "injuries.rows|71632df8fd",
+   "injuries.rows|822fd30beb",
+   "injuries.rows|c019c22650",
+   "injuries.rows|d1aa4ccd4b",
+   "injuries.rows|db99b29bba",
+   "injuries.rows|fe60d6a79f",
+   "ir.rows|0ac1b1ec0f",
+   "ir.rows|336c87141e",
+   "next_game.analysis|a0a53ae267",
+   "next_game.experts.rows|112cc4c68d",
+   "next_game.experts.rows|15dbc0488f",
+   "next_game.experts.rows|1b40c51e1a",
+   "next_game.experts.rows|3316bd7236",
+   "next_game.experts.rows|4100de8956",
+   "next_game.experts.rows|c7e84ed99d",
+   "next_game.experts.rows|d1759b3274",
+   "next_game.experts.rows|d7dcc87d27",
+   "next_game.line|65b5efc364",
+   "next_game.line|6ed63c95e0",
+   "next_game.line|aefdc30a21",
+   "next_game.opp_injuries.rows|44f4682dc0",
+   "next_game.opp_injuries.rows|7ec97ceae4",
+   "next_game.opp_injuries.rows|7f52a2094a",
+   "next_game.opp_injuries.rows|b169948e10",
+   "next_game.opp_injuries.rows|cfe9e755cd",
+   "next_game.opp_injuries.rows|d6da8a59c1",
+   "next_game.picks|092180fb00",
+   "next_game.picks|25026931da",
+   "next_game.picks|6a324fada7",
+   "next_game.picks|d8e40142ce",
+   "next_game.picks|dd1fc7e118",
+   "next_game.scouting|58388693cf",
+   "next_game.snapshot|39e220d361",
+   "next_game.snapshot|53eedd0726",
+   "next_game.watch|266b6e94bd",
+   "next_game.watch|74a243f41d",
+   "next_game.watch|7ce30b6cd1",
+   "odds.bears|2d508ed22d",
+   "opinions.national|3abf4cf147",
+   "opinions.national|5b128e8862",
+   "opinions.national|6eb7591510",
+   "opinions.national|9243d0890c",
+   "opinions.spotlight|45ac7babec",
+   "opinions.summary|af3b8e1e05",
+   "overview.consensus|02f8a08f45",
+   "overview.needs|2e5cd9115e",
+   "overview.needs|313457cabd",
+   "overview.needs|cb9e9e50dc",
+   "overview.week|75616a6e07",
+   "pressers.items|6bceac5b57",
+   "pressers.items|930e9b2976",
+   "pressers.items|94886d915e",
+   "pressers.items|d185e837c3",
+   "quick_hits|30cabb132c",
+   "quick_hits|406fa0efff",
+   "quick_hits|414768880a",
+   "quick_hits|46e35468f5",
+   "quick_hits|4a081e36b5",
+   "quick_hits|6a977a607c",
+   "quick_hits|72fda6f825",
+   "quick_hits|de480f7726",
+   "rankings.rows|0923de5d4c",
+   "rankings.rows|410134f3e2",
+   "rankings.rows|51a5f7609a",
+   "rankings.rows|568a3333e5",
+   "rankings.rows|870c11a7bf",
+   "rankings.rows|8a6335f1bc",
+   "rankings.rows|901afcc704",
+   "rankings.rows|95cce5a772",
+   "rooting.rows|1d96f3d2bf",
+   "roster.items|964e0ae31f",
+   "roster.items|a5548e8eb2",
+   "slobby|142c69c9a7",
+   "standings.division|565ebb6a90",
+   "standings.nfc|75a174628e",
+   "week_picks|78d40b5bea",
+   "week_picks|dac8e1b6dc"
+  ]
  }
 }
