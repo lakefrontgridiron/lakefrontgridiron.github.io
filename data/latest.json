@@ -3,8 +3,8 @@
  "date_label": "Thursday, December 31, 2026",
  "issue": 21,
  "week_label": "Week 17: Lions week",
- "headline": "Caleb Williams is a Pro Bowler, and so are three more Bears.",
- "dek": "Joe Thuney, Darnell Wright and Jeffery Simmons made it too. On Sunday at Soldier Field, the winner of Bears-Lions takes the NFC North.",
+ "headline": "Darnell Wright and Jonah Jackson missed practice. So did Jahmyr Gibbs.",
+ "dek": "Both Bears linemen have back injuries. Gibbs ran for 205 yards on the Bears on Thanksgiving. One practice is left before Sunday's game decides the NFC North.",
  "scoreboard": {
   "label": "Final at Soldier Field, Christmas Day",
   "us": "Bears 21",
@@ -19,21 +19,22 @@
  },
  "overview": {
   "consensus": [
-   "The pick is the Bears, at home, but not by much. Most of the first score predictions and almost every new power ranking have them ahead of Detroit, and the line has moved to Bears by 5.5. The worry is Detroit's pass rush against a line that was missing Jonah Jackson at practice, and Jahmyr Gibbs, who ran for 205 yards on the Bears on Thanksgiving. The argument is how much Detroit's injuries matter: another tackle is out for the season and Brian Branch is in the concussion protocol."
+   "The pick is the Bears, at home, but not by much. Most of the first score predictions and almost every new power ranking have them ahead of Detroit, and the line has moved to Bears by 5.5. The worry is Detroit's pass rush against a line that was missing Jonah Jackson and Darnell Wright at practice Thursday, and Jahmyr Gibbs, who ran for 205 yards on the Bears on Thanksgiving. The argument is how much Detroit's injuries matter: another tackle is out for the season and Brian Branch is in the concussion protocol."
   ],
   "week": [
+   "Two starters on the Bears line, right tackle Darnell Wright and right guard Jonah Jackson, missed practice Thursday with back injuries. Center Garrett Bradbury hurt his elbow during practice and was limited. If Wright can't play, the Sun-Times says the Bears could move Joe Thuney to left tackle and Theo Benedet to the right side. For Detroit, Jahmyr Gibbs did not practice. The Lions list an ankle injury. After Monday's game he had talked about a bruised hip.",
+   "There was better news too. Jaylon Johnson came back from his illness and practiced in full, and so did Coby Bryant again. The Sun-Times says Bryant is trending toward his first game of the season on Sunday. For the Lions, tackles Blake Miller and Devin Cochran practiced in full, and safety Brian Branch, in the concussion protocol, was out again. Both teams' final reports are likely Friday.",
    "Four Bears made the Pro Bowl on Wednesday night: Caleb Williams, Joe Thuney, Darnell Wright and Jeffery Simmons. Williams is the first Bears quarterback picked outright since Jim McMahon in 1985, and he finished first in the fan vote. Some Lions fans had campaigned for him because the pick raises his contract option for 2028 by about $14 million. Asked about it, Williams said it was smart and funny. The league also fined Packers linebacker Zaire Franklin $17,911, with no suspension, for the play that hurt Kyle Monangai.",
-   "On the injury front, six Bears missed practice Wednesday, and Coby Bryant practiced in full. The Sun-Times says all signs point to the Bears activating him for his first game of the season. Detroit listed six players as out of practice, with safety Brian Branch in the concussion protocol, and tackle Chris Hubbard is done for the season. The next Bears report is due this afternoon.",
    "Where it leaves them: 12-3, level with Detroit but ahead on the Thanksgiving win, and one game behind San Francisco for the No. 1 seed with two to play. Win Sunday and the North is theirs. The line has moved to Bears by 5.5, per ESPN."
   ],
   "needs": [
    {
     "title": "Stop Gibbs.",
-    "text": "Jahmyr Gibbs ran for 205 yards and 3 touchdowns on the Bears on Thanksgiving. The Bears allow 4.7 yards a carry, 29th. He has a bruised hip and says he will play, per NBC Sports."
+    "text": "Jahmyr Gibbs ran for 205 yards and 3 touchdowns on the Bears on Thanksgiving. The Bears allow 4.7 yards a carry, 29th. He missed practice Thursday with an ankle injury, per DetroitLions.com."
    },
    {
     "title": "Keep Caleb upright.",
-    "text": "Detroit leads the NFL with 3.7 sacks a game. Guard Jonah Jackson missed practice Wednesday with a back injury, and tackle Darnell Wright was limited with one."
+    "text": "Detroit leads the NFL with 3.7 sacks a game. Right guard Jonah Jackson and right tackle Darnell Wright both missed practice Thursday with back injuries."
    },
    {
     "title": "Throw on them.",
@@ -41,6 +42,18 @@
    }
   ],
   "sources": [
+   {
+    "label": "Shaw Local: Thursday's Bears injury report (Dec. 31)",
+    "url": "https://www.shawlocal.com/bears/2026/12/31/chicago-bears-injury-report-darnell-wright-jonah-jackson-miss-practice-ahead-of-playing-lions/"
+   },
+   {
+    "label": "Sun-Times: Thursday at Halas Hall (Dec. 31)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/31/bears-practice-report-time-to-worry-about-offensive-line-injuries"
+   },
+   {
+    "label": "DetroitLions.com: official practice report, Thursday, Dec. 31",
+    "url": "https://www.detroitlions.com/news/lions-at-bears-practice-report-dec-31-branch-miller-gibbs"
+   },
    {
     "label": "Bears.com: four Bears picked for the Pro Bowl (Dec. 30)",
     "url": "https://www.chicagobears.com/news/four-bears-players-selected-to-nfc-pro-bowl-team-2027"
@@ -141,7 +154,7 @@
    },
    {
     "label": "Line",
-    "value": "Bears by 5.5, total 49.5, per ESPN (Wednesday, Dec. 30). It opened at Bears by 3.5, per CBS Sports."
+    "value": "Bears by 5.5, total 50.5, per FanDuel on NFL.com (Thursday, Dec. 31). It opened at Bears by 3.5, per CBS Sports."
    }
   ],
   "scouting": [
@@ -387,15 +400,25 @@
    ]
   },
   "opp_injuries": {
-   "note": "The Lions' first report is out. They held a walkthrough Wednesday, Dec. 30, so the practice levels are the team's estimates. Six players were listed as not practicing. Jahmyr Gibbs, who has a bruised hip, was not on the report and says he will play. Tyler Lacy and Christian Izien are off the report too. Game status comes with the final report, likely Friday.",
+   "note": "Two reports are in. Six Lions did not practice Thursday, Dec. 31, Jahmyr Gibbs among them, and three were limited. Wednesday was a walkthrough, so those practice levels are the team's estimates. Game status comes with the final report, likely Friday.",
    "rows": [
+    {
+     "player": "Jahmyr Gibbs",
+     "pos": "RB",
+     "injury": "Ankle",
+     "status": "New on the report Thursday. After Monday's game he talked about a bruised hip and said he would play, per NBC Sports.",
+     "wed": "-",
+     "thu": "DNP",
+     "fri": "-",
+     "game": "Not out yet"
+    },
     {
      "player": "Brian Branch",
      "pos": "DB",
      "injury": "Concussion",
      "status": "Campbell said Wednesday it will be \"down to the wire.\" It is his second concussion of the season, per Yahoo Sports.",
      "wed": "DNP",
-     "thu": "-",
+     "thu": "DNP",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -405,7 +428,7 @@
      "injury": "Knee",
      "status": "Hurt Monday against the Giants and out for the season, Campbell said. He had been starting for Penei Sewell at left tackle.",
      "wed": "DNP",
-     "thu": "-",
+     "thu": "DNP",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -413,9 +436,9 @@
      "player": "Kelvin Beachum",
      "pos": "OL",
      "injury": "Triceps",
-     "status": "Listed as not practicing Wednesday.",
+     "status": "Has missed both practices.",
      "wed": "DNP",
-     "thu": "-",
+     "thu": "DNP",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -423,9 +446,9 @@
      "player": "Thomas Harper",
      "pos": "S",
      "injury": "Ankle",
-     "status": "Listed as not practicing Wednesday.",
+     "status": "Has missed both practices.",
      "wed": "DNP",
-     "thu": "-",
+     "thu": "DNP",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -435,7 +458,7 @@
      "injury": "Personal",
      "status": "Not listed with an injury.",
      "wed": "DNP",
-     "thu": "-",
+     "thu": "DNP",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -443,29 +466,9 @@
      "player": "Sione Vaki",
      "pos": "RB",
      "injury": "Ribs",
-     "status": "Listed as not practicing Wednesday.",
+     "status": "Back at practice Thursday.",
      "wed": "DNP",
-     "thu": "-",
-     "fri": "-",
-     "game": "Not out yet"
-    },
-    {
-     "player": "Blake Miller",
-     "pos": "T",
-     "injury": "Knee",
-     "status": "Has not played since Week 14. Campbell said he will know more after Thursday's full practice.",
-     "wed": "Limited",
-     "thu": "-",
-     "fri": "-",
-     "game": "Not out yet"
-    },
-    {
-     "player": "Devin Cochran",
-     "pos": "OL",
-     "injury": "Knee",
-     "status": "Has a chance to return this week, per Lions On SI.",
-     "wed": "Limited",
-     "thu": "-",
+     "thu": "Limited",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -473,9 +476,39 @@
      "player": "Larry Borom",
      "pos": "OL",
      "injury": "Ankle",
-     "status": "Listed as limited Wednesday.",
+     "status": "Limited both days.",
      "wed": "Limited",
-     "thu": "-",
+     "thu": "Limited",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "DJ Wonnum",
+     "pos": "EDGE",
+     "injury": "Back",
+     "status": "New on the report Thursday.",
+     "wed": "-",
+     "thu": "Limited",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Blake Miller",
+     "pos": "T",
+     "injury": "Knee",
+     "status": "Has not played since Week 14. Full practice Thursday.",
+     "wed": "Limited",
+     "thu": "Full",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Devin Cochran",
+     "pos": "OL",
+     "injury": "Knee",
+     "status": "Full practice Thursday. Has a chance to return this week, per Lions On SI.",
+     "wed": "Limited",
+     "thu": "Full",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -485,7 +518,7 @@
      "injury": "Ribs",
      "status": "Played Monday with a broken rib and had 104 receiving yards, per ESPN.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -495,7 +528,7 @@
      "injury": "Ankle",
      "status": "Missed the Vikings game.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -503,9 +536,9 @@
      "player": "Giovanni Manu",
      "pos": "OL",
      "injury": "Achilles",
-     "status": "Listed as full Wednesday.",
+     "status": "Listed as full both days.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -513,9 +546,9 @@
      "player": "Ennis Rakestraw Jr.",
      "pos": "CB",
      "injury": "Shoulder",
-     "status": "Listed as full Wednesday.",
+     "status": "Listed as full both days.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
      "fri": "-",
      "game": "Not out yet"
     },
@@ -523,14 +556,28 @@
      "player": "Malcolm Rodriguez",
      "pos": "LB",
      "injury": "Ankle",
-     "status": "Listed as full Wednesday.",
+     "status": "Listed as full both days.",
      "wed": "Full",
-     "thu": "-",
+     "thu": "Full",
+     "fri": "-",
+     "game": "Not out yet"
+    },
+    {
+     "player": "Jake Bates",
+     "pos": "K",
+     "injury": "Personal",
+     "status": "Not listed with an injury. Back at practice Thursday.",
+     "wed": "DNP",
+     "thu": "Full",
      "fri": "-",
      "game": "Not out yet"
     }
    ],
    "sources": [
+    {
+     "label": "DetroitLions.com: official practice report, Thursday, Dec. 31",
+     "url": "https://www.detroitlions.com/news/lions-at-bears-practice-report-dec-31-branch-miller-gibbs"
+    },
     {
      "label": "DetroitLions.com: official practice report, Wednesday, Dec. 30",
      "url": "https://www.detroitlions.com/news/lions-at-bears-practice-report-dec-30-branch-stbrown-miller"
@@ -801,20 +848,24 @@
    {
     "label": "SnapRadar Sports: kickoff weather, from the National Weather Service (Dec. 30)",
     "url": "https://snapradarsports.com/nfl/weather/lions-at-bears"
+   },
+   {
+    "label": "NFL.com: Week 17 picks, with the FanDuel line (Dec. 31)",
+    "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season"
    }
   ],
   "line": [
    {
     "label": "Spread",
-    "value": "Bears by 5.5, per ESPN, Wednesday, Dec. 30. It opened at Bears by 3.5, per CBS Sports, and was 4.5 on Tuesday."
+    "value": "Bears by 5.5, per FanDuel on NFL.com, Thursday, Dec. 31, 2:15 PM ET, before the practice reports came out. It opened at Bears by 3.5, per CBS Sports, and was 4.5 on Tuesday."
    },
    {
     "label": "Moneyline",
-    "value": "Bears -229, Lions +190, per ESPN."
+    "value": "Bears -255, Lions +210, per FanDuel on NFL.com (Dec. 31)."
    },
    {
     "label": "Total",
-    "value": "49.5, per ESPN (Dec. 30)."
+    "value": "50.5, per FanDuel on NFL.com (Dec. 31)."
    }
   ],
   "picks": [
@@ -1030,6 +1081,54 @@
      "opp": 34,
      "url": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-17-picks-143000949.html",
      "via": "as carried by Yahoo Sports"
+    },
+    {
+     "who": "Pete Prisco",
+     "outlet": "CBS Sports",
+     "winner": "Bears",
+     "bears": 23,
+     "opp": 21,
+     "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/"
+    },
+    {
+     "who": "Jeremy Bergman",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 24,
+     "opp": 20,
+     "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season"
+    },
+    {
+     "who": "Brooke Cersosimo",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 26,
+     "opp": 23,
+     "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season"
+    },
+    {
+     "who": "Gennaro Filice",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 27,
+     "opp": 23,
+     "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season"
+    },
+    {
+     "who": "Bobby Kownack",
+     "outlet": "NFL.com",
+     "winner": "Lions",
+     "bears": 27,
+     "opp": 30,
+     "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season"
+    },
+    {
+     "who": "Dan Parr",
+     "outlet": "NFL.com",
+     "winner": "Bears",
+     "bears": 26,
+     "opp": 23,
+     "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season"
     }
    ],
    "sources": [
@@ -1084,6 +1183,14 @@
     {
      "label": "Stadium Rant: Week 17 picks, on Yahoo Sports",
      "url": "https://sports.yahoo.com/nfl/articles/2026-nfl-week-17-picks-143000949.html"
+    },
+    {
+     "label": "CBS Sports: Pete Prisco, Week 17 picks",
+     "url": "https://www.cbssports.com/nfl/news/pete-priscos-week-17-nfl-picks-odds-predictions/"
+    },
+    {
+     "label": "NFL.com: Week 17 picks (Dec. 31)",
+     "url": "https://www.nfl.com/news/nfl-picks-week-17-2026-nfl-season"
     }
    ]
   }
@@ -1165,15 +1272,15 @@
  ],
  "numbers_note": "Sources: the ESPN box score, Bears.com (recap and the safeties story) and ESPN's game story.",
  "injuries": {
-  "note": "The first report of the week is out. Six Bears did not practice Wednesday, Dec. 30, three were limited, and Coby Bryant and Zavier Scott practiced in full, per Shaw Local and the Sun-Times. Bryant and Scott are still on injured reserve and must be activated to play. Game status comes with the final report, likely Friday.",
+  "note": "Two reports are in. Seven Bears did not practice Thursday, Dec. 31, three were limited, and Jaylon Johnson, Coby Bryant and Zavier Scott practiced in full, per Shaw Local. Bryant and Scott are still on injured reserve and must be activated to play. Game status comes with the final report, likely Friday.",
   "rows": [
    {
-    "player": "Kyle Monangai",
-    "pos": "RB",
-    "injury": "Knee, sprained MCL",
-    "status": "The Bears expect him to miss at least this game, per the Sun-Times. He could be back for the playoffs.",
-    "wed": "DNP",
-    "thu": "-",
+    "player": "Darnell Wright",
+    "pos": "T",
+    "injury": "Back",
+    "status": "Limited Wednesday, then missed Thursday. The Sun-Times says the Bears could move Joe Thuney to left tackle and Theo Benedet to the right side if he is out.",
+    "wed": "Limited",
+    "thu": "DNP",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1181,9 +1288,19 @@
     "player": "Jonah Jackson",
     "pos": "G",
     "injury": "Back",
-    "status": "Left the Packers game. Ben Johnson has called him day to day.",
+    "status": "Left the Packers game and has missed both practices. Luke Newman worked in his spot Thursday, per Shaw Local.",
     "wed": "DNP",
-    "thu": "-",
+    "thu": "DNP",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Kyle Monangai",
+    "pos": "RB",
+    "injury": "Knee, sprained MCL",
+    "status": "The Bears expect him to miss at least this game, per the Sun-Times. He could be back for the playoffs.",
+    "wed": "DNP",
+    "thu": "DNP",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1193,17 +1310,17 @@
     "injury": "Hamstring",
     "status": "Johnson said he will be \"a little bit longer,\" per Shaw Local.",
     "wed": "DNP",
-    "thu": "-",
+    "thu": "DNP",
     "fri": "-",
     "game": "Not out yet"
    },
    {
-    "player": "Jaylon Johnson",
-    "pos": "CB",
+    "player": "Cam Lewis",
+    "pos": "S",
     "injury": "Illness",
-    "status": "New on the report this week.",
-    "wed": "DNP",
-    "thu": "-",
+    "status": "New on the report Thursday. He practiced Wednesday.",
+    "wed": "-",
+    "thu": "DNP",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1213,7 +1330,7 @@
     "injury": "Kidney",
     "status": "New on the report this week.",
     "wed": "DNP",
-    "thu": "-",
+    "thu": "DNP",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1223,7 +1340,7 @@
     "injury": "Hamstring",
     "status": "Missed the Packers game.",
     "wed": "DNP",
-    "thu": "-",
+    "thu": "DNP",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1233,17 +1350,7 @@
     "injury": "Hamstring",
     "status": "New on the report this week. He came back from a concussion on Christmas and had an interception.",
     "wed": "Limited",
-    "thu": "-",
-    "fri": "-",
-    "game": "Not out yet"
-   },
-   {
-    "player": "Darnell Wright",
-    "pos": "T",
-    "injury": "Back",
-    "status": "New on the report this week.",
-    "wed": "Limited",
-    "thu": "-",
+    "thu": "Limited",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1253,7 +1360,27 @@
     "injury": "Knee",
     "status": "Back at practice after missing two games.",
     "wed": "Limited",
-    "thu": "-",
+    "thu": "Limited",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Garrett Bradbury",
+    "pos": "C",
+    "injury": "Elbow",
+    "status": "Hurt during Thursday's practice, per the Sun-Times.",
+    "wed": "-",
+    "thu": "Limited",
+    "fri": "-",
+    "game": "Not out yet"
+   },
+   {
+    "player": "Jaylon Johnson",
+    "pos": "CB",
+    "injury": "Illness",
+    "status": "Back at practice Thursday.",
+    "wed": "DNP",
+    "thu": "Full",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1261,9 +1388,9 @@
     "player": "Coby Bryant",
     "pos": "S",
     "injury": "Knee",
-    "status": "Johnson said he could \"potentially\" play his first game of the season Sunday, per Shaw Local. The Sun-Times says all signs point to the Bears activating him.",
+    "status": "The Sun-Times says he continues to trend toward making his Bears debut Sunday.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
     "game": "Not out yet"
    },
@@ -1273,12 +1400,20 @@
     "injury": "Thumb",
     "status": "His practice window is open.",
     "wed": "Full",
-    "thu": "-",
+    "thu": "Full",
     "fri": "-",
     "game": "Not out yet"
    }
   ],
   "sources": [
+   {
+    "label": "Shaw Local: Thursday's Bears injury report (Dec. 31)",
+    "url": "https://www.shawlocal.com/bears/2026/12/31/chicago-bears-injury-report-darnell-wright-jonah-jackson-miss-practice-ahead-of-playing-lions/"
+   },
+   {
+    "label": "Sun-Times: Thursday at Halas Hall (Dec. 31)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/31/bears-practice-report-time-to-worry-about-offensive-line-injuries"
+   },
    {
     "label": "Shaw Local: Wednesday's Bears injury report (Dec. 30)",
     "url": "https://www.shawlocal.com/bears/2026/12/30/chicago-bears-injury-report-jonah-jackson-misses-practice-ahead-of-lions-game/"
@@ -1308,6 +1443,10 @@
  "roster": {
   "title": "Roster moves and team news",
   "items": [
+   {
+    "text": "Thursday, Dec. 31: Rome Odunze won the media's Good Guy award, given in honor of the late ESPN reporter Jeff Dickerson, per the Sun-Times.",
+    "url": "https://chicago.suntimes.com/bears/2026/12/31/bears-practice-report-time-to-worry-about-offensive-line-injuries"
+   },
    {
     "text": "Wednesday, Dec. 30, Bears.com: four Bears made the Pro Bowl: Caleb Williams, Joe Thuney, Darnell Wright and Jeffery Simmons. It is the most Bears picked since eight in 2018. There is no Pro Bowl game this season.",
     "url": "https://www.chicagobears.com/news/four-bears-players-selected-to-nfc-pro-bowl-team-2027"
@@ -2148,7 +2287,7 @@
  "archive": [
   [
    "2026-12-31",
-   "Thu Dec 31: Caleb Williams is a Pro Bowler, and so are three more Bears.",
+   "Thu Dec 31: Darnell Wright and Jonah Jackson missed practice. So did Jahmyr Gibbs.",
    "Week 17 vs Lions"
   ],
   [
@@ -2288,6 +2427,30 @@
  "countdown_label": "vs Lions, Soldier Field, Sun Jan 3, 4:25 PM ET",
  "quick_hits": [
   {
+   "who": "Shaw Local",
+   "text": "Right tackle Darnell Wright and right guard Jonah Jackson missed practice Thursday, both with back injuries. While reporters watched, Theo Benedet worked at right tackle, Jordan McFadden at left tackle and Luke Newman at right guard.",
+   "url": "https://www.shawlocal.com/bears/2026/12/31/chicago-bears-injury-report-darnell-wright-jonah-jackson-miss-practice-ahead-of-playing-lions/",
+   "link_text": "Shaw Local"
+  },
+  {
+   "who": "DetroitLions.com",
+   "text": "Jahmyr Gibbs did not practice Thursday and is listed with an ankle injury. Brian Branch was out again. Tackles Blake Miller and Devin Cochran practiced in full.",
+   "url": "https://www.detroitlions.com/news/lions-at-bears-practice-report-dec-31-branch-miller-gibbs",
+   "link_text": "DetroitLions.com"
+  },
+  {
+   "who": "Sun-Times",
+   "text": "Garrett Bradbury, who lost the center job to rookie Logan Jones last week, hurt his elbow in practice Thursday. Jaylon Johnson is back from his illness, and Coby Bryant is trending toward playing Sunday.",
+   "url": "https://chicago.suntimes.com/bears/2026/12/31/bears-practice-report-time-to-worry-about-offensive-line-injuries",
+   "link_text": "Sun-Times"
+  },
+  {
+   "who": "Sun-Times",
+   "text": "Zaire Franklin told Green Bay reporters Thursday that he reached out to Kyle Monangai on social media. He still says he is not a dirty player.",
+   "url": "https://chicago.suntimes.com/bears/2026/12/31/bears-packers-lb-zaire-franklin-kyle-monangai-reached-out-twist-knee-nfl",
+   "link_text": "Sun-Times"
+  },
+  {
    "who": "Bears.com",
    "text": "Caleb Williams, Joe Thuney, Darnell Wright and Jeffery Simmons made the Pro Bowl. It is the first for Williams and Wright, and the fifth for Thuney and Simmons.",
    "url": "https://www.chicagobears.com/news/four-bears-players-selected-to-nfc-pro-bowl-team-2027",
@@ -2312,40 +2475,10 @@
    "link_text": "ESPN"
   },
   {
-   "who": "DetroitLions.com",
-   "text": "Six Lions were listed as missing practice Wednesday: Brian Branch, Kerby Joseph, Thomas Harper, Kelvin Beachum, Chris Hubbard and Sione Vaki. Amon-Ra St. Brown was listed as full, and Jahmyr Gibbs was not on the report.",
-   "url": "https://www.detroitlions.com/news/lions-at-bears-practice-report-dec-30-branch-stbrown-miller",
-   "link_text": "DetroitLions.com"
-  },
-  {
-   "who": "Sun-Times",
-   "text": "Six Bears missed practice Wednesday: Monangai, Jonah Jackson, Gordon, Jaylon Johnson, Roush and Buddy Johnson. Thieneman (hamstring) and Wright (back) were limited.",
-   "url": "https://chicago.suntimes.com/bears/2026/12/30/bears-report-6-players-miss-practice",
-   "link_text": "Sun-Times"
-  },
-  {
-   "who": "Shaw Local",
-   "text": "Coby Bryant practiced in full, and Ben Johnson said he could \"potentially\" play his first game of the season against the Lions.",
-   "url": "https://www.shawlocal.com/bears/2026/12/30/chicago-bears-injury-report-jonah-jackson-misses-practice-ahead-of-lions-game/",
-   "link_text": "Shaw Local"
-  },
-  {
    "who": "Lions On SI",
    "text": "Lions tackle Chris Hubbard is out for the season with a knee injury from Monday night. He had been filling in for Penei Sewell.",
    "url": "https://www.si.com/nfl/lions/onsi/detroit-lions-injury-updates-blake-miller-chris-hubbard-devin-cochran",
    "link_text": "Lions On SI"
-  },
-  {
-   "who": "Yahoo Sports",
-   "text": "Dan Campbell says Brian Branch will be \"down to the wire\" for Sunday. He is in the concussion protocol.",
-   "url": "https://sports.yahoo.com/nfl/articles/brian-branch-injury-status-lions-195628560.html",
-   "link_text": "Yahoo Sports"
-  },
-  {
-   "who": "NBC Sports",
-   "text": "Jahmyr Gibbs has a bruised hip and says he will play Sunday. He sat out the last series against the Giants.",
-   "url": "https://www.nbcsports.com/fantasy/football/player-news/2026-12-29/gibbs-says-he-has-bone-bruise-will-play-week-17",
-   "link_text": "NBC Sports"
   },
   {
    "who": "ESPN",
@@ -2379,7 +2512,7 @@
     "player": "Coby Bryant",
     "pos": "S",
     "injury": "Knee",
-    "back": "Practiced in full Wednesday, Dec. 30, and the Sun-Times says all signs point to the Bears activating him for the Lions game. His 21-day practice window opened Dec. 16 and runs out Wednesday, Jan. 6, per Windy City Gridiron. He hurt his knee on Aug. 3 and has not played this season."
+    "back": "Practiced in full Wednesday and Thursday, and the Sun-Times says he is trending toward making his Bears debut Sunday. His 21-day practice window opened Dec. 16 and runs out Wednesday, Jan. 6, per Windy City Gridiron. He hurt his knee on Aug. 3 and has not played this season."
    },
    {
     "player": "Devin Bush",
@@ -2403,7 +2536,7 @@
     "player": "Zavier Scott",
     "pos": "RB",
     "injury": "Wrist (listed as thumb on this week's report)",
-    "back": "Practiced in full Wednesday, Dec. 30, per Shaw Local. Not activated for the Packers game. His 21-day practice window opened Tuesday, Dec. 22, per Yardbarker and Pro Football Rumors."
+    "back": "Practiced in full Wednesday and Thursday, per Shaw Local. Not activated for the Packers game. His 21-day practice window opened Tuesday, Dec. 22, per Yardbarker and Pro Football Rumors."
    },
    {
     "player": "Dayo Odeyingbo",
@@ -2443,6 +2576,14 @@
    }
   ],
   "sources": [
+   {
+    "label": "Shaw Local: Thursday's Bears injury report (Dec. 31)",
+    "url": "https://www.shawlocal.com/bears/2026/12/31/chicago-bears-injury-report-darnell-wright-jonah-jackson-miss-practice-ahead-of-playing-lions/"
+   },
+   {
+    "label": "Sun-Times: Thursday at Halas Hall (Dec. 31)",
+    "url": "https://chicago.suntimes.com/bears/2026/12/31/bears-practice-report-time-to-worry-about-offensive-line-injuries"
+   },
    {
     "label": "Sun-Times: six Bears miss practice (Dec. 30)",
     "url": "https://chicago.suntimes.com/bears/2026/12/30/bears-report-6-players-miss-practice"
@@ -3730,7 +3871,7 @@
    "tab": "today"
   },
   {
-   "text": "The expert picks keep coming: 15 of 21 score predictions have the Bears, and the average is Bears 27, Lions 25.",
+   "text": "The expert picks keep coming: 20 of 27 score predictions have the Bears, and the average is Bears 27, Lions 25.",
    "tab": "next-game"
   },
   {
@@ -3746,7 +3887,7 @@
    "tab": "today"
   }
  ],
- "updated_label": "Thu Dec 31, 11:28 AM ET",
+ "updated_label": "Thu Dec 31, 5:05 PM ET",
  "kickoff_iso": "2027-01-03T16:25:00-05:00",
  "leaders": {
   "rows": [
@@ -4113,6 +4254,24 @@
    "note": "From the comments on YouTube, read Monday to Thursday, Dec. 28 to 31. A YouTube link opens the video, and the comment is under it.",
    "items": [
     {
+     "who": "A Bears fan in the comments on the NFL's Lions-Bears preview",
+     "text": "Is going to a first NFL game Sunday. Bought the tickets in September and had no idea the division would be riding on it.",
+     "url": "https://www.youtube.com/watch?v=NDA4FymamnU",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "One of the most liked comments on the same preview",
+     "text": "\"You'd think the Bears were 3-12 by the sound of this preview.\"",
+     "url": "https://www.youtube.com/watch?v=NDA4FymamnU",
+     "link_text": "See it on YouTube"
+    },
+    {
+     "who": "A Lions fan in the comments on Lions Digest",
+     "text": "Has had enough of the injuries and asks for some mercy: \"try not to hate on us so bad my Chicago friends\"",
+     "url": "https://www.youtube.com/watch?v=9UszR6GJuUk",
+     "link_text": "See it on YouTube"
+    },
+    {
      "who": "A Bears fan in the comments on The Rich Eisen Show",
      "text": "Is 80, saw George Blanda play at Wrigley, and plans to stick around because this could be the best decade the Bears have ever had.",
      "url": "https://www.youtube.com/watch?v=e-DwNvkalmY",
@@ -4135,18 +4294,6 @@
      "text": "Is tired of hearing the Bears should lose Sunday for a better matchup: \"We are the best, so let's show it\"",
      "url": "https://www.youtube.com/watch?v=ocQQc4AraAA",
      "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on the Bears' channel",
-     "text": "Is going to a first NFL game Sunday and plans to bring a broom, to sweep the Lions.",
-     "url": "https://www.youtube.com/watch?v=rzXPLSyuUeM",
-     "link_text": "See it on YouTube"
-    },
-    {
-     "who": "A Bears fan in the comments on the Bears' channel",
-     "text": "The most liked holiday joke: Thanksgiving, check. Christmas, check. \"Valentine's Day Incoming\", meaning the Super Bowl.",
-     "url": "https://www.youtube.com/watch?v=7Mzo3SQa014",
-     "link_text": "See it on YouTube"
     }
    ]
   },
@@ -4159,35 +4306,42 @@
  },
  "pressers": {
   "title": "Press conferences",
-  "note": "After the Packers game and into Lions week, from the Bears' official channel, newest first. Views read Wednesday, Dec. 30.",
+  "note": "After the Packers game and into Lions week, from the Bears' official channel, newest first. Lions week views read Thursday afternoon, Dec. 31.",
   "items": [
+   {
+    "day": "Thursday, Dec 31: Lions week",
+    "title": "Dennis Allen, Press Taylor and Richard Hightower on Week 17 preparations",
+    "channel": "Chicago Bears",
+    "url": "https://www.youtube.com/watch?v=kNfDZj01Y6Q",
+    "note": "Defense, offense and special teams coordinators. 28 minutes, 5,923 views. Posted Thursday afternoon."
+   },
    {
     "day": "Wednesday, Dec 30: Lions week",
     "title": "Caleb Williams on preparing for the Lions defense",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=_1148LIY6uw",
-    "note": "Quarterback. 11 minutes, posted Wednesday evening."
+    "note": "Quarterback. 11 minutes, 56,742 views."
    },
    {
     "day": "Wednesday, Dec 30: Lions week",
     "title": "Ben Johnson lauds players and support staff for helping the Bears stay focused",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=Lt72pbcZ6ug",
-    "note": "Head coach. 11 minutes, about 16,000 views."
+    "note": "Head coach. 11 minutes, 46,714 views."
    },
    {
     "day": "Tuesday, Dec 29: Lions week",
     "title": "Ben Johnson on Bears-Lions: 'There's an excitement level with a game like this'",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=rzXPLSyuUeM",
-    "note": "Head coach. 14 minutes, 99,499 views."
+    "note": "Head coach. 14 minutes, about 104,000 views."
    },
    {
     "day": "Tuesday, Dec 29: Lions week",
     "title": "Kalif Raymond and Austin Booker on the Lions",
     "channel": "Chicago Bears",
     "url": "https://www.youtube.com/watch?v=VZPZpM20vLE",
-    "note": "Receiver and defensive end. 9 minutes, 26,374 views."
+    "note": "Receiver and defensive end. 9 minutes, about 29,000 views."
    },
    {
     "day": "Friday, Dec 25: after the Packers game",
@@ -4338,17 +4492,31 @@
  },
  "fan_pulse": {
   "title": "Fan Pulse",
-  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together this week from 1,002 Bears fan comments and 248 Lions fan comments, out of 2,491 comments we read under 71 videos from Monday to Thursday, Dec. 28 to 31, through 11:15 AM ET Thursday. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
+  "note": "We read the comments so you don't have to. What the crowd is saying, pulled together this week from 1,161 Bears fan comments and 291 Lions fan comments, out of 2,826 comments we read under 85 videos from Monday to Thursday, Dec. 28 to 31, through 4:55 PM ET Thursday. X, TikTok, Instagram, Bluesky and Facebook were not read. It is the fans' view, not a poll and not ours.",
   "quote": {
-   "text": "I still can't believe this guy is OUR coach.",
-   "who": "A Bears fan on Ben Johnson, in the comments on the Bears' channel",
-   "url": "https://www.youtube.com/watch?v=Lt72pbcZ6ug",
+   "text": "will be praying for the Bears during my little shift at Amazon!",
+   "who": "A 75-year-old Bears fan, in the comments on the Bears' channel",
+   "url": "https://www.youtube.com/watch?v=kNfDZj01Y6Q",
    "link_text": "See it on YouTube"
   },
   "bears": {
    "title": "What Bears fans are saying",
-   "mood": "Thankful for Ben Johnson, sure of Caleb, and mad that Zaire Franklin got off with a fine.",
+   "mood": "Proud of Caleb's Pro Bowl, sure Dillon Thieneman got snubbed, and still mad about Franklin's fine.",
    "themes": [
+    {
+     "title": "Caleb earned it. Thieneman got snubbed.",
+     "text": "Fans cheered Caleb Williams' first Pro Bowl. Many also said Dillon Thieneman should have made it. One fan has the rookie as the Bears' MVP this year.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=Ia6sK9o_Ir8",
+       "text": "Just Another Year Chicago (comments)"
+      },
+      {
+       "url": "https://www.youtube.com/watch?v=Bln7m89PeVw",
+       "text": "Bears Now (comments)"
+      }
+     ]
+    },
     {
      "title": "Ben Johnson has their hearts",
      "text": "He came up more than anyone else in the comments we read Thursday. Longtime fans called him the best thing to happen to the Bears in decades, and one admitted being wrong about the hire. Others want him named coach of the year.",
@@ -4378,16 +4546,6 @@
      ]
     },
     {
-     "title": "Put Coby Bryant in",
-     "text": "Fans want to see him against the Lions. One can't wait to see him and Dillon Thieneman play together, and another wants him to get a game in before the playoffs.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=uZqhwbQuM-M",
-       "text": "Just Another Year Chicago (comments)"
-      }
-     ]
-    },
-    {
      "title": "Do not even think about losing on purpose",
      "text": "Some people say a loss Sunday would set up an easier playoff game. One of the most liked comments we read Wednesday called that a pathetic mindset, and others agreed. A few would still rather rest hurt players than risk another injury.",
      "links": [
@@ -4401,8 +4559,28 @@
   },
   "opp": {
    "title": "Bulletin board material: what Lions fans are saying",
-   "mood": "Hurt, but not scared. Several say all the pressure on Sunday is on the Bears.",
+   "mood": "Worried about the offensive line, and still believing.",
    "themes": [
+    {
+     "title": "Can the line protect Goff?",
+     "text": "The offensive line was the biggest worry we heard from Lions fans Thursday. Two said it struggled against the Giants, and one said they are doomed if they cannot run the ball and protect the passer.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=9UszR6GJuUk",
+       "text": "Lions Digest (comments)"
+      }
+     ]
+    },
+    {
+     "title": "Next man up",
+     "text": "Longtime Lions fans still believe. One who has followed them since the 1950s said it is next man up again. Another called it Lions by 10.",
+     "links": [
+      {
+       "url": "https://www.youtube.com/watch?v=huGyhnu_5i4",
+       "text": "Lions Nation Report (comments)"
+      }
+     ]
+    },
     {
      "title": "The pressure is on Chicago",
      "text": "Lions fans say their team is banged up, on the road and has nothing to lose. One expects Dan Campbell to have them loose and ready. Another called Detroit by 7.",
@@ -4410,30 +4588,6 @@
       {
        "url": "https://www.youtube.com/watch?v=7k6IoMyUQLw",
        "text": "Carmen & Jurko (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Behind Isaac TeSlaa",
-     "text": "The receiver sat out Monday's win after he overslept and missed a team meeting, and he owned up to it Wednesday. Lions fans forgave him on the spot. One offered to be his wake-up call.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=uGiqbIFscIc",
-       "text": "Lions' press conference (comments)"
-      }
-     ]
-    },
-    {
-     "title": "Worried about the injury list",
-     "text": "Most Lions fan talk on Tuesday was about injuries: prayers for Branch, worry about the offensive line, and a few who would rather rest starters if the seed is safe.",
-     "links": [
-      {
-       "url": "https://www.youtube.com/watch?v=_X-G_FFjf20",
-       "text": "Lions Talk (comments)"
-      },
-      {
-       "url": "https://www.youtube.com/watch?v=NA8M127moHA",
-       "text": "Slobby the Bear (comments)"
       }
      ]
     }
@@ -4468,48 +4622,48 @@
    },
    {
     "day": "Thu, Dec 31",
-    "line": "All in on Ben Johnson and Caleb Williams, and angry at the size of Franklin's fine. The count runs high because one video asked fans to cheer for Coby Bryant, and about two dozen did.",
-    "n": 176,
-    "pos": 164,
-    "neg": 7,
-    "mixed": 5
+    "line": "Proud of Caleb's Pro Bowl, all in on Ben Johnson, and angry at the size of Franklin's fine. The count runs high because two videos asked fans to cheer, one for Coby Bryant and one for Caleb.",
+    "n": 335,
+    "pos": 302,
+    "neg": 17,
+    "mixed": 16
    }
   ],
   "words": [
    {
     "w": "the Lions",
-    "n": 257
-   },
-   {
-    "w": "the Packers",
-    "n": 168
-   },
-   {
-    "w": "Zaire Franklin",
-    "n": 149
+    "n": 320
    },
    {
     "w": "Caleb Williams",
-    "n": 140
+    "n": 183
+   },
+   {
+    "w": "the Packers",
+    "n": 177
+   },
+   {
+    "w": "Zaire Franklin",
+    "n": 158
    },
    {
     "w": "Kyle Monangai",
-    "n": 131
+    "n": 144
    },
    {
     "w": "Ben Johnson",
-    "n": 123
+    "n": 137
    },
    {
     "w": "the refs",
-    "n": 68
+    "n": 69
    },
    {
     "w": "Matt Milano",
-    "n": 51
+    "n": 52
    }
   ],
-  "words_note": "Counted across the 2,491 comments read this game week.",
+  "words_note": "Counted across the 2,826 comments read this game week.",
   "sources": [
    {
     "label": "Comments under Ben Johnson's and Caleb Williams' press conferences (Bears)",
@@ -4582,6 +4736,18 @@
    {
     "label": "Yahoo Sports: Isaac TeSlaa on missing a team meeting (Dec. 30)",
     "url": "https://sports.yahoo.com/nfl/articles/lions-wr-isaac-teslaa-says-230950824.html"
+   },
+   {
+    "label": "Comments under the coordinators' press conference, Bears, etc., Just Another Year Chicago, Bears Now, 104.3 The Score, CHGO and Bears News Blast (Dec. 31, afternoon)",
+    "url": "https://www.youtube.com/watch?v=kNfDZj01Y6Q"
+   },
+   {
+    "label": "Comments under the NFL's Lions-Bears preview and NFL Shockwave (Dec. 31, afternoon)",
+    "url": "https://www.youtube.com/watch?v=NDA4FymamnU"
+   },
+   {
+    "label": "Comments under Lions Digest and Lions Nation Report (Dec. 31, afternoon)",
+    "url": "https://www.youtube.com/watch?v=9UszR6GJuUk"
    }
   ]
  },
@@ -4711,41 +4877,51 @@
  },
  "fresh": {
   "title": "Fresh from your channels",
-  "note": "The newest Bears video from each channel you follow, and for the official channel its newest video that is not a press conference. Read Thursday morning, Dec. 31.",
+  "note": "The newest Bears video from each channel you follow, and for the official channel its newest video that is not a press conference. Read Thursday afternoon, Dec. 31.",
   "items": [
    {
-    "title": "Ben Johnson on Bears finding different ways to win | Bears, etc. Podcast",
+    "title": "Alex Brown talks 2026 Bears, playoff memories | Bears, etc. Podcast",
     "channel": "Chicago Bears, YouTube",
-    "url": "https://www.youtube.com/watch?v=Xs3jZ7m7Zl4",
-    "note": "40 minutes, 5,076 views. Posted Wednesday morning. A viewer says Johnson comes on at 7:15."
+    "url": "https://www.youtube.com/watch?v=liHZ-5dtRVc",
+    "note": "35 minutes, 542 views. Posted Thursday afternoon. The former Bears defensive end."
    },
    {
     "title": "Latest Chicago Bears Rumors: RB Rotation W/O Kyle Monangai? Jaylon Johnson BACK In 2027?",
     "channel": "Bears Now by Chat Sports, YouTube",
     "url": "https://www.youtube.com/watch?v=Bln7m89PeVw",
-    "note": "14 minutes, 2,291 views an hour after it went up. Posted Thursday morning."
-   },
-   {
-    "title": "CRAZY Bears News | Coby Bryant & Phillips RETURN + BAD Thieneman, Others News & MONANGAI SHAFTED",
-    "channel": "Just Another Year Chicago, YouTube",
-    "url": "https://www.youtube.com/watch?v=uZqhwbQuM-M",
-    "note": "10 minutes, 30,361 views. Posted Wednesday evening.",
+    "note": "14 minutes, 16,739 views. Posted Thursday morning.",
     "crowd": {
-     "n": 59,
-     "line": "The video asked fans to type COBY if they want Coby Bryant to play Sunday, and about two dozen did. The rest were mostly about Franklin's fine, with some support for Dillon Thieneman.",
+     "n": 36,
+     "line": "Most of the talk was about who runs behind D'Andre Swift with Monangai out. Salvon Ahmed got the most support, and a few want to see Dameon Pierce.",
      "pushback": null,
-     "show_line": "4 comments praised the host; none were negative.",
-     "bears_pos": 38,
+     "show_line": "None of the comments were about the show.",
+     "bears_pos": 20,
      "bears_neg": 3,
-     "show_pos": 4,
+     "show_pos": 0,
      "show_neg": 0
     }
    },
    {
-    "title": "BEHIND ENEMY LINES: T.J. Lang shares a scouting report on Lions ahead of showdown against Bears",
+    "title": "BIG Caleb Williams Contract Extension News + 4 Bears Make Pro Bowl & 3 HUGE Snubs! | Bears News",
+    "channel": "Just Another Year Chicago, YouTube",
+    "url": "https://www.youtube.com/watch?v=Ia6sK9o_Ir8",
+    "note": "10 minutes, 8,668 views. Posted Thursday morning.",
+    "crowd": {
+     "n": 57,
+     "line": "The video asked fans to type CALEB, and most did. Ten said Dillon Thieneman should have made the Pro Bowl too.",
+     "pushback": null,
+     "show_line": "None of the comments were about the show.",
+     "bears_pos": 54,
+     "bears_neg": 0,
+     "show_pos": 0,
+     "show_neg": 0
+    }
+   },
+   {
+    "title": "Danny Parkins revels in trolling Packers fans with a billboard in Green Bay, previews Bears-Lions",
     "channel": "104.3 The Score, YouTube",
-    "url": "https://www.youtube.com/watch?v=oQ3bsAm_3Ro",
-    "note": "19 minutes, 135 views when it was 16 minutes old. Posted Thursday morning."
+    "url": "https://www.youtube.com/watch?v=NSq465pOhSo",
+    "note": "21 minutes, 1,364 views. Posted Thursday afternoon."
    },
    {
     "title": "Devin Hester: Bears Are FINDING Ways to WIN Just Like 2006!",
@@ -4757,7 +4933,7 @@
     "title": "'OF COURSE' Bears deserve to be heavy favorites vs. Lions, Can Giants clinch the NFC East?",
     "channel": "First Things First, YouTube",
     "url": "https://www.youtube.com/watch?v=FRTiE9E4SLg",
-    "note": "25 minutes, 108,660 views. Posted Wednesday. The Bears and Lions, then the Giants, per its title."
+    "note": "25 minutes, about 141,000 views. Posted Wednesday. The Bears and Lions, then the Giants, per its title."
    },
    {
     "title": "Packers vs Bears: A MUST-WATCH Christmas Showdown!",
@@ -4766,10 +4942,10 @@
     "note": "14 minutes, 2,809 views. Posted Christmas Eve."
    },
    {
-    "title": "Caleb Williams Manages Sloppy Bears Offense in Win vs Packers",
+    "title": "RUNNING IT BACK: Ben Johnson Details how Bears Maintained Success in 2026 | CHGO Bears",
     "channel": "CHGO, YouTube",
-    "url": "https://www.youtube.com/watch?v=YIHeh7TjJPw",
-    "note": "7 minutes, about 6,300 views. Posted Christmas night."
+    "url": "https://www.youtube.com/watch?v=herUQQJ9zjE",
+    "note": "79 minutes, 19,614 views. Posted Wednesday evening."
    }
   ]
  },
@@ -4797,48 +4973,82 @@
   "since": "Wed, Dec 30",
   "keys": [
    "daily_video|e799657bc6",
-   "fan_pulse.bears.themes|0b1b162658",
    "fan_pulse.bears.themes|20f0713e65",
    "fan_pulse.bears.themes|cacf1eddaf",
-   "fan_pulse.opp.themes|1f42128872",
+   "fan_pulse.bears.themes|d8875eb4f5",
    "fan_pulse.opp.themes|73ae86d133",
-   "fan_pulse.quote|b29442edbd",
-   "fan_pulse.trend|454b5372ad",
+   "fan_pulse.opp.themes|df3e3af63d",
+   "fan_pulse.opp.themes|eba7c0a5ea",
+   "fan_pulse.quote|d584099039",
+   "fan_pulse.trend|2580432f95",
    "fans.posts.items|20ad95a783",
    "fans.posts.items|3c701e1023",
+   "fans.posts.items|81259cf910",
+   "fans.posts.items|8f298f0831",
    "fans.posts.items|bbfadc0201",
-   "fresh.items|0a3b96aef7",
-   "fresh.items|2f9d91ef23",
-   "fresh.items|ac0d9c0d31",
-   "fresh.items|f85ef4409c",
+   "fans.posts.items|bd49e97ea8",
+   "fresh.items|287b8fdbb7",
+   "fresh.items|2aeb8fb189",
+   "fresh.items|61e69e8aae",
+   "fresh.items|66adb8cb18",
+   "fresh.items|c24d008ace",
+   "fresh.items|e99b7dae92",
+   "injuries.rows|3666934164",
+   "injuries.rows|416f59d86f",
+   "injuries.rows|425910a3e2",
+   "injuries.rows|6a2f177496",
+   "injuries.rows|6fc749311c",
+   "injuries.rows|76f4fb2bee",
+   "injuries.rows|841a1dacc8",
+   "injuries.rows|9e9eeaa477",
+   "injuries.rows|a374d882cd",
+   "injuries.rows|b8f5f8e64a",
+   "injuries.rows|ca81bbd812",
+   "injuries.rows|e0992493de",
+   "injuries.rows|e585a1a116",
+   "ir.rows|a4f6f2880c",
+   "ir.rows|b9835ebbda",
    "next_game.experts.rows|06abeaff02",
    "next_game.experts.rows|0758497dc1",
    "next_game.experts.rows|0a6eb7b077",
+   "next_game.experts.rows|0ec5b4906d",
    "next_game.experts.rows|168c1d9d06",
    "next_game.experts.rows|2a63d5c28a",
    "next_game.experts.rows|3884a7b199",
    "next_game.experts.rows|3da532fe2d",
    "next_game.experts.rows|4077373eb9",
+   "next_game.experts.rows|68f7d20a53",
    "next_game.experts.rows|868be142db",
+   "next_game.experts.rows|8db9844e9f",
    "next_game.experts.rows|946a866690",
+   "next_game.experts.rows|996f6b9267",
+   "next_game.experts.rows|a805e1afa1",
    "next_game.experts.rows|a80f29b723",
    "next_game.experts.rows|db72df7189",
+   "next_game.experts.rows|df9ffa5843",
    "next_game.experts.rows|e8d19b0e10",
-   "next_game.opp_injuries.rows|10f1cdbec3",
-   "next_game.opp_injuries.rows|285792c1a5",
-   "next_game.opp_injuries.rows|2cecb6c602",
-   "next_game.opp_injuries.rows|3e2a7957fd",
-   "next_game.opp_injuries.rows|4617a69a5d",
-   "next_game.opp_injuries.rows|568eae64d7",
-   "next_game.opp_injuries.rows|85571c4749",
-   "next_game.opp_injuries.rows|905f207ac6",
-   "next_game.opp_injuries.rows|90b6edd4c1",
-   "next_game.opp_injuries.rows|9960be3655",
-   "next_game.opp_injuries.rows|c10ea18adb",
-   "next_game.opp_injuries.rows|c284d38ccb",
-   "next_game.opp_injuries.rows|cfb6b96f98",
-   "next_game.opp_injuries.rows|f53153215d",
+   "next_game.line|48490df7e3",
+   "next_game.line|4de34abfa3",
+   "next_game.line|bae1b54ec8",
+   "next_game.opp_injuries.rows|29bfe4813b",
+   "next_game.opp_injuries.rows|514dfc713e",
+   "next_game.opp_injuries.rows|565ca6dfa6",
+   "next_game.opp_injuries.rows|58315c0188",
+   "next_game.opp_injuries.rows|6f7a4d42bc",
+   "next_game.opp_injuries.rows|7e4cb4175f",
+   "next_game.opp_injuries.rows|8e938b1923",
+   "next_game.opp_injuries.rows|ae55b23aa7",
+   "next_game.opp_injuries.rows|b7c167fb0e",
+   "next_game.opp_injuries.rows|c505799189",
+   "next_game.opp_injuries.rows|c72399580e",
+   "next_game.opp_injuries.rows|cc2330ee3a",
+   "next_game.opp_injuries.rows|d5981bee46",
+   "next_game.opp_injuries.rows|e8af2c15e1",
+   "next_game.opp_injuries.rows|fccbed8b3a",
+   "next_game.opp_injuries.rows|fe306feaa5",
+   "next_game.opp_injuries.rows|ff5fe926a4",
    "next_game.picks|a24dbd0704",
+   "next_game.snapshot|169f384151",
    "next_game.watch|6176ac17b1",
    "opinions.chicago|055ece9d91",
    "opinions.chicago|3beea21702",
@@ -4846,14 +5056,22 @@
    "opinions.national|b1e8fa9d68",
    "opinions.spotlight|f8c45f5ccd",
    "opinions.summary|3085ee221d",
-   "overview.week|4e5dd4a2d0",
+   "overview.consensus|d6acaeb02b",
+   "overview.needs|40055125f7",
+   "overview.needs|59c996557c",
+   "overview.week|0488e9ef81",
+   "pressers.items|33c92618fe",
    "quick_hits|1dd45ff302",
-   "quick_hits|3456b98484",
+   "quick_hits|65e838f08b",
+   "quick_hits|8cf0b453fc",
    "quick_hits|99514f0e01",
+   "quick_hits|b6b1e52587",
    "quick_hits|b793df4aa2",
    "quick_hits|b883326bc1",
+   "quick_hits|edeceddd51",
    "roster.items|2de3137c6a",
    "roster.items|47538fb054",
+   "roster.items|6f4258b6f5",
    "roster.items|839c81efed",
    "roster.items|e91190b1b8",
    "week_picks|3688d7e04b"
